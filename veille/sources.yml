@@ -1,0 +1,64 @@
+# ============================================================
+#  Sources surveillées chaque nuit par la veille Emprize
+# ============================================================
+# type :
+#   page  → une page web (appel à candidatures, page « tremplin », agenda d'une salle…)
+#   rss   → un flux RSS/Atom (idéal : les alertes Google, voir README)
+#   ics   → un agenda au format iCalendar (.ics)
+#
+# Ajoute une source = copie un bloc « - nom: … » et change les valeurs.
+# Les lignes commençant par # sont ignorées.
+
+reglages:
+  # Mots qui rendent une annonce intéressante (titre ou texte)
+  mots_cles: [tremplin, "appel à candidatures", "appel a candidatures", candidature, programmation, "scène ouverte", "première partie", festival, concours]
+  # Styles du groupe (servent à l'IA pour juger la pertinence)
+  styles: "rock, punk rock, rock alternatif"
+  zone: "Hauts-de-France, Nord (59), Pas-de-Calais (62), Belgique proche"
+  # Nombre maximum de pages analysées par l'IA à chaque passage (contrôle des coûts)
+  max_analyses_ia: 40
+
+sources:
+  # --- Alertes Google spéciales Facebook / Instagram -------------------------
+  # Facebook ne se lit pas automatiquement, mais Google voit une partie des
+  # événements et publications publics. Crée ces alertes sur google.com/alerts
+  # (Afficher les options → Fréquence : au fur et à mesure · Envoyer à : Flux RSS),
+  # puis remplace XXXX/YYYY par l'adresse du flux et retire les # devant le bloc.
+  # Requêtes à copier telles quelles dans Google Alerts :
+  #   site:facebook.com "appel à candidatures" concert Hauts-de-France
+  #   site:facebook.com tremplin rock Nord OR Pas-de-Calais
+  #   site:facebook.com "recherche groupes" OR "cherche groupes" concert Lille
+  #   site:facebook.com/events concert rock Lille
+  #   site:instagram.com "appel à candidatures" festival Hauts-de-France
+  #
+  # - nom: Alerte Google · Facebook appels HDF
+  #   type: rss
+  #   url: https://www.google.com/alerts/feeds/XXXXXXXX/YYYYYYYY
+  # - nom: Alerte Google · Facebook tremplins
+  #   type: rss
+  #   url: https://www.google.com/alerts/feeds/XXXXXXXX/YYYYYYYY
+  # - nom: Alerte Google · Facebook recherche groupes
+  #   type: rss
+  #   url: https://www.google.com/alerts/feeds/XXXXXXXX/YYYYYYYY
+  # - nom: Alerte Google · événements Facebook Lille
+  #   type: rss
+  #   url: https://www.google.com/alerts/feeds/XXXXXXXX/YYYYYYYY
+  # - nom: Alerte Google · Instagram appels
+  #   type: rss
+  #   url: https://www.google.com/alerts/feeds/XXXXXXXX/YYYYYYYY
+
+  # --- Autres exemples ---------------------------------------------------------
+  # Alerte Google « appel à candidatures festival rock » livrée en flux RSS :
+  # - nom: Alerte Google · appels festivals
+  #   type: rss
+  #   url: https://www.google.com/alerts/feeds/XXXXXXXX/YYYYYYYY
+
+  # Une page de festival qui publie son appel chaque année :
+  # - nom: Festival Exemple · candidatures
+  #   type: page
+  #   url: https://www.exemple-festival.fr/candidatures
+
+  # L'agenda .ics d'une salle :
+  # - nom: Salle Exemple · agenda
+  #   type: ics
+  #   url: https://www.salle-exemple.fr/agenda.ics

@@ -1,0 +1,80 @@
+name: Veille Emprize
+
+on:
+  schedule:
+    - cron: "23 4 * * *"      # tous les jours vers 5 h 23 (heure de Paris, hiver)
+  workflow_dispatch:           # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      FTP_ACTIF: ${{ secrets.FTP_HOTE != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: veille/requirements.txt
+
+      - run: pip install -r veille/requirements.txt
+
+      # IA locale facultative : Ollama tourne sur la machine GitHub (sans carte graphique, donc lentement).
+      # Activée seulement si la variable IA_FOURNISSEUR vaut « ollama ».
+      - name: Ollama (IA locale)
+        if: vars.IA_FOURNISSEUR == 'ollama'
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          (ollama serve > /tmp/ollama.log 2>&1 &)
+          sleep 5
+          ollama pull "${{ vars.IA_MODELE || 'qwen2.5:3b' }}"
+
+      - name: Lancer la veille
+        env:
+          IA_FOURNISSEUR: ${{ vars.IA_FOURNISSEUR == 'ollama' && 'compatible' || vars.IA_FOURNISSEUR }}
+          IA_MODELE: ${{ vars.IA_MODELE }}
+          IA_URL: ${{ vars.IA_FOURNISSEUR == 'ollama' && 'http://localhost:11434/v1' || vars.IA_URL }}
+          IA_CLE: ${{ secrets.IA_CLE }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SMTP_HOTE: ${{ secrets.SMTP_HOTE }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_UTILISATEUR: ${{ secrets.SMTP_UTILISATEUR }}
+          SMTP_MOT_DE_PASSE: ${{ secrets.SMTP_MOT_DE_PASSE }}
+          MAIL_DESTINATAIRES: ${{ secrets.MAIL_DESTINATAIRES }}
+          MAIL_EXPEDITEUR: ${{ secrets.MAIL_EXPEDITEUR }}
+          APP_URL: ${{ vars.APP_URL }}
+        run: python veille/veille.py
+
+      - name: Enregistrer les résultats
+        run: |
+          git config user.name "veille-emprize[bot]"
+          git config user.email "veille-emprize@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Rien de nouveau."; else
+            git commit -m "veille : mise à jour du $(date +%d/%m/%Y)" && git push
+          fi
+
+      # Facultatif : copie de l'outil et des résultats sur l'hébergement du site (FTP)
+      - name: Envoyer sur le site (FTP)
+        env:
+          FTP_HOTE: ${{ secrets.FTP_HOTE }}
+          FTP_UTILISATEUR: ${{ secrets.FTP_UTILISATEUR }}
+          FTP_MOT_DE_PASSE: ${{ secrets.FTP_MOT_DE_PASSE }}
+          FTP_DOSSIER: ${{ vars.FTP_DOSSIER || 'booking' }}
+        if: env.FTP_ACTIF == 'true'
+        run: |
+          for f in index.html data/veille.json; do
+            curl -sS --ssl-reqd --ftp-create-dirs -T "$f" \
+              --user "$FTP_UTILISATEUR:$FTP_MOT_DE_PASSE" \
+              "ftp://$FTP_HOTE/$FTP_DOSSIER/$f"
+          done

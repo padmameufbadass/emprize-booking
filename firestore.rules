@@ -1,0 +1,19 @@
+rules_version = '2';
+// Règles de sécurité Firestore pour Emprize Booking.
+// Seuls les membres listés ci-dessous (adresse du compte Google) peuvent lire et modifier.
+// À coller dans la console Firebase : Firestore Database → Règles → Publier.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function membre() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email in [
+          'membre1@exemple.com',
+          'membre2@exemple.com'
+        ];
+    }
+    match /groupes/{groupe} {
+      allow read, write: if membre();
+    }
+  }
+}
