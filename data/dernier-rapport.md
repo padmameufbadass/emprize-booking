@@ -1,3 +1,3 @@
-# Veille Emprize — 06/12/2026
+# Veille Emprize — 07/12/2026
 
 Rien de nouveau aujourd'hui.
