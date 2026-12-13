@@ -33,6 +33,11 @@ reglages:
   max_analyses_ia: 40
 
 sources:
+  # --- Heretik Magazine : le média metal/rock des Hauts-de-France ------------
+  # Son agenda régional est lu automatiquement (salles ajoutées à l'onglet Lieux).
+  # Son flux d'articles (https://www.heretik-magazine.fr/blog-feed.xml) est surtout fait de chroniques
+  # d'albums : on ne l'injecte pas dans les opportunités pour ne pas les noyer.
+
   # --- Alertes Google spéciales Facebook / Instagram -------------------------
   # Facebook ne se lit pas automatiquement, mais Google voit une partie des
   # événements et publications publics. Crée ces alertes sur google.com/alerts

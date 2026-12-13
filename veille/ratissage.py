@@ -434,3 +434,70 @@ def contacts_sites(lieux: list[dict], cache: dict, aujourdhui: date, max_sites: 
             v["emails"] = classer_mails(memo["mails"] + v.get("emails", []))[:4]
             v["emails_du_site"] = True
     return lus
+
+
+# ----------------------------------------------------------------------------- Heretik Magazine (agenda metal/rock des Hauts-de-France)
+HERETIK = "https://www.heretik-magazine.fr"
+
+
+def heretik(lieux: list[dict], zone: dict, cache: dict, aujourdhui: date, max_pages: int = 250) -> tuple[list[dict], int]:
+    """Lit l'agenda d'Heretik Magazine (pages événements au format schema.org) et ajoute ses salles
+    à la liste des lieux : des endroits qui programment vraiment du rock / metal dans la région."""
+    deps = tuple(str(d) for d in zone.get("departements") or ["59", "62", "80", "02", "60"])
+    s = requests.Session()
+    s.headers["User-Agent"] = UA
+    plan = obtenir(s, f"{HERETIK}/event-pages-sitemap.xml").text
+    pages = re.findall(r"<loc>([^<]+/event-details/[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", plan)
+    seuil = (aujourdhui - timedelta(days=240)).isoformat()
+    recentes = sorted((p for p in pages if p[1] >= seuil), key=lambda p: p[1], reverse=True)[:max_pages]
+    vus = 0
+    for url, _ in recentes:
+        if url in cache:
+            continue
+        if vus >= 120:  # on étale la lecture sur plusieurs nuits
+            break
+        vus += 1
+        try:
+            h = obtenir(s, url).text
+            m = re.search(r'(?s)<script type="application/ld\+json"[^>]*>(\{.*?"@type":"Event".*?\})</script>', h)
+            e = json.loads(m.group(1)) if m else {}
+            loc = e.get("location") or {}
+            cache[url] = {"titre": e.get("name", ""), "date": str(e.get("startDate", ""))[:10], "lieu": loc.get("name", ""),
+                          "adresse": loc.get("address", "")}
+        except Exception:
+            cache[url] = {}
+        time.sleep(0.4)
+
+    index = {cle_lieu(L["nom"], L["ville"]): L for L in lieux}
+    auj = aujourdhui.isoformat()
+    ajoutes = 0
+    for url, ev in cache.items():
+        if not url.startswith(HERETIK) or not ev.get("lieu") or not ev.get("date"):
+            continue
+        cp = re.search(r"\b(\d{5})\b\s+([^,]+)", ev.get("adresse") or "")
+        if not cp or not cp.group(1).startswith(deps) or "belg" in sa(ev["adresse"]):
+            continue
+        ville = cp.group(2).strip().title()
+        if re.search(GRANDES_SALLES, sa(ev["lieu"])) or re.search(INSTITUTION, sa(ev["lieu"])):
+            continue
+        cle = cle_lieu(ev["lieu"], ville)
+        L = index.get(cle)
+        if not L:
+            L = {"id": ident(ev["lieu"], ville), "nom": ev["lieu"].strip(), "ville": ville, "adresse": ev["adresse"], "distance": None,
+                 "site": "", "telephone": "", "emails": [], "nb_concerts": 0, "nb_style": 0, "scenes_ouvertes": 0, "exemples": [],
+                 "pertinence": 3, "score": 0, "source": "Heretik Magazine"}
+            index[cle] = L
+            lieux.append(L)
+            ajoutes += 1
+        if not any(x.get("url") == url for x in L["exemples"]):
+            L["nb_concerts"] += 1
+            L["nb_style"] += 1
+            L["score"] += 3
+            L["pertinence"] = 3
+            L["exemples"].append({"titre": ev["titre"], "date": ev["date"], "url": url})
+    for L in lieux:
+        ex = L.get("exemples") or []
+        L["exemples"] = (sorted((x for x in ex if x["date"] >= auj), key=lambda x: x["date"])[:3]
+                         + sorted((x for x in ex if x["date"] < auj), key=lambda x: x["date"], reverse=True))[:4]
+    lieux.sort(key=lambda x: (-x["score"], x["distance"] if x["distance"] is not None else 999))
+    return lieux, ajoutes

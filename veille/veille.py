@@ -462,6 +462,11 @@ def lancer(sec: bool = False) -> dict:
                     sites = ratissage.contacts_sites(lieux, etat.setdefault("sites", {}), AUJOURDHUI)
                     avec_mail = sum(1 for v in lieux if v.get("emails"))
                     detail = f"{n} événements lus, {len(lieux)} lieux dont {avec_mail} avec e-mail ({sites} sites consultés)"
+                    try:
+                        lieux, plus = ratissage.heretik(lieux, zone, etat.setdefault("heretik", {}), AUJOURDHUI)
+                        detail += f" · Heretik Magazine : {plus} salle(s) ajoutée(s)"
+                    except Exception as err:
+                        detail += f" · Heretik Magazine illisible ({str(err)[:80]})"
                 for it in trouvailles:
                     trouves[it["id"]] = it
                 origines_ok.add(fn)

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-13T20:03:41+00:00",
+ "genere_le": "2026-12-13T21:15:50+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 4,
+   "nb": 5,
    "detail": "20 recherches"
   },
   {
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 5,
-   "detail": "3809 événements lus, 200 lieux dont 49 avec e-mail (90 sites consultés)"
+   "detail": "3809 événements lus, 200 lieux dont 49 avec e-mail (0 sites consultés) · Heretik Magazine : 85 salle(s) ajoutée(s)"
   }
  ],
  "zone": {
@@ -253,6 +253,431 @@
    "portee": "zone",
    "id": "deaf2e0beabe2cd3",
    "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Hazebrouck",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5",
+   "source": "Actualités · Nord Littoral",
+   "resume": "Publié le 16/10/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-10-16",
+   "portee": "zone",
+   "id": "8de5c7c50d1d0f4d",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "FROM STOCKHÖLM... WITH DEATH !",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/from-stockh%C3%B6lm-with-death",
+   "source": "Heretik Magazine",
+   "resume": "Début novembre, je me suis rendue à Stockholm, capitale scandinave qui, à cette période de l’année, rime pour certains avec roulés à la cannelle, froid piquant et décorations de Noël. Mais on le sait, Stockholm est aussi l’un des viviers les plus foisonnants de notre très chère s",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "d21634f5873d0fa9",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "RUSH ON MARS - Way Out",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/rush-on-mars-way-out",
+   "source": "Heretik Magazine",
+   "resume": "RUSH ON MARS WAY OUT Rock Alternatif / Metal Autoproduction Rush on Mars, groupe douaisien de Rock Alternatif moderne, a sorti fin octobre son 1er album. Une des particularités de cet album, c’est qu’il contient les 6 titres sortis sous forme d’EP en février 2023 (dont 2 remastér",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "186facce21a33f8b",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "DISFEAR",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/disfear",
+   "source": "Heretik Magazine",
+   "resume": "Projet annexe de Tomas Lindberg et d'Ulf « Uffe » Cederlund, deux piliers du death metal suédois, DISFEAR n'en demeure pas moins une formation incontournable du death'n'roll. Malheureusement meurtri par les disparitions de son chanteur et de son batteur, emportés par la maladie, ",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "3e0e61b1c1cf2f9d",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "TRIVIUM - Crown In The Grave",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/trivium-crown-in-the-grave",
+   "source": "Heretik Magazine",
+   "resume": "TRIVIUM CROWN IN THE GRAVE Metalcore / Thrash Metal Roadrunner Records Le 20 novembre, après cinq ans d'attente, Trivium remet enfin le pied à l'étrier avec Crown in the Grave, son onzième album studio. Un retour en force, placé sous le signe de la fougue, de l’efficacité et du r",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "5594c149ac84d139",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "COILGUNS",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/coilguns",
+   "source": "Heretik Magazine",
+   "resume": "Everything We Love We Destroy : un titre d'album construit sur un paradoxe. L'homme détruit tout ce qu'il aime : en l'occurrence, la Terre et son espace vital. Un titre qui sied particulièrement bien à la musique jouée par les Suisses de Coilguns, un véritable chaos organisé que ",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "a19369d49f77dbd7",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "DISFEAR - The Last Nail",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/disfear-the-last-nail",
+   "source": "Heretik Magazine",
+   "resume": "DISFEAR THE LAST NAIL Death'n'Roll Relapse Records Quelques mois après le poignant The Ghost of a Future Dead, ultime chapitre d'At the Gates, Disfear dévoile à son tour le dernier ouvrage de Tomas Lindberg : The Last Nail, un condensé de rage, de D-beat et de rock’n'roll. Dix-hu",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "07d6e917616716f5",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "ALCATRAZ X PLUTO FEST",
+   "type": "festival",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [
+    "fiche technique"
+   ],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/alcatraz-x-pluto-fest",
+   "source": "Heretik Magazine",
+   "resume": "En ce samedi 21 novembre, nous sommes à Deinze, dans la salle Brielpoort, pour une journée placée sous le signe de l’union entre le Pluto Fest et l’Alcatraz. Les deux organisateurs ont fusionné leurs soirées, initialement prévues le même soir, afin d’éviter une concurrence stéril",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "ea93db63f75592cb",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "SANGHAM",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/sangham",
+   "source": "Heretik Magazine",
+   "resume": "Cinq ans après Intangible, les Marseillais de Sangham dévoilent The Radiant Crown, un deuxième album où puissance et sensibilité se côtoient. À travers des compositions plus affirmées, le quatuor poursuit sa réflexion sur l’humanité et son rapport au vivant. L’occasion d’échanger",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "b73b45cd2d3c5f77",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "ALIORE",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/aliore",
+   "source": "Heretik Magazine",
+   "resume": "Entre poésie et mysticisme, Aliore s'inscrit dans cette démarche. Fort du succès de son premier opus, Oraison Funèbre, initialement paru en juin en autoproduction, le groupe bénéficie aujourd'hui d'une réédition chez Adipocere Records. De quoi lui offrir une couverture bien plus ",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "226c1df7ed2d1337",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "NECROSHADE - The Last Dawn",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/necroshade-the-last-down",
+   "source": "Heretik Magazine",
+   "resume": "NECROSHADE THE LAST DAWN (EP) Death Metal Crypt Of Dr. Gore Formé en 2024 et présent sur la scène depuis fin 2025, notamment lors de leurs deux passages à The Black Lab, les Lillois de Necroshade nous offre un premier EP prometteur, énervé, et surtout musicalement bien travaillé.",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "710dd86949ce5217",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "GET THE SHOT",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/get-the-shot",
+   "source": "Heretik Magazine",
+   "resume": "Get The Shot a dernièrement sorti son nouvel EP, Crucifixion Depiction, marquant une étape décisive dans l'histoire du groupe. Histoire du groupe marqué par le départ polémique de son chanteur, Jean-Philippe Lagacé, remplacé dans la foulée par Matt Dany. Un bel EP, court et nerve",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "d3af0ec08d612b85",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "CARNIFEX - More Than Misery",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/carnifex-more-than-misery",
+   "source": "Heretik Magazine",
+   "resume": "CARNIFEX MORE THAN MISERY Deathcore Sumerian Records Si le deathcore jouit depuis quelques années d’une telle popularité, Carnifex y est clairement pour beaucoup. Le groupe a ouvert la voie et tracé les sillons du genre. Le combo m’avait en son temps séduit avec Slow Death (2016)",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "541912d75068b1a2",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "BERLIAL",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/berlial",
+   "source": "Heretik Magazine",
+   "resume": "Il va y avoir du fracas dans vos enceintes : Berlial vient de sortir, le 20 novembre, Des Crevettes Sans Tête, son troisième album. L’occasion était trop belle pour discuter avec le désormais trio, à travers un échange à cœur ouvert qui reflète toute l’authenticité du groupe. Pro",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "893ab080b3c20bf6",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "DOWN - Volume V",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/down-volume-v",
+   "source": "Heretik Magazine",
+   "resume": "DOWN VOLUME V Southern/Sludge Metal Nuclear Blast Suite aux deux EP’s de 2012 et 2014, on ne croyait plus beaucoup à un retour du supergroupe de la Nouvelle-Orléans, tant l’agenda de ses membres était chargé. Voilà pourtant que ce Volume V pointe le bout de son nez, sous forme d’",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "de1b25a336d8664d",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "DYS[THE]NCE",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/dys-the-nce",
+   "source": "Heretik Magazine",
+   "resume": "Groupe des Hauts-de-France, Dys[tHe]nce nous propose son 1er album intitulé Further&Beyond. Le groupe n’hésite pas à fusionner la puissance de l’Electro Indus à l’énergie viscérale du Rock, créant ainsi une musique accrocheuse et déconcertante. Pour en savoir un peu plus, je me s",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "445c4dfab2537a33",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "MOVRIR",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/movrir",
+   "source": "Heretik Magazine",
+   "resume": "Interviewé à l'occasion de la dernière édition du Rock In Bourlon, Mourir s'est distingué par ses compositions sombres et acérées, aux confins du black metal, teintées d'influences screamo, sludge et doom, que l'on retrouve notamment sur son deuxième album, Nous, le venin, paru l",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "425a64d39571c086",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "MUSCADEATH 2026 (Vallet) - JOUR 2",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/muscadeath-2026-vallet-jour-2",
+   "source": "Heretik Magazine",
+   "resume": "Pour la première fois, Heretik Magazine s’est rendu à Vallet, près de Clisson, pour assister à la vingt-quatrième édition du Muscadeath, qui s’est tenue les 18 et 19 septembre. La première journée était réservée au black metal, la seconde au death metal. Par Flavien Minne SAMEDI ",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "738f021894b2e7dc",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "THE STREAMLINER",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/the-streamliner",
+   "source": "Heretik Magazine",
+   "resume": "Originaire de Meaux, The Streamliner fait parler la poudre avec un mélange de stoner et de heavy rock aux riffs bien musclés. Après deux EPs, le trio augmente les décibels avec The Thousand Faces Odyssey, un premier album où se croisent science-fiction, mythologie et réflexions p",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "dca9c012d759c571",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "WOLVENNEST - In the Ruins (EP)",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/wolvennest-in-the-ruins-ep",
+   "source": "Heretik Magazine",
+   "resume": "WOLVENNEST IN THE RUINS (EP) Psychedelic Doom/Black Metal/Ambient Consouling Sounds Dans la droite lignée de l’épique et colossal double album sorti en octobre 2025, Wolvennest avait gardé en réserve trois titres trop longs pour pouvoir figurer sur Procession. In the Ruins peut d",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "35c5e8198c0e2b7d",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "KRALLICE + FANGE (La Malterie - Lille)",
+   "type": "autre",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://www.heretik-magazine.fr/post/krallice-fange-la-malterie-lille",
+   "source": "Heretik Magazine",
+   "resume": "C’est à guichet fermé que se jouera cette soirée à l’affiche très ouverte d’esprit, qui fait un petit tour de France et d’Angleterre, avec Lille comme deuxième étape. Par Théophile Dumont Fange devait clôturer le samedi de Bourlon, un samedi qui avait viré de la canicule à la tem",
+   "pertinence": 1,
+   "methode": "regles",
+   "id": "5b0bee18bbe68248",
+   "premiere_vue": "2026-12-13"
   }
  ],
  "lieux": [
@@ -265,33 +690,33 @@
    "site": "https://shorturl.at/8az55",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 110,
-   "nb_style": 20,
+   "nb_concerts": 115,
+   "nb_style": 25,
    "scenes_ouvertes": 4,
    "exemples": [
+    {
+     "titre": "SEEDY LIARS + ANONYMALZ + SUNGRAVE",
+     "date": "2027-01-08",
+     "url": "https://www.heretik-magazine.fr/event-details/seedy-liars-anonymalz-sungrave"
+    },
+    {
+     "titre": "ELECTRIC PYRAMID",
+     "date": "2027-01-19",
+     "url": "https://www.heretik-magazine.fr/event-details/electric-pyramid"
+    },
     {
      "titre": "Swamp Evil + Project + Red Cloud",
      "date": "2026-12-11",
      "url": "https://openagenda.com/planlibre/events/swamp-evil-project-red-cloud"
     },
     {
-     "titre": "Soirée Blindtest + DJ SET",
-     "date": "2026-12-02",
-     "url": "https://openagenda.com/planlibre/events/soiree-blindtest-dj-set-5847388"
-    },
-    {
-     "titre": "Les Dimanches en Famille",
-     "date": "2026-11-29",
-     "url": "https://openagenda.com/planlibre/events/les-dimanches-en-famille-8076291"
-    },
-    {
-     "titre": "Manu Le Malin + David Asko",
-     "date": "2026-11-28",
-     "url": "https://openagenda.com/planlibre/events/manu-le-malin-david-asko"
+     "titre": "RED CLOUD + PROJECT + SWAMP EVIL",
+     "date": "2026-12-11",
+     "url": "https://www.heretik-magazine.fr/event-details/red-cloud-project-swamp-evil"
     }
    ],
    "pertinence": 3,
-   "score": 173
+   "score": 188
   },
   {
    "id": "2ef90535260b533e",
@@ -302,8 +727,8 @@
    "site": "https://aeronef.fr",
    "telephone": "0320135000",
    "emails": [],
-   "nb_concerts": 71,
-   "nb_style": 30,
+   "nb_concerts": 77,
+   "nb_style": 36,
    "scenes_ouvertes": 0,
    "exemples": [
     {
@@ -312,23 +737,23 @@
      "url": "https://openagenda.com/shotgun/events/jeanjass-lille"
     },
     {
-     "titre": "The Klittens, Library Card et Seedy Liars",
-     "date": "2026-11-28",
-     "url": "https://openagenda.com/planlibre/events/the-klittens-library-card-et-seedy-liars"
+     "titre": "PRIMITIVE RING + FEDERALE",
+     "date": "2027-02-16",
+     "url": "https://www.heretik-magazine.fr/event-details/primitive-ring-federale"
     },
     {
-     "titre": "Boy Harsher et Choir Boy",
-     "date": "2026-11-27",
-     "url": "https://openagenda.com/planlibre/events/boy-harsher-et-choir-boy"
+     "titre": "ANTENOX",
+     "date": "2026-12-07",
+     "url": "https://www.heretik-magazine.fr/event-details/antenox"
     },
     {
-     "titre": "Spider Zed et Justeniels",
-     "date": "2026-11-26",
-     "url": "https://openagenda.com/planlibre/events/spider-zed-et-justeniels"
+     "titre": "SLIFT + HEY COLOSSUS + MYAR",
+     "date": "2026-12-05",
+     "url": "https://www.heretik-magazine.fr/event-details/slift-hey-colossus-myar"
     }
    ],
    "pertinence": 3,
-   "score": 159
+   "score": 177
   },
   {
    "id": "ee20a24fd7f070ef",
@@ -339,8 +764,8 @@
    "site": "http://muzzix.info/M-A-VACarm-Pauline-Weidmann-FR-Julien-Claire-Julien-Desprez-Claire-Gapenne-FR-2472",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 39,
-   "nb_style": 15,
+   "nb_concerts": 43,
+   "nb_style": 19,
    "scenes_ouvertes": 12,
    "exemples": [
     {
@@ -365,7 +790,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 105
+   "score": 117
   },
   {
    "id": "c9680b8ac87900e7",
@@ -376,10 +801,15 @@
    "site": "",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 41,
-   "nb_style": 11,
+   "nb_concerts": 43,
+   "nb_style": 13,
    "scenes_ouvertes": 17,
    "exemples": [
+    {
+     "titre": "HUSH + FRAME",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/hush-frame"
+    },
     {
      "titre": "La jam du musical",
      "date": "2026-10-28",
@@ -391,18 +821,13 @@
      "url": "https://openagenda.com/planlibre/events/live-inverness-post-rock-hibou-chevelu-post-rock-instrumental"
     },
     {
-     "titre": "Live: Later 14 (blues, folk, pop, country, bluegrass)",
-     "date": "2026-10-16",
-     "url": "https://openagenda.com/planlibre/events/live-later-14-blues-folk-pop-country-bluegrass"
-    },
-    {
-     "titre": "La jam du musical",
-     "date": "2026-10-14",
-     "url": "https://openagenda.com/planlibre/events/la-jam-du-musical-8581060"
+     "titre": "INVERNESS + HIBOU CHEVELU",
+     "date": "2026-10-24",
+     "url": "https://www.heretik-magazine.fr/event-details/inverness-hibou-chevelu"
     }
    ],
    "pertinence": 3,
-   "score": 105
+   "score": 111
   },
   {
    "id": "3ec3cd2938a240a0",
@@ -444,6 +869,44 @@
    "score": 91
   },
   {
+   "id": "df8360a11b76b9b3",
+   "nom": "Le High Voltage Bar",
+   "ville": "Lille",
+   "adresse": "151 Rue Solférino, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 28,
+   "nb_style": 28,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "CLARIOBSCURA + POLAR FOX",
+     "date": "2026-12-18",
+     "url": "https://www.heretik-magazine.fr/event-details/clariobscura-polar-fox"
+    },
+    {
+     "titre": "THE LADYBOYS + BROTHERS IN PAIN",
+     "date": "2026-12-20",
+     "url": "https://www.heretik-magazine.fr/event-details/the-ladyboys-brothers-in-pain-1"
+    },
+    {
+     "titre": "BEYOND THE HATRED + GOD AGAINST HUMANITY",
+     "date": "2027-01-08",
+     "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-god-against-humanity"
+    },
+    {
+     "titre": "ANGRY BEARDED + ZIARD BREAKERS",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/angry-bearded-ziard-breakers"
+    }
+   ],
+   "pertinence": 3,
+   "score": 84,
+   "source": "Heretik Magazine"
+  },
+  {
    "id": "c1dcd86be5b212d6",
    "nom": "Le Splendid",
    "ville": "Lille",
@@ -452,8 +915,8 @@
    "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/62940",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 51,
-   "nb_style": 4,
+   "nb_concerts": 54,
+   "nb_style": 7,
    "scenes_ouvertes": 0,
    "exemples": [
     {
@@ -478,7 +941,44 @@
     }
    ],
    "pertinence": 3,
-   "score": 63
+   "score": 72
+  },
+  {
+   "id": "a6bc159ce256bf21",
+   "nom": "La Bulle Café",
+   "ville": "Lille",
+   "adresse": "47/49 rue d'Arras, Lille",
+   "distance": 1,
+   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/63435",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 30,
+   "nb_style": 14,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Edouard Bielle",
+     "date": "2027-01-22",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/edouard-bielle-4557011"
+    },
+    {
+     "titre": "ESTL",
+     "date": "2027-02-09",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/estl"
+    },
+    {
+     "titre": "HUBRIS + PENROSE PROCESS",
+     "date": "2027-02-17",
+     "url": "https://www.heretik-magazine.fr/event-details/hubris-penrose-process"
+    },
+    {
+     "titre": "Marie Jay",
+     "date": "2026-12-10",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/marie-jay"
+    }
+   ],
+   "pertinence": 3,
+   "score": 59
   },
   {
    "id": "3aa4f9baa5729a3d",
@@ -558,6 +1058,43 @@
    "score": 55
   },
   {
+   "id": "8f51b06ee3c5e006",
+   "nom": "La Cave aux poètes",
+   "ville": "Roubaix",
+   "adresse": "16 rue du grand chemin Roubaix",
+   "distance": 10,
+   "site": "https://caveauxpoetes.com/evenement/andeol-1ere-partie/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 18,
+   "nb_style": 12,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Tracy De Sà + iNi",
+     "date": "2027-01-21",
+     "url": "https://openagenda.com/shotgun/events/tracy-de-sa-ini"
+    },
+    {
+     "titre": "Feathers in dub #4",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/shotgun/events/feathers-in-dub-4"
+    },
+    {
+     "titre": "Le Talu + Rolli",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/region-hauts-de-france/events/le-talu-rolli"
+    },
+    {
+     "titre": "Le Talu + Rolli",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/shotgun/events/le-talu-rolli-2999596"
+    }
+   ],
+   "pertinence": 3,
+   "score": 51
+  },
+  {
    "id": "23c181f522486bcc",
    "nom": "Le Grand Sud",
    "ville": "Lille",
@@ -599,41 +1136,42 @@
    "score": 45
   },
   {
-   "id": "8f51b06ee3c5e006",
-   "nom": "La Cave aux poètes",
-   "ville": "Roubaix",
-   "adresse": "16 rue du grand chemin Roubaix",
-   "distance": 10,
-   "site": "https://caveauxpoetes.com/evenement/andeol-1ere-partie/",
+   "id": "2ef8a6ea2067bff4",
+   "nom": "Le Black Lab",
+   "ville": "Wasquehal",
+   "adresse": "8 Rue des Champs, 59290 Wasquehal, France",
+   "distance": null,
+   "site": "",
    "telephone": "",
    "emails": [],
    "nb_concerts": 15,
-   "nb_style": 9,
+   "nb_style": 15,
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Tracy De Sà + iNi",
-     "date": "2027-01-21",
-     "url": "https://openagenda.com/shotgun/events/tracy-de-sa-ini"
+     "titre": "RHAPSODY OF FIRE + SERIOUS BLACK + SUBMASQ + AEON GODS + ROCK OUT",
+     "date": "2027-01-14",
+     "url": "https://www.heretik-magazine.fr/event-details/rhapsody-of-fire-serious-black-submasq-aeon-gods-rock-out"
     },
     {
-     "titre": "Feathers in dub #4",
-     "date": "2026-12-11",
-     "url": "https://openagenda.com/shotgun/events/feathers-in-dub-4"
+     "titre": "RESOLVE + SILENT PLANET + SPLEEN",
+     "date": "2027-01-29",
+     "url": "https://www.heretik-magazine.fr/event-details/resolve-silent-planet-spleen"
     },
     {
-     "titre": "Le Talu + Rolli",
-     "date": "2026-11-20",
-     "url": "https://openagenda.com/region-hauts-de-france/events/le-talu-rolli"
+     "titre": "REVNOIR + ICE SEALED EYES",
+     "date": "2027-02-06",
+     "url": "https://www.heretik-magazine.fr/event-details/revnoir-ice-sealed-eyes"
     },
     {
-     "titre": "Le Talu + Rolli",
-     "date": "2026-11-20",
-     "url": "https://openagenda.com/shotgun/events/le-talu-rolli-2999596"
+     "titre": "DIRTY SOUND MAGNET",
+     "date": "2026-11-27",
+     "url": "https://www.heretik-magazine.fr/event-details/dirty-sound-magnet-1"
     }
    ],
    "pertinence": 3,
-   "score": 42
+   "score": 45,
+   "source": "Heretik Magazine"
   },
   {
    "id": "afe5e775c1b18970",
@@ -675,6 +1213,80 @@
    ],
    "pertinence": 1,
    "score": 40
+  },
+  {
+   "id": "060e6bbdbd5c472f",
+   "nom": "La Brat Cave",
+   "ville": "Lille",
+   "adresse": "113 Rue Barthélémy Delespaul, 59000 Lille, France",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 13,
+   "nb_style": 13,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "REMEMBER THE LIGHT + DERELICTS + DEEP SHOUT",
+     "date": "2027-02-04",
+     "url": "https://www.heretik-magazine.fr/event-details/remember-the-light-derelicts-deep-shout"
+    },
+    {
+     "titre": "Downterra + guest - Brat Cave, Lille",
+     "date": "2026-12-12",
+     "url": "https://openagenda.com/shotgun/events/downterra-guest-brat-cave-lille"
+    },
+    {
+     "titre": "DOWNTERRA + THE DISLOCKERS + THROUGH THE VOID",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/downterra-the-dislockers-through-the-void"
+    },
+    {
+     "titre": "CARDINALS FOLLY + SLOTH TEMPLE  + BLÊME",
+     "date": "2026-12-10",
+     "url": "https://www.heretik-magazine.fr/event-details/cardinals-folly-sloth-temple-bleme"
+    }
+   ],
+   "pertinence": 3,
+   "score": 40
+  },
+  {
+   "id": "36ff44006852a7bc",
+   "nom": "La Condition Publique",
+   "ville": "Roubaix",
+   "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
+   "distance": 11,
+   "site": "http://www.laconditionpublique.com",
+   "telephone": "03 28 33 48 33",
+   "emails": [],
+   "nb_concerts": 19,
+   "nb_style": 7,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ULTRA VOMIT - ROUBAIX",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/shotgun/events/ultra-vomit-roubaix"
+    },
+    {
+     "titre": "ULTRA VOMIT",
+     "date": "2027-02-19",
+     "url": "https://www.heretik-magazine.fr/event-details/ultra-vomit-4"
+    },
+    {
+     "titre": "ULTRA VOMIT",
+     "date": "2027-02-20",
+     "url": "https://www.heretik-magazine.fr/event-details/ultra-vomit-3"
+    },
+    {
+     "titre": "Rounhaa - Roubaix - La Condition Publique",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/shotgun/events/rounhaa-roubaix-la-condition-publique"
+    }
+   ],
+   "pertinence": 3,
+   "score": 38
   },
   {
    "id": "25e0b9146082c7e3",
@@ -754,78 +1366,43 @@
    "score": 34
   },
   {
-   "id": "36ff44006852a7bc",
-   "nom": "La Condition Publique",
-   "ville": "Roubaix",
-   "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
-   "distance": 11,
-   "site": "http://www.laconditionpublique.com",
-   "telephone": "03 28 33 48 33",
-   "emails": [],
-   "nb_concerts": 17,
+   "id": "9b87196c19a26977",
+   "nom": "Le Grand Mix",
+   "ville": "Tourcoing",
+   "adresse": "5 Place Notre Dame 59200 Tourcoing",
+   "distance": 12,
+   "site": "https://legrandmix.com/fr",
+   "telephone": "0320701000",
+   "emails": [
+    "ludotheque@ville-tourcoing.fr"
+   ],
+   "nb_concerts": 10,
    "nb_style": 5,
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "ULTRA VOMIT - ROUBAIX",
-     "date": "2027-02-19",
-     "url": "https://openagenda.com/shotgun/events/ultra-vomit-roubaix"
+     "titre": "THE OCEAN + A.A. WILLIAMS",
+     "date": "2027-01-28",
+     "url": "https://www.heretik-magazine.fr/event-details/the-ocean-a-a-williams"
     },
     {
-     "titre": "Aupinard à Roubaix",
-     "date": "2027-02-25",
-     "url": "https://openagenda.com/shotgun/events/aupinard-a-roubaix"
+     "titre": "FRAGILE + ADIEU SOLEIL",
+     "date": "2027-02-13",
+     "url": "https://www.heretik-magazine.fr/event-details/fragile-adieu-soleil"
     },
     {
-     "titre": "DANYL - ROUBAIX",
-     "date": "2027-03-31",
-     "url": "https://openagenda.com/shotgun/events/danyl-roubaix"
+     "titre": "LUSHE à Tourcoing",
+     "date": "2027-04-09",
+     "url": "https://openagenda.com/shotgun/events/lushe-a-tourcoing"
     },
     {
-     "titre": "Rounhaa - Roubaix - La Condition Publique",
-     "date": "2026-10-30",
-     "url": "https://openagenda.com/shotgun/events/rounhaa-roubaix-la-condition-publique"
+     "titre": "10 ans ! Fanfaraï Big Band + Karaoké de bled + Ben Bella Jazz",
+     "date": "2026-11-21",
+     "url": "https://openagenda.com/musee-des-ecoles/events/fanfarai-big-band-karaoke-de-bled-ben-bella-jazz"
     }
    ],
    "pertinence": 3,
-   "score": 32
-  },
-  {
-   "id": "a6bc159ce256bf21",
-   "nom": "La Bulle Café",
-   "ville": "Lille",
-   "adresse": "47/49 rue d'Arras, Lille",
-   "distance": 1,
-   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/63435",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 18,
-   "nb_style": 2,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Edouard Bielle",
-     "date": "2027-01-22",
-     "url": "https://openagenda.com/tu-metonnes-productions/events/edouard-bielle-4557011"
-    },
-    {
-     "titre": "ESTL",
-     "date": "2027-02-09",
-     "url": "https://openagenda.com/tu-metonnes-productions/events/estl"
-    },
-    {
-     "titre": "26Keuss",
-     "date": "2027-03-11",
-     "url": "https://openagenda.com/tu-metonnes-productions/events/26keuss-9632946"
-    },
-    {
-     "titre": "Marie Jay",
-     "date": "2026-12-10",
-     "url": "https://openagenda.com/tu-metonnes-productions/events/marie-jay"
-    }
-   ],
-   "pertinence": 3,
-   "score": 23
+   "score": 20
   },
   {
    "id": "7918bda8d2e703bf",
@@ -904,6 +1481,44 @@
    ],
    "pertinence": 3,
    "score": 18
+  },
+  {
+   "id": "40f2570029fca345",
+   "nom": "Le 1001 Bières",
+   "ville": "Amiens",
+   "adresse": "3 Rue du Soleil Levant, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 6,
+   "nb_style": 6,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ELECTRIC JAGUAR BABY + MOONSTONE",
+     "date": "2026-12-04",
+     "url": "https://www.heretik-magazine.fr/event-details/electric-jaguar-baby-moonstone"
+    },
+    {
+     "titre": "GREYBORN + THE ANTINOISE LEAGUE",
+     "date": "2026-11-20",
+     "url": "https://www.heretik-magazine.fr/event-details/greyborn-the-antinoise-league"
+    },
+    {
+     "titre": "SUNWATER + MOTHER OF THE SUN",
+     "date": "2026-11-06",
+     "url": "https://www.heretik-magazine.fr/event-details/sunwater-mother-of-the-sun"
+    },
+    {
+     "titre": "HALLOWEEN METAL FEST",
+     "date": "2026-10-30",
+     "url": "https://www.heretik-magazine.fr/event-details/halloween-metal-fest"
+    }
+   ],
+   "pertinence": 3,
+   "score": 18,
+   "source": "Heretik Magazine"
   },
   {
    "id": "c3e811baafa655ea",
@@ -1058,6 +1673,158 @@
    "score": 15
   },
   {
+   "id": "4734a3c66fdc4824",
+   "nom": "Le Circus",
+   "ville": "Lille",
+   "adresse": "13 Rue Henri Kolb, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 5,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DETHSCEND + SWAMP EVIL",
+     "date": "2027-01-08",
+     "url": "https://www.heretik-magazine.fr/event-details/dethscend-swamp-evil"
+    },
+    {
+     "titre": "PELMWORK + MiNDGRiEF + DIMM SUNN",
+     "date": "2026-11-06",
+     "url": "https://www.heretik-magazine.fr/event-details/pelmwork-mindgrief-dimm-sunn"
+    },
+    {
+     "titre": "PELMWORK + MiNDGRiEF + DIMM SUNN",
+     "date": "2026-11-06",
+     "url": "https://www.heretik-magazine.fr/event-details/pelmwork-mindgrief-dimm-sunn-1"
+    },
+    {
+     "titre": "CLINTCH + DEADLY SILENT",
+     "date": "2026-10-03",
+     "url": "https://www.heretik-magazine.fr/event-details/clintch-deadly-silent"
+    }
+   ],
+   "pertinence": 3,
+   "score": 15,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "e6d934b7506da130",
+   "nom": "La Cave de Monsieur Guy",
+   "ville": "Boulogne-Sur-Mer",
+   "adresse": "4/6 Rue de Lille, 62200 Boulogne-sur-Mer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 5,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "TRONCKH + HEAT CRUISE",
+     "date": "2026-12-20",
+     "url": "https://www.heretik-magazine.fr/event-details/tronckh-heat-cruise"
+    },
+    {
+     "titre": "NOVEMBER + INSURGENT",
+     "date": "2026-11-29",
+     "url": "https://www.heretik-magazine.fr/event-details/november-insurgent"
+    },
+    {
+     "titre": "FOOLS FERGUSON + BLOODY JENNY",
+     "date": "2026-11-15",
+     "url": "https://www.heretik-magazine.fr/event-details/fools-ferguson-bloody-jenny"
+    },
+    {
+     "titre": "SHOOT THE SINGERS",
+     "date": "2026-10-25",
+     "url": "https://www.heretik-magazine.fr/event-details/shoot-the-singers"
+    }
+   ],
+   "pertinence": 3,
+   "score": 15,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "4d477ff82493f56a",
+   "nom": "La Brasserie Breweppes",
+   "ville": "Herlies",
+   "adresse": "10 Rue des Charrons, 59134 Herlies, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 5,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "GOODGRIEF + BLACK OLD SOUND",
+     "date": "2026-12-18",
+     "url": "https://www.heretik-magazine.fr/event-details/goodgrief-black-old-sound"
+    },
+    {
+     "titre": "SATYAM + HELLEBORE",
+     "date": "2026-12-04",
+     "url": "https://www.heretik-magazine.fr/event-details/satyam-hellebore"
+    },
+    {
+     "titre": "BREAKHEAD + BOMBER",
+     "date": "2026-11-13",
+     "url": "https://www.heretik-magazine.fr/event-details/breakhead-bomber-1"
+    },
+    {
+     "titre": "THE HOLLA WEG + LAST VIRGIN BONITAS",
+     "date": "2026-11-03",
+     "url": "https://www.heretik-magazine.fr/event-details/the-holla-weg-last-virgin-bonitas"
+    }
+   ],
+   "pertinence": 3,
+   "score": 15,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "ff57482286820369",
+   "nom": "La Disquerie",
+   "ville": "Béthune",
+   "adresse": "75 Rue Saint-Pry, 62400 Béthune, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 5,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "PELMWORK + FULGUUR + DECAYED DISSONANCE",
+     "date": "2026-12-05",
+     "url": "https://www.heretik-magazine.fr/event-details/pelmwork-fulguur-decayed-dissonance"
+    },
+    {
+     "titre": "COAL SUN + 2 + MAVO",
+     "date": "2026-11-14",
+     "url": "https://www.heretik-magazine.fr/event-details/coal-sun-2-mavo"
+    },
+    {
+     "titre": "NOT ON TV + BÏUR",
+     "date": "2026-11-07",
+     "url": "https://www.heretik-magazine.fr/event-details/not-on-tv-biur"
+    },
+    {
+     "titre": "BLACK RIVER SONS",
+     "date": "2026-10-03",
+     "url": "https://www.heretik-magazine.fr/event-details/black-river-sons-3"
+    }
+   ],
+   "pertinence": 3,
+   "score": 15,
+   "source": "Heretik Magazine"
+  },
+  {
    "id": "87f4d18551ff215e",
    "nom": "Théâtre Sébastopol",
    "ville": "lille",
@@ -1095,6 +1862,43 @@
    "score": 14
   },
   {
+   "id": "2ac62dfd5c411dcc",
+   "nom": "La Ferme d'en Haut",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "268 rue Jules Guesde, 59650 Villeneuve d'Ascq",
+   "distance": 5,
+   "site": "https://reservations.villeneuvedascq.fr/event/la-ferme-d-en-haut-3-eme-trimestre",
+   "telephone": "03 20 31 90 50",
+   "emails": [],
+   "nb_concerts": 14,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert jazz : Shooqa 22 proposé par Jazz à Véd’à",
+     "date": "2026-12-13",
+     "url": "https://openagenda.com/region-hauts-de-france/events/concert-jazz-shooqa-22-propose-par-jazz-a-veda"
+    },
+    {
+     "titre": "Classique à la Ferme avec Vivat Musica",
+     "date": "2026-12-06",
+     "url": "https://openagenda.com/region-hauts-de-france/events/classique-a-la-ferme-avec-vivat-musica-8824621"
+    },
+    {
+     "titre": "Concert Jessica93 + Seedy Liars + Real Farmer, 20éme éditions de Tour de Chauffe",
+     "date": "2026-11-19",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/concert-jessica93-seedy-liars-20eme-editions-de-tour-de-chauffe"
+    },
+    {
+     "titre": "JESSICA93 + SEEDY LIARS",
+     "date": "2026-11-19",
+     "url": "https://www.heretik-magazine.fr/event-details/jessica93-seedy-liars"
+    }
+   ],
+   "pertinence": 3,
+   "score": 13
+  },
+  {
    "id": "208de2e58fb4c62c",
    "nom": "Kodz",
    "ville": "Englos",
@@ -1130,6 +1934,120 @@
    ],
    "pertinence": 3,
    "score": 13
+  },
+  {
+   "id": "4bd9196e175db1dc",
+   "nom": "Le Bidule",
+   "ville": "Lille",
+   "adresse": "19 Rue Henri Kolb, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 4,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DEEP SHOUT + SYNDROME BAZAR",
+     "date": "2026-12-18",
+     "url": "https://www.heretik-magazine.fr/event-details/deep-shout-syndrome-bazar"
+    },
+    {
+     "titre": "BEYOND THE HATRED + BREAKHEAD",
+     "date": "2026-12-04",
+     "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-breakhead"
+    },
+    {
+     "titre": "ONE NIGHT AWAY + TWO WOLVES IN ALASKA + DEADLY SILENT",
+     "date": "2026-11-07",
+     "url": "https://www.heretik-magazine.fr/event-details/one-night-away-two-wolves-in-alaska-deadly-silent"
+    },
+    {
+     "titre": "MINDGRIEF + TREVOR 404",
+     "date": "2026-10-16",
+     "url": "https://www.heretik-magazine.fr/event-details/mindgrief-trevor-404"
+    }
+   ],
+   "pertinence": 3,
+   "score": 12,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "6b01459a469f944a",
+   "nom": "Le Canotier",
+   "ville": "Dunkerque",
+   "adresse": "70 Rue Paul Doumer, 59240 Dunkerque, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 4,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NO SLEEP TILL DAWN + DEAD OILS",
+     "date": "2026-12-19",
+     "url": "https://www.heretik-magazine.fr/event-details/no-sleep-till-dawn-dead-oils"
+    },
+    {
+     "titre": "MAMA YOUTH + BLOODY JENNY",
+     "date": "2026-12-05",
+     "url": "https://www.heretik-magazine.fr/event-details/mama-youth-bloody-jenny"
+    },
+    {
+     "titre": "SHOOT THE SINGERS",
+     "date": "2026-10-24",
+     "url": "https://www.heretik-magazine.fr/event-details/shoot-the-singers-1"
+    },
+    {
+     "titre": "COULD SEED",
+     "date": "2026-09-04",
+     "url": "https://www.heretik-magazine.fr/event-details/could-seed"
+    }
+   ],
+   "pertinence": 3,
+   "score": 12,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "aa829e2933d54763",
+   "nom": "La Lune des Pirates",
+   "ville": "Amiens",
+   "adresse": "58 Bis Rue St Leu, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 4,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "TRIGGERFINGER",
+     "date": "2027-01-28",
+     "url": "https://www.heretik-magazine.fr/event-details/triggerfinger"
+    },
+    {
+     "titre": "SYCOMORE + BLUERAILROADS",
+     "date": "2026-11-27",
+     "url": "https://www.heretik-magazine.fr/event-details/sycomore-bluerailroads"
+    },
+    {
+     "titre": "VIOLENT SADIE MODE",
+     "date": "2026-11-12",
+     "url": "https://www.heretik-magazine.fr/event-details/violent-sadie-mode"
+    },
+    {
+     "titre": "ANA POPOVIC + MASSTØ",
+     "date": "2026-11-04",
+     "url": "https://www.heretik-magazine.fr/event-details/ana-popovic-massto"
+    }
+   ],
+   "pertinence": 3,
+   "score": 12,
+   "source": "Heretik Magazine"
   },
   {
    "id": "bc0ec62e4f372b95",
@@ -1208,43 +2126,6 @@
    "score": 10
   },
   {
-   "id": "2ac62dfd5c411dcc",
-   "nom": "La Ferme d'en Haut",
-   "ville": "Villeneuve-d'Ascq",
-   "adresse": "268 rue Jules Guesde, 59650 Villeneuve d'Ascq",
-   "distance": 5,
-   "site": "https://reservations.villeneuvedascq.fr/event/la-ferme-d-en-haut-3-eme-trimestre",
-   "telephone": "03 20 31 90 50",
-   "emails": [],
-   "nb_concerts": 13,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Concert jazz : Shooqa 22 proposé par Jazz à Véd’à",
-     "date": "2026-12-13",
-     "url": "https://openagenda.com/region-hauts-de-france/events/concert-jazz-shooqa-22-propose-par-jazz-a-veda"
-    },
-    {
-     "titre": "Classique à la Ferme avec Vivat Musica",
-     "date": "2026-12-06",
-     "url": "https://openagenda.com/region-hauts-de-france/events/classique-a-la-ferme-avec-vivat-musica-8824621"
-    },
-    {
-     "titre": "Concert Jessica93 + Seedy Liars + Real Farmer, 20éme éditions de Tour de Chauffe",
-     "date": "2026-11-19",
-     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/concert-jessica93-seedy-liars-20eme-editions-de-tour-de-chauffe"
-    },
-    {
-     "titre": "Soirée \"En attendant le grand soir\" + \"Lbrzl, et nous regardons ailleurs\", par la Cie La Vache bleue dans le cadre du week-end mANIFESTE",
-     "date": "2026-11-13",
-     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/soiree-en-attendant-le-grand-soir-lbrzl-et-nous-regardons-ailleurs-par-la-cie-la-vache-bleue"
-    }
-   ],
-   "pertinence": 2,
-   "score": 10
-  },
-  {
    "id": "2fa2d56c41c46b32",
    "nom": "le BUNKER PAILLETTES",
    "ville": "Hallennes-lez-Haubourdin",
@@ -1295,11 +2176,6 @@
    "scenes_ouvertes": 1,
    "exemples": [
     {
-     "titre": "Le Liban de Serge Najjar - Photographie, Architecture, Abstraction",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/saison-mediterranee-2026/events/le-liban-de-serge-najjar-photographie-architecture-abstraction-4823057"
-    },
-    {
      "titre": "Brunch | Street food tunisienne",
      "date": "2027-01-17",
      "url": "https://openagenda.com/musee-des-ecoles/events/brunch-or-street-food-tunisienne"
@@ -1313,6 +2189,48 @@
      "titre": "FAKIR TRIO",
      "date": "2026-11-22",
      "url": "https://openagenda.com/musee-des-ecoles/events/fakir-trio-924909"
+    },
+    {
+     "titre": "Le Liban de Serge Najjar - Photographie, Architecture, Abstraction",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/saison-mediterranee-2026/events/le-liban-de-serge-najjar-photographie-architecture-abstraction-4823057"
+    }
+   ],
+   "pertinence": 3,
+   "score": 10
+  },
+  {
+   "id": "1d01551619371b14",
+   "nom": "Le Passage à Niveaux",
+   "ville": "Béthune",
+   "adresse": "30 rue Henri Barbusse 62400\tBéthune",
+   "distance": 32,
+   "site": "https://cats-lenvol.com/le-passage-a-niveaux/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 6,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "OVERDRIVERS + ANTENOX",
+     "date": "2027-01-08",
+     "url": "https://www.heretik-magazine.fr/event-details/overdrivers-antenox-1"
+    },
+    {
+     "titre": "OVERDRIVERS + ANTENOX",
+     "date": "2026-11-20",
+     "url": "https://www.heretik-magazine.fr/event-details/overdrivers-antenox"
+    },
+    {
+     "titre": "Jeffy et Emy Stars - In Illo Tempore",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/jeffy-et-emy-stars-in-illo-tempore"
+    },
+    {
+     "titre": "Concert Matt Van T.",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/concert-matt-van"
     }
    ],
    "pertinence": 3,
@@ -1427,6 +2345,171 @@
    ],
    "pertinence": 1,
    "score": 9
+  },
+  {
+   "id": "43b59935c97b25fe",
+   "nom": "Les 4Écluses",
+   "ville": "Dunkerque",
+   "adresse": "Rue de la Cunette, 59140 Dunkerque, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NATURE MORTE + MÜRRMÜRR + LIMBES",
+     "date": "2027-01-15",
+     "url": "https://www.heretik-magazine.fr/event-details/nature-morte-murrmurr-limbes"
+    },
+    {
+     "titre": "THE LAST INTERNATIONAL + ONE NIGHT AWAY",
+     "date": "2027-02-27",
+     "url": "https://www.heretik-magazine.fr/event-details/the-last-international-one-night-away"
+    },
+    {
+     "titre": "GET THE SHOT + INSURGENT",
+     "date": "2026-11-02",
+     "url": "https://www.heretik-magazine.fr/event-details/get-the-shot-insurgent"
+    }
+   ],
+   "pertinence": 3,
+   "score": 9,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "78ea774c81a7dbe4",
+   "nom": "Le Poche",
+   "ville": "Béthune",
+   "adresse": "Rue Fernand Bar, 62400 Béthune, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "FUSION FEST",
+     "date": "2027-01-29",
+     "url": "https://www.heretik-magazine.fr/event-details/fusion-fest"
+    },
+    {
+     "titre": "DOODSESKADER + NEMODE",
+     "date": "2026-10-01",
+     "url": "https://www.heretik-magazine.fr/event-details/doodseskader-nemode"
+    },
+    {
+     "titre": "SUPURATION + Guest",
+     "date": "2026-09-22",
+     "url": "https://www.heretik-magazine.fr/event-details/supuration-guest"
+    }
+   ],
+   "pertinence": 3,
+   "score": 9,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "09cf47a6557a74a3",
+   "nom": "Le Old Dirty Biniou",
+   "ville": "Lille",
+   "adresse": "45 Rue des Postes, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "MAQUINARIA INCENDIARIA + BAZENDOR ALI + CLEANCORE KILLER",
+     "date": "2026-11-12",
+     "url": "https://www.heretik-magazine.fr/event-details/maquinaria-incendiaria-bazendor-ali-cleancore-killer"
+    },
+    {
+     "titre": "HEKTIKS  + WAVE OF FEAR  + KHLORE",
+     "date": "2026-09-21",
+     "url": "https://www.heretik-magazine.fr/event-details/hektiks-wave-of-fear-khlore"
+    },
+    {
+     "titre": "CATASTROPHE + COLUMBA TRISTE + CLEANCORE KILLER",
+     "date": "2026-08-18",
+     "url": "https://www.heretik-magazine.fr/event-details/catastrophe-columba-triste-cleancore-killer"
+    }
+   ],
+   "pertinence": 3,
+   "score": 9,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "93ecb77ba54eb3dd",
+   "nom": "Le Centre Culturel Libertaire",
+   "ville": "Lille",
+   "adresse": "4 Rue de Colmar, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "30 000 MONKIES + OTTO RUTH",
+     "date": "2026-11-22",
+     "url": "https://www.heretik-magazine.fr/event-details/30-000-monkies-otto-ruth"
+    },
+    {
+     "titre": "SILICATE FEST SHOW",
+     "date": "2026-11-07",
+     "url": "https://www.heretik-magazine.fr/event-details/silicate-fest-show"
+    },
+    {
+     "titre": "GIMIC + VELUMIUM + SHART DIVISION",
+     "date": "2026-11-05",
+     "url": "https://www.heretik-magazine.fr/event-details/gimic-velumium-shart-division"
+    }
+   ],
+   "pertinence": 3,
+   "score": 9,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "541e50e5e247c2e7",
+   "nom": "La Taverne Elektrik",
+   "ville": "Amiens",
+   "adresse": "54 Rue St Leu, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "IMMATURES + STYGMATE",
+     "date": "2026-11-20",
+     "url": "https://www.heretik-magazine.fr/event-details/immatures-stygmate"
+    },
+    {
+     "titre": "POLYGHON + DJINNFALL",
+     "date": "2026-10-10",
+     "url": "https://www.heretik-magazine.fr/event-details/polyghon-djinnfall"
+    },
+    {
+     "titre": "PROGRESS + CHASING + HANOMALIA",
+     "date": "2026-09-12",
+     "url": "https://www.heretik-magazine.fr/event-details/progress-chasing-hanomalia"
+    }
+   ],
+   "pertinence": 3,
+   "score": 9,
+   "source": "Heretik Magazine"
   },
   {
    "id": "a6d0277fb231b325",
@@ -1575,45 +2658,6 @@
      "titre": "Manœuvres sentimentales - concert",
      "date": "2026-05-30",
      "url": "https://openagenda.com/eurometropolis-lille-kortrijk-tournai/events/manoeuvres-sentimentales-concert"
-    }
-   ],
-   "pertinence": 2,
-   "score": 8
-  },
-  {
-   "id": "9b87196c19a26977",
-   "nom": "Le Grand Mix",
-   "ville": "Tourcoing",
-   "adresse": "5 Place Notre Dame 59200 Tourcoing",
-   "distance": 12,
-   "site": "https://legrandmix.com/fr",
-   "telephone": "0320701000",
-   "emails": [
-    "ludotheque@ville-tourcoing.fr"
-   ],
-   "nb_concerts": 6,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "LUSHE à Tourcoing",
-     "date": "2027-04-09",
-     "url": "https://openagenda.com/shotgun/events/lushe-a-tourcoing"
-    },
-    {
-     "titre": "Paolo.",
-     "date": "2027-04-14",
-     "url": "https://openagenda.com/tu-metonnes-productions/events/paolo-5484621"
-    },
-    {
-     "titre": "10 ans ! Fanfaraï Big Band + Karaoké de bled + Ben Bella Jazz",
-     "date": "2026-11-21",
-     "url": "https://openagenda.com/musee-des-ecoles/events/fanfarai-big-band-karaoke-de-bled-ben-bella-jazz"
-    },
-    {
-     "titre": "Projection du documentaire : « Welcome to Portishead » (réalisé par Pascal Signolet, 1998)",
-     "date": "2026-09-20",
-     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/projection-du-documentaire-welcome-to-portishead-realise-par-pascal-signolet-1998"
     }
    ],
    "pertinence": 2,
@@ -1874,6 +2918,33 @@
     }
    ],
    "pertinence": 1,
+   "score": 7
+  },
+  {
+   "id": "b5f3615193880162",
+   "nom": "Le Métaphone",
+   "ville": "Oignies",
+   "adresse": "Rue Alain Bashung, 62590 Oignies, France",
+   "distance": 19,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "JAHNERATION - OIGNIES",
+     "date": "2027-03-27",
+     "url": "https://openagenda.com/shotgun/events/jahneration-oignies"
+    },
+    {
+     "titre": "LES WAMPAS + NURSE'S DEAD BODIES",
+     "date": "2026-11-15",
+     "url": "https://www.heretik-magazine.fr/event-details/les-wampas-nurses-dead-bodies"
+    }
+   ],
+   "pertinence": 3,
    "score": 7
   },
   {
@@ -2212,6 +3283,314 @@
    "score": 6
   },
   {
+   "id": "2109201de13530f6",
+   "nom": "Le PACBO",
+   "ville": "Orchies",
+   "adresse": "3 Rue des Trois Bonniers Marins, 59310 Orchies, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ROCN'N POTES FESTIVAL - 10ème EDITION",
+     "date": "2027-02-06",
+     "url": "https://www.heretik-magazine.fr/event-details/rocnn-potes-festival-10eme-edition"
+    },
+    {
+     "titre": "L'ENFRANCE DU ROCK # 8",
+     "date": "2026-10-09",
+     "url": "https://www.heretik-magazine.fr/event-details/lenfrance-du-rock-8"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "ca8c33cf9313f0b7",
+   "nom": "Le Caf&Diskaire",
+   "ville": "Lille",
+   "adresse": "79 Rue Colbert, 59800 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "LOREM IPSUM + FRAME",
+     "date": "2026-11-28",
+     "url": "https://www.heretik-magazine.fr/event-details/lorem-ipsum-frame"
+    },
+    {
+     "titre": "MISERE + BAD ARCHITECTS",
+     "date": "2026-10-24",
+     "url": "https://www.heretik-magazine.fr/event-details/misere-bad-architects"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1d760779c73cce6f",
+   "nom": "Le Baragouin",
+   "ville": "Douai",
+   "adresse": "26 Rue des Clarisses, 59500 Douai, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BEYOND THE HATRED + HANK IS DEAD",
+     "date": "2026-12-19",
+     "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-hank-is-dead"
+    },
+    {
+     "titre": "THE REPLOIDS + FAT PUNK SAUSAGE",
+     "date": "2026-09-26",
+     "url": "https://www.heretik-magazine.fr/event-details/the-reploids-fat-punk-sausage"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "a12882c09464d3c8",
+   "nom": "Le D.N.D. BAR",
+   "ville": "Dunkerque",
+   "adresse": "3 Pl. Jeanne d'Arc, 59140 Dunkerque, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "COULD SEED",
+     "date": "2026-11-05",
+     "url": "https://www.heretik-magazine.fr/event-details/could-seed-1"
+    },
+    {
+     "titre": "POHL + OGIVES BIG BAND",
+     "date": "2026-10-16",
+     "url": "https://www.heretik-magazine.fr/event-details/pohl-ogives-big-band"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "4288c8e63eab395c",
+   "nom": "Le Lyautey",
+   "ville": "Lille",
+   "adresse": "12 Rue de Wazemmes, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DESTROY PUTAS",
+     "date": "2026-11-07",
+     "url": "https://www.heretik-magazine.fr/event-details/destroy-putas"
+    },
+    {
+     "titre": "EGONE",
+     "date": "2026-10-23",
+     "url": "https://www.heretik-magazine.fr/event-details/egone"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "5a06f01b5195fea7",
+   "nom": "La Civette",
+   "ville": "Le Quesnoy",
+   "adresse": "48 Rue du Maréchal Joffre, 59530 Le Quesnoy, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NOISE SOCIETY + BOMBER",
+     "date": "2026-10-17",
+     "url": "https://www.heretik-magazine.fr/event-details/noise-society-bomber"
+    },
+    {
+     "titre": "AS I SLITHER + NOVOST + THE FALLING TAPE",
+     "date": "2026-08-22",
+     "url": "https://www.heretik-magazine.fr/event-details/as-i-slither-novost-the-falling-tape"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "5a14be6c85214efb",
+   "nom": "Les Sarrazins",
+   "ville": "Lille",
+   "adresse": "52,54 Rue des Sarrazins, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BÏUR",
+     "date": "2026-10-04",
+     "url": "https://www.heretik-magazine.fr/event-details/biur-2"
+    },
+    {
+     "titre": "RACKET CORP + TRONCKH",
+     "date": "2026-09-20",
+     "url": "https://www.heretik-magazine.fr/event-details/racket-corp-tronckh-1"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "cdd47f2493c0d266",
+   "nom": "Le Pharos",
+   "ville": "Arras",
+   "adresse": "4 Rue Charles Péguy, 62000 Arras, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BARAK'FEST # 6",
+     "date": "2026-11-28",
+     "url": "https://www.heretik-magazine.fr/event-details/barakfest-6"
+    },
+    {
+     "titre": "WUCAN + MYAR",
+     "date": "2026-10-23",
+     "url": "https://www.heretik-magazine.fr/event-details/wucan-myar"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "927f3370df71fcb2",
+   "nom": "Le Middle",
+   "ville": "Boulogne-Sur-Mer",
+   "adresse": "60 Grande Rue, 62200 Boulogne-sur-Mer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BROKEN SHOULDERS + UNDERLYING WRATH",
+     "date": "2026-10-03",
+     "url": "https://www.heretik-magazine.fr/event-details/broken-shoulders-underlying-wrath"
+    },
+    {
+     "titre": "STONE LEEK + RUSTY BLOOM",
+     "date": "2026-08-31",
+     "url": "https://www.heretik-magazine.fr/event-details/stone-leek-rusty-bloom"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "49c8f81271708591",
+   "nom": "Le Brewpub La Filature",
+   "ville": "Amiens",
+   "adresse": "200 Rue Maberly, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ALBER JUPITER",
+     "date": "2026-09-25",
+     "url": "https://www.heretik-magazine.fr/event-details/alber-jupiter"
+    },
+    {
+     "titre": "BEERON + AS I SLITHER",
+     "date": "2026-09-12",
+     "url": "https://www.heretik-magazine.fr/event-details/beeron-as-i-slither-1"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "d29835fc34efd68b",
+   "nom": "La Taverne du Jean Bart",
+   "ville": "Gravelines",
+   "adresse": "Rte de Calais, 59820 Gravelines, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "FOOL'S PARADISE + INTO THE VOID",
+     "date": "2026-09-12",
+     "url": "https://www.heretik-magazine.fr/event-details/fools-paradise-into-the-void"
+    },
+    {
+     "titre": "NOT ON TV",
+     "date": "2026-08-21",
+     "url": "https://www.heretik-magazine.fr/event-details/not-on-tv-1"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
    "id": "471be66b921d6546",
    "nom": "Palais des beaux-arts",
    "ville": "Lille",
@@ -2454,14 +3833,14 @@
    "scenes_ouvertes": 1,
    "exemples": [
     {
-     "titre": "Je rêvais d'un autre monde",
-     "date": "2026-10-10",
-     "url": "https://openagenda.com/bicentenaire-photographie-fr/events/je-revais-dun-autre-monde-2623332"
-    },
-    {
      "titre": "Expérience backstage : une invitation à découvrir le Frac comme vous ne l’avez jamais vu",
      "date": "2026-10-17",
      "url": "https://openagenda.com/jnarchi-2026-hauts-de-france/events/experience-backstage-une-invitation-a-decouvrir-le-frac-comme-vous-ne-lavez-jamais-vu"
+    },
+    {
+     "titre": "Je rêvais d'un autre monde",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/bicentenaire-photographie-fr/events/je-revais-dun-autre-monde-2623332"
     },
     {
      "titre": "Performance \"Memento vivere\", Compagnie Zaoum",
@@ -2570,28 +3949,6 @@
      "titre": "Concert pop rock",
      "date": "2026-06-21",
      "url": "https://openagenda.com/fetedelamusique2026/events/concert-pop-rock-7046410"
-    }
-   ],
-   "pertinence": 2,
-   "score": 4
-  },
-  {
-   "id": "060e6bbdbd5c472f",
-   "nom": "La Brat Cave",
-   "ville": "Lille",
-   "adresse": "113 Rue Barthélémy Delespaul, 59000 Lille, France",
-   "distance": 1,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Downterra + guest - Brat Cave, Lille",
-     "date": "2026-12-12",
-     "url": "https://openagenda.com/shotgun/events/downterra-guest-brat-cave-lille"
     }
    ],
    "pertinence": 2,
@@ -3044,28 +4401,6 @@
    "score": 4
   },
   {
-   "id": "b5f3615193880162",
-   "nom": "Le Métaphone",
-   "ville": "Oignies",
-   "adresse": "Rue Alain Bashung, 62590 Oignies, France",
-   "distance": 19,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "JAHNERATION - OIGNIES",
-     "date": "2027-03-27",
-     "url": "https://openagenda.com/shotgun/events/jahneration-oignies"
-    }
-   ],
-   "pertinence": 2,
-   "score": 4
-  },
-  {
    "id": "084390784f519612",
    "nom": "Neuf-Berquin",
    "ville": "Neuf-Berquin",
@@ -3085,43 +4420,6 @@
     }
    ],
    "pertinence": 2,
-   "score": 4
-  },
-  {
-   "id": "1d01551619371b14",
-   "nom": "Le Passage à Niveaux",
-   "ville": "Béthune",
-   "adresse": "30 rue Henri Barbusse 62400\tBéthune",
-   "distance": 32,
-   "site": "https://cats-lenvol.com/le-passage-a-niveaux/",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 4,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Jeffy et Emy Stars - In Illo Tempore",
-     "date": "2026-09-12",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/jeffy-et-emy-stars-in-illo-tempore"
-    },
-    {
-     "titre": "Concert Matt Van T.",
-     "date": "2026-09-12",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/concert-matt-van"
-    },
-    {
-     "titre": "Epiphytes - Compagnie Les Chaussons Rouges",
-     "date": "2026-09-11",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/epiphytes-compagnie-les-chaussons-rouges"
-    },
-    {
-     "titre": "Friandises velicyclopédiques - Vincent Warin - Compagnie 3.6/3.4 et La\nBanda de Chez Kantins",
-     "date": "2026-09-11",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/friandises-velicyclopediques-vincent-warin-compagnie-3634-et-la-banda-de-chez-kantins"
-    }
-   ],
-   "pertinence": 1,
    "score": 4
   },
   {
@@ -4420,6 +5718,1363 @@
    ],
    "pertinence": 1,
    "score": 3
+  },
+  {
+   "id": "d9bdc94b9c775baf",
+   "nom": "Le Centre Culturel Gérard Philipe",
+   "ville": "Calais",
+   "adresse": "450 Rue Auguste Rodin, 62100 Calais, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "TRIGGERFINGER + ALZAMÜN",
+     "date": "2027-01-29",
+     "url": "https://www.heretik-magazine.fr/event-details/triggerfinger-alzamun"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "3649d447c2b4cf65",
+   "nom": "L'Espace culturel Ronny Coutteure",
+   "ville": "Grenay",
+   "adresse": "28 Bis Bd de la Flandre, 62160 Grenay, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "COMA + LAZARUS",
+     "date": "2027-02-19",
+     "url": "https://www.heretik-magazine.fr/event-details/coma-lazarus"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1d77409ae8fd8208",
+   "nom": "Le Steegan",
+   "ville": "Saint-Omer",
+   "adresse": "8 Rue de Thérouanne, 62500 Saint-Omer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "VECTOR",
+     "date": "2027-01-22",
+     "url": "https://www.heretik-magazine.fr/event-details/vector"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1bee4cd477ba1106",
+   "nom": "La Maison Folie Beaulieu",
+   "ville": "Lille",
+   "adresse": "33 Pl. Beaulieu, 59160 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "MARCH OF SCYLLA + THE FALLING TAPE",
+     "date": "2027-01-31",
+     "url": "https://www.heretik-magazine.fr/event-details/march-of-scylla-the-falling-tape"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "85659f19cf7f54a4",
+   "nom": "La Salle des Fêtes Jean-Marie Leclercq",
+   "ville": "Beuvry",
+   "adresse": "Rue Jean Marie Leclercq, 62660 Beuvry, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "LE PERE NOËL EST UN ROCKEUR",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/le-pere-noel-est-un-rockeur"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "6c6a66a602b2ee1b",
+   "nom": "Le V and B",
+   "ville": "Saint-Martin-Boulogne",
+   "adresse": "17 Rue du Mont Joie, 62280 Saint-Martin-Boulogne, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ONE MORE SLAVE",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/one-more-slave"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1d28dc4f64960e3e",
+   "nom": "Le Vim’Arts",
+   "ville": "Woincourt",
+   "adresse": "Pl. de la Mairie, 80520 Woincourt, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "LES WAMPAS",
+     "date": "2026-11-26",
+     "url": "https://www.heretik-magazine.fr/event-details/les-wampas"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "6d05125648a43fa8",
+   "nom": "Le Centre Socio Educatif",
+   "ville": "Hazebrouck",
+   "adresse": "2 Pl. Georges Degroote, 59190 Hazebrouck, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "SCREAMING WIZARDS + NOVEMBER + TANGUY THE VIRGIN + NO WALL + AVENUE COMTESSE",
+     "date": "2026-12-05",
+     "url": "https://www.heretik-magazine.fr/event-details/screaming-wizards-november-tanguy-the-virgin-no-wall-avenue-comtesse"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "74e10e863db26d23",
+   "nom": "La Buvette Rouge",
+   "ville": "Phalempin",
+   "adresse": "18 Rue Léon Blum, 59133 Phalempin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "SATURNIAN GRIEF + MINDGRIEF",
+     "date": "2026-11-21",
+     "url": "https://www.heretik-magazine.fr/event-details/saturnian-grief-mindgrief"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "db92ac510db5fd85",
+   "nom": "L'Espace Culturel Allende",
+   "ville": "Mons-En-Barœul",
+   "adresse": "2 Pl. Simone Veil, 59370 Mons-en-Barœul, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ASHEN + DOPE4MIND",
+     "date": "2026-11-28",
+     "url": "https://www.heretik-magazine.fr/event-details/ashen-dope4mind"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "2c3a6839aecfbab8",
+   "nom": "La Civette",
+   "ville": "Le Cateau-Cambrésis",
+   "adresse": "1 Bd Paturle, 59360 Le Cateau-Cambrésis, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "AS I SLITHER + ARKONOS + Guest",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/as-i-slither-arkonos-guest"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "335697ece685d517",
+   "nom": "La Kabane de Plage",
+   "ville": "Boulogne-Sur-Mer",
+   "adresse": "Prom. San Martin, 62200 Boulogne-sur-Mer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "FATH'SON",
+     "date": "2026-11-08",
+     "url": "https://www.heretik-magazine.fr/event-details/fathson-7"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "b5816bc723750704",
+   "nom": "Taverne Elektrik",
+   "ville": "Amiens",
+   "adresse": "54 Rue St Leu, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "HERTZ AROUND + YPERION",
+     "date": "2026-11-14",
+     "url": "https://www.heretik-magazine.fr/event-details/hertz-around-yperion"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "f587efe3a4b2e15b",
+   "nom": "La Place des Amis",
+   "ville": "Annœullin",
+   "adresse": "1 Pl. du Marché, 59112 Annœullin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "SEA HORSE SHOE + ELEPHANT ON A WIRE + CAT NOTHING",
+     "date": "2026-11-13",
+     "url": "https://www.heretik-magazine.fr/event-details/sea-horse-shoe-elephant-on-a-wire-cat-nothing"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "86b04105b08d04b9",
+   "nom": "La Salle Marcel Roger",
+   "ville": "Arras",
+   "adresse": "11 Pl. de l'Ancien Rivage, 62000 Arras, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "WARM UP - BARAK FEST # 6",
+     "date": "2026-11-20",
+     "url": "https://www.heretik-magazine.fr/event-details/warm-up-barak-fest-6"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "3d13793fd92fe275",
+   "nom": "Le Barock l'Horloge",
+   "ville": "Boulogne-Sur-Mer",
+   "adresse": "38 Rue de Belterre, 62200 Boulogne-sur-Mer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BROKEN SHOULDERS + RANCUNES",
+     "date": "2026-11-14",
+     "url": "https://www.heretik-magazine.fr/event-details/broken-shoulders-rancunes"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "359e018f23e823b9",
+   "nom": "Le Carré Sam",
+   "ville": "Boulogne-Sur-Mer",
+   "adresse": "Pl. d'Argentine, 62200 Boulogne-sur-Mer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "TAGADA JONES + S2PM + RAVAGE CLUB",
+     "date": "2026-11-19",
+     "url": "https://www.heretik-magazine.fr/event-details/tagada-jones-s2pm-ravage-club"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "e64df7176f55a5ef",
+   "nom": "Le Centre Arc en Ciel",
+   "ville": "Liévin",
+   "adresse": "9 Pl. Gambetta, 62800 Liévin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DYS[THE]NCE",
+     "date": "2026-12-16",
+     "url": "https://www.heretik-magazine.fr/event-details/dys-the-nce"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "34caa7fcbbd5d816",
+   "nom": "La Brewpub La Filature",
+   "ville": "Amiens",
+   "adresse": "200 Rue Maberly, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "HAMASAARI",
+     "date": "2026-10-24",
+     "url": "https://www.heretik-magazine.fr/event-details/hamasaari"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "45272af51fcf9f50",
+   "nom": "Le Nautilus Bar",
+   "ville": "Béthune",
+   "adresse": "74 Rue Ludovic Boutleux, 62400 Béthune, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "RANDOM SITCOM + IPKISS",
+     "date": "2026-10-23",
+     "url": "https://www.heretik-magazine.fr/event-details/random-sitcom-ipkiss"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "f7250861fb4a59f5",
+   "nom": "Le Jet Lag",
+   "ville": "Lille",
+   "adresse": "129 Rue Saint-André, 59800 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "KAZEON + ONE ZERO",
+     "date": "2026-10-23",
+     "url": "https://www.heretik-magazine.fr/event-details/kazeon-one-zero"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1ed5022b542418e0",
+   "nom": "Le O'Rendez-Vous",
+   "ville": "Bauvin",
+   "adresse": "8 Rue Jean Jaurès, 59221 Bauvin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ZIARD BREAKERS + SWINGKAO",
+     "date": "2026-10-17",
+     "url": "https://www.heretik-magazine.fr/event-details/ziard-breakers-swingkao"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1733c165e215c1de",
+   "nom": "Le Hoppy Craft Bar",
+   "ville": "Saint-Omer",
+   "adresse": "7 Quai du Commerce, 62500 Saint-Omer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BLINDY + LOUDER SON",
+     "date": "2026-10-31",
+     "url": "https://www.heretik-magazine.fr/event-details/blindy-louder-son"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "5824d738ae4001b1",
+   "nom": "La Poudrière",
+   "ville": "Leffrinckoucke",
+   "adresse": "330 Rue Roger Salengro, 59495 Leffrinckoucke, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "FANTASMAGORIK FEST",
+     "date": "2026-10-31",
+     "url": "https://www.heretik-magazine.fr/event-details/fantasmagorik-fest"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "ad331fdf202ba96e",
+   "nom": "L'Espace Michel Caron",
+   "ville": "Bouchain",
+   "adresse": "178 Esp. Charles de Gaulle, 59111 Bouchain, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "EXISTANCE  + HARSH",
+     "date": "2026-10-24",
+     "url": "https://www.heretik-magazine.fr/event-details/existance-harsh"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "9bf9fb1e90d9c3d8",
+   "nom": "Barock l'Horloge",
+   "ville": "Boulogne-Sur-Mer",
+   "adresse": "38 Rue de Belterre, 62200 Boulogne-sur-Mer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "KISS CAM + TRAGIC JOHNSON + BELEK",
+     "date": "2026-10-09",
+     "url": "https://www.heretik-magazine.fr/event-details/kiss-cam-tragic-johnson-belek"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "945016416980e558",
+   "nom": "La Filature",
+   "ville": "Amiens",
+   "adresse": "200 Rue Maberly, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DEÛLE + BANK MYNA",
+     "date": "2026-10-15",
+     "url": "https://www.heretik-magazine.fr/event-details/deule-bank-myna"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "534aea2c85b44b34",
+   "nom": "Le Soul Garden Bar",
+   "ville": "Calais",
+   "adresse": "41 Rue Royale, 62100 Calais, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NANKIN + RAVN + BREEDING CHAOS",
+     "date": "2026-10-23",
+     "url": "https://www.heretik-magazine.fr/event-details/nankin-ravn-breeding-chaos"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "084797088f0aff12",
+   "nom": "La Crypte",
+   "ville": "Calais",
+   "adresse": "21 Rue Royale, 62100 Calais, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "WE ARE PLOMB + MOGZ",
+     "date": "2026-10-16",
+     "url": "https://www.heretik-magazine.fr/event-details/we-are-plomb-mogz"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "a2dca198c0ef9a77",
+   "nom": "Le Caméléon",
+   "ville": "Solesmes",
+   "adresse": "5 Pl. Jean Jaurès, 59730 Solesmes, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "M26.7 + L'ATTRACTION THÉRÈSE",
+     "date": "2026-10-16",
+     "url": "https://www.heretik-magazine.fr/event-details/m26-7-lattraction-therese"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "74ea78a305b6e309",
+   "nom": "Le Sombrero",
+   "ville": "Amiens",
+   "adresse": "29 Pl. Vogel, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BREAKHEAD  + CRYPTIDE",
+     "date": "2026-10-16",
+     "url": "https://www.heretik-magazine.fr/event-details/breakhead-cryptide"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "93aabeb28e138c9f",
+   "nom": "Le Nouveau Joffre",
+   "ville": "Béthune",
+   "adresse": "44 Pl. du Maréchal Joffre, 62400 Béthune, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NO ADDITIONAL KOCAÏNA + COPY OF THE COPY",
+     "date": "2026-10-31",
+     "url": "https://www.heretik-magazine.fr/event-details/no-additional-kocaina-copy-of-the-copy"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "459aa90f7959cc4e",
+   "nom": "La Salle la Source",
+   "ville": "Rexpoëde",
+   "adresse": "6 Pl. de la Mairie, 59122 Rexpoëde, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "UNFATE + NOMAD SKY + MANTICORRR + FOOL'S PARADISE",
+     "date": "2026-10-03",
+     "url": "https://www.heretik-magazine.fr/event-details/unfate-nomad-sky-manticorrr-fools-paradise"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "c0b7a665a754e416",
+   "nom": "La Salle de la Petite Hirondelle",
+   "ville": "Écourt-Saint-Quentin",
+   "adresse": "21 Rue Henri Barbusse, 62860 Écourt-Saint-Quentin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "THE ZAC SCHULZE GANG + CHUPA ROSA + PASTEUR JOHN CELESTIN",
+     "date": "2026-10-25",
+     "url": "https://www.heretik-magazine.fr/event-details/the-zac-schulze-gang-chupa-rosa-pasteur-john-celestin"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "546fc9bd6d09fbcd",
+   "nom": "Chez Oscaar",
+   "ville": "Marly",
+   "adresse": "7 Rue Oscar Carpentier, 59770 Marly, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "INSURGENT + MENTALLY VEXED + NO ONE WINS",
+     "date": "2026-10-30",
+     "url": "https://www.heretik-magazine.fr/event-details/insurgent-mentally-vexed-no-one-wins"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "b06611ca773323c3",
+   "nom": "La Salle Vauban",
+   "ville": "Saint-Omer",
+   "adresse": "18 All. des Glacis, 62500 Saint-Omer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "TRI[BALLES]",
+     "date": "2026-11-21",
+     "url": "https://www.heretik-magazine.fr/event-details/tri-balles"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1f4c71526d830972",
+   "nom": "Le Ménestrel",
+   "ville": "Liévin",
+   "adresse": "172 Rue Montgolfier, 62800 Liévin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "MORPAIN + FRACTURES",
+     "date": "2026-11-21",
+     "url": "https://www.heretik-magazine.fr/event-details/morpain-fractures"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "05238000b8ccc12a",
+   "nom": "La M.J.C.",
+   "ville": "Douai",
+   "adresse": "215 Rue d'Arleux, 59500 Douai, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "UNFEST #3",
+     "date": "2026-11-06",
+     "url": "https://www.heretik-magazine.fr/event-details/unfest-3"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "87b595ccef1f086c",
+   "nom": "La Moulinette",
+   "ville": "Lille",
+   "adresse": "105 Bd Victor Hugo, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "GAZE + ANNE HOSER",
+     "date": "2026-09-19",
+     "url": "https://www.heretik-magazine.fr/event-details/gaze-anne-hoser"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "496566786c5fedaf",
+   "nom": "Le Couleur Café",
+   "ville": "Arras",
+   "adresse": "35 Pl. des Héros, 62000 Arras, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "MALADROIT",
+     "date": "2026-10-11",
+     "url": "https://www.heretik-magazine.fr/event-details/maladroit-1"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "7df362b70691efbb",
+   "nom": "La Salle des Fêtes Maurice Watrelot",
+   "ville": "Phalempin",
+   "adresse": "5 Rue Jean Baptiste Lebas, 59133 Phalempin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DAWN METAL FESTIVAL",
+     "date": "2026-11-14",
+     "url": "https://www.heretik-magazine.fr/event-details/dawn-metal-festival"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "bb10b822a9cdf824",
+   "nom": "Le Tok'ici",
+   "ville": "Lille",
+   "adresse": "173 Rue des Bois Blancs, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "WHITE MOSS + SHOOT",
+     "date": "2026-10-16",
+     "url": "https://www.heretik-magazine.fr/event-details/white-moss-shoot"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "0a3f65615461ce1f",
+   "nom": "Le Parc Gustave Engrand",
+   "ville": "Lille",
+   "adresse": "208 Rue Faidherbe, 59260 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "KINGDOM OF TOTO + NAKED SOFT MEN + FLASHIN'NEWS + LES ZELECTRONS FRITS",
+     "date": "2026-09-12",
+     "url": "https://www.heretik-magazine.fr/event-details/kingdom-of-toto-naked-soft-men-flashinnews-les-zelectrons-frits"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "0f780e4d3bd09f7b",
+   "nom": "Les crapauds Fous",
+   "ville": "Billy-Berclau",
+   "adresse": "410 Rue d'Athènes, 62138 Billy-Berclau, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "UNDER",
+     "date": "2026-09-25",
+     "url": "https://www.heretik-magazine.fr/event-details/under-2"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "9c3a8e092fd85863",
+   "nom": "Le Jolly Roger",
+   "ville": "Dunkerque",
+   "adresse": "51 Av. Kléber, 59240 Dunkerque, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "FRATHEIR + DEADFRAME",
+     "date": "2026-10-24",
+     "url": "https://www.heretik-magazine.fr/event-details/fratheir-deadframe"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "d7df7b223daed8ea",
+   "nom": "La Brasserie de la Somme",
+   "ville": "Domart-En-Ponthieu",
+   "adresse": "7 Rte de Berneuil, 80620 Domart-en-Ponthieu, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "C-ROM",
+     "date": "2026-08-29",
+     "url": "https://www.heretik-magazine.fr/event-details/c-rom"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "9b277636da36e382",
+   "nom": "La Lune des Pirates - le Club",
+   "ville": "Amiens",
+   "adresse": "5/1 Pass. Belu, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BLACK MARKET KARMA",
+     "date": "2026-10-07",
+     "url": "https://www.heretik-magazine.fr/event-details/black-market-karma"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "906c302784691cc6",
+   "nom": "Le Château de la Princesse d'Arenberg",
+   "ville": "Raismes",
+   "adresse": "59590 Raismes, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "RAISMES FEST - 26éme ÉDITION",
+     "date": "2026-09-12",
+     "url": "https://www.heretik-magazine.fr/event-details/raismes-fest-26eme-edition"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "e5c8b9ad8c430b55",
+   "nom": "Le Bommel Bar",
+   "ville": "Dunkerque",
+   "adresse": "57 Rue de l'Amiral Ronarc'h, 59140 Dunkerque, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NOT ON TV",
+     "date": "2026-08-27",
+     "url": "https://www.heretik-magazine.fr/event-details/not-on-tv-2"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "86584c8d5d21b49d",
+   "nom": "Le Petit Wood",
+   "ville": "Sémeries",
+   "adresse": "59440 Sémeries, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "LE PETIT WOOD",
+     "date": "2026-08-22",
+     "url": "https://www.heretik-magazine.fr/event-details/le-petit-wood"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "9cfddce5522eaedf",
+   "nom": "La Bleue",
+   "ville": "Haulchin",
+   "adresse": "1 Pl. de la Mairie, 59121 Haulchin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BLACK SHEEP THE SHEPHERD + SECRET GARDEN & THE DUSTY MAN",
+     "date": "2026-08-22",
+     "url": "https://www.heretik-magazine.fr/event-details/black-sheep-the-shepherd-secret-garden-the-dusty-man"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "46e567b21cdc4fea",
+   "nom": "La Salle des Fêtes",
+   "ville": "Saint-Martin-Sur-Écaillon",
+   "adresse": "59213 Saint-Martin-sur-Écaillon, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "MARTIN'S FEST # 1",
+     "date": "2026-10-17",
+     "url": "https://www.heretik-magazine.fr/event-details/martins-fest-1"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "6cb4f4e4595dd6c1",
+   "nom": "L'Espace François Mitterrand",
+   "ville": "Bully-Les-Mines",
+   "adresse": "1/3 Rue Roger Salengro, 62160 Bully-les-Mines, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BULLY ON ROCKS # 20",
+     "date": "2026-10-17",
+     "url": "https://www.heretik-magazine.fr/event-details/bully-on-rocks-20"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "94c3973e9f2965eb",
+   "nom": "Le Pop&Rock Café",
+   "ville": "Cambrai",
+   "adresse": "10 Rue des Clefs, 59400 Cambrai, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "RAVENS CREW + BLACK HAZARD",
+     "date": "2026-09-04",
+     "url": "https://www.heretik-magazine.fr/event-details/ravens-crew-black-hazard"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "7e6002a28e3795cf",
+   "nom": "Le Café A l'Hôtel de Ville",
+   "ville": "Cassel",
+   "adresse": "21 Grand' Place, 59670 Cassel, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "REMIND",
+     "date": "2026-09-12",
+     "url": "https://www.heretik-magazine.fr/event-details/remind"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1a36c5f1c6e7762d",
+   "nom": "Le Soul Garden",
+   "ville": "Calais",
+   "adresse": "41 Rue Royale, 62100 Calais, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "KARMA FROST",
+     "date": "2026-08-29",
+     "url": "https://www.heretik-magazine.fr/event-details/karma-frost"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "36afeb9b45dbf036",
+   "nom": "L'Espace Culturel Grossemy",
+   "ville": "Bruay-La-Buissière",
+   "adresse": "Cours Prom. Kennedy, 62700 Bruay-la-Buissière, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "AÜTFËST - JOUR 2",
+     "date": "2026-10-03",
+     "url": "https://www.heretik-magazine.fr/event-details/autfest-jour-2"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "51e47a801470b5eb",
+   "nom": "Centre d’animation l'Éclipse",
+   "ville": "Cambrai",
+   "adresse": "47 Av. de Dunkerque, 59400 Cambrai, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BIQUETTE FEST",
+     "date": "2026-09-25",
+     "url": "https://www.heretik-magazine.fr/event-details/biquette-fest"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1231bc444f814dc3",
+   "nom": "Le QG de Mag",
+   "ville": "Lumbres",
+   "adresse": "22 Pl. Jean Jaurès, 62380 Lumbres, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "37 COUTEAUX + RENAERD",
+     "date": "2026-08-15",
+     "url": "https://www.heretik-magazine.fr/event-details/37-couteaux-renaerd"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
   },
   {
    "id": "a18b027e40b293d4",
