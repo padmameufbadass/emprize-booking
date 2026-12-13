@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-13T17:54:45+00:00",
+ "genere_le": "2026-12-13T19:19:24+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 5,
-   "detail": "3809 événements lus, 200 lieux"
+   "detail": "3809 événements lus, 200 lieux dont 80 avec e-mail (90 sites consultés)"
   }
  ],
  "zone": {
@@ -259,7 +259,9 @@
    "distance": 1,
    "site": "https://shorturl.at/8az55",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "support@shorturl.at"
+   ],
    "nb_concerts": 110,
    "nb_style": 20,
    "scenes_ouvertes": 4,
@@ -286,7 +288,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 173
+   "score": 173,
+   "emails_du_site": true
   },
   {
    "id": "2ef90535260b533e",
@@ -563,7 +566,8 @@
    "emails": [
     "contact@attacafa.com",
     "info@leprato.fr",
-    "pthorin@mairie-lille.fr"
+    "prada@mairie-lille.fr",
+    "protectiondesdonnees@mairie-lille.fr"
    ],
    "nb_concerts": 48,
    "nb_style": 2,
@@ -591,7 +595,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 45
+   "score": 45,
+   "emails_du_site": true
   },
   {
    "id": "8f51b06ee3c5e006",
@@ -601,7 +606,9 @@
    "distance": 10,
    "site": "https://caveauxpoetes.com/evenement/andeol-1ere-partie/",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "programmation@caveauxpoetes.com"
+   ],
    "nb_concerts": 15,
    "nb_style": 9,
    "scenes_ouvertes": 0,
@@ -628,7 +635,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 42
+   "score": 42,
+   "emails_du_site": true
   },
   {
    "id": "afe5e775c1b18970",
@@ -670,43 +678,6 @@
    ],
    "pertinence": 1,
    "score": 40
-  },
-  {
-   "id": "a6b189a10d27de6e",
-   "nom": "Zénith de Lille",
-   "ville": "Lille",
-   "adresse": "1 BD des Cités Unies, 59800 Lille",
-   "distance": 1,
-   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/56281",
-   "telephone": "05.49.73.66.16",
-   "emails": [],
-   "nb_concerts": 37,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "K-POP Forever !",
-     "date": "2026-12-22",
-     "url": "https://openagenda.com/unidivers-oui-sortir/events/k-pop-forever-6732950"
-    },
-    {
-     "titre": "So Floyd !",
-     "date": "2027-01-07",
-     "url": "https://openagenda.com/planlibre/events/so-floyd-1286446"
-    },
-    {
-     "titre": "Veronic Dicaire",
-     "date": "2027-01-27",
-     "url": "https://openagenda.com/planlibre/events/veronic-dicaire-8685417"
-    },
-    {
-     "titre": "Saez",
-     "date": "2026-12-11",
-     "url": "https://openagenda.com/tu-metonnes-productions/events/saez-9622558"
-    }
-   ],
-   "pertinence": 2,
-   "score": 38
   },
   {
    "id": "25e0b9146082c7e3",
@@ -786,14 +757,19 @@
    "score": 34
   },
   {
-   "id": "098f9430321be6a0",
-   "nom": "La Condition Publique - Roubaix",
+   "id": "36ff44006852a7bc",
+   "nom": "La Condition Publique",
    "ville": "Roubaix",
    "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
    "distance": 11,
    "site": "http://www.laconditionpublique.com",
    "telephone": "03 28 33 48 33",
-   "emails": [],
+   "emails": [
+    "contact@laconditionpublique.com",
+    "privatisations@laconditionpublique.com",
+    "agence.labo148@gmail.com",
+    "communication@laconditionpublique.com"
+   ],
    "nb_concerts": 17,
    "nb_style": 5,
    "scenes_ouvertes": 0,
@@ -820,7 +796,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 32
+   "score": 32,
+   "emails_du_site": true
   },
   {
    "id": "a6bc159ce256bf21",
@@ -946,9 +923,10 @@
    "site": "http://www.ohlf.fr",
    "telephone": "0320331126",
    "emails": [
+    "contact@ohlf.fr",
     "contact@attacafa.com",
     "info@leprato.fr",
-    "resasff@mairie-lille.fr"
+    "direction@ohlf.fr"
    ],
    "nb_concerts": 16,
    "nb_style": 1,
@@ -976,7 +954,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 17
+   "score": 17,
+   "emails_du_site": true
   },
   {
    "id": "58936faca78d5245",
@@ -1023,7 +1002,9 @@
    "distance": 2,
    "site": "https://www.lemusical.fr/",
    "telephone": "09 84 16 04 52",
-   "emails": [],
+   "emails": [
+    "lemusical@gmail.com"
+   ],
    "nb_concerts": 8,
    "nb_style": 1,
    "scenes_ouvertes": 2,
@@ -1050,7 +1031,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 15
+   "score": 15,
+   "emails_du_site": true
   },
   {
    "id": "e881f53fdfc32210",
@@ -1097,7 +1079,9 @@
    "distance": 0,
    "site": "http://www.theatre-sebastopol.fr",
    "telephone": "03 20 54 44 50",
-   "emails": [],
+   "emails": [
+    "recrutement.sebastopol@gmail.com"
+   ],
    "nb_concerts": 9,
    "nb_style": 2,
    "scenes_ouvertes": 0,
@@ -1124,7 +1108,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 14
+   "score": 14,
+   "emails_du_site": true
   },
   {
    "id": "208de2e58fb4c62c",
@@ -1321,7 +1306,9 @@
    "distance": 13,
    "site": "http://www.ima-tourcoing.fr",
    "telephone": "0328350400",
-   "emails": [],
+   "emails": [
+    "accueil@ima-tourcoing.fr"
+   ],
    "nb_concerts": 9,
    "nb_style": 0,
    "scenes_ouvertes": 1,
@@ -1348,7 +1335,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 10
+   "score": 10,
+   "emails_du_site": true
   },
   {
    "id": "5e99c65a42486d56",
@@ -1537,14 +1525,18 @@
    "score": 8
   },
   {
-   "id": "e8c42c3701b20af3",
-   "nom": "Le Hangar(t)",
+   "id": "5d4313902842a060",
+   "nom": "Le Hangart",
    "ville": "Lille",
    "adresse": "14 rue Garibaldi, 59000 LILLE",
    "distance": 2,
    "site": "https://www.lehangart.fr/",
    "telephone": "06 31 41 90 24",
-   "emails": [],
+   "emails": [
+    "ateliervoixtrans@gmail.com",
+    "ripostequeernpdc@protonmail.com",
+    "modelesvivaces@gmail.com"
+   ],
    "nb_concerts": 6,
    "nb_style": 0,
    "scenes_ouvertes": 1,
@@ -1571,7 +1563,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 8
+   "score": 8,
+   "emails_du_site": true
   },
   {
    "id": "b6a4b513ff2aeba0",
@@ -1761,7 +1754,10 @@
    "site": "https://www.casinosbarriere.com/fr/lille.html",
    "telephone": "0328144777",
    "emails": [
-    "accueil-lille@groupebarriere.com"
+    "artistique-bordeaux@groupebarriere.com",
+    "artistique-deauville@groupebarriere.com",
+    "artistique-lille@groupebarriere.com",
+    "artistique-toulouse@groupebarriere.com"
    ],
    "nb_concerts": 9,
    "nb_style": 1,
@@ -1789,7 +1785,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 7
+   "score": 7,
+   "emails_du_site": true
   },
   {
    "id": "971a3e9de79f1e70",
@@ -1800,6 +1797,8 @@
    "site": "https://agauchedelalune.tickandyou.com/home/2922-zed.html",
    "telephone": "",
    "emails": [
+    "contact@tickandyou.com",
+    "votre@email.com",
     "flow@mairie-lille.fr"
    ],
    "nb_concerts": 5,
@@ -1828,11 +1827,12 @@
     }
    ],
    "pertinence": 3,
-   "score": 7
+   "score": 7,
+   "emails_du_site": true
   },
   {
-   "id": "8d4c4b4bcde9cc84",
-   "nom": "Centre Culturel Robert Delefosse Wattignies",
+   "id": "f81976138c705433",
+   "nom": "centre culturel Robert Delefosse",
    "ville": "Wattignies",
    "adresse": "Avenue des Arts, 59139 Wattignies",
    "distance": 5,
@@ -1938,8 +1938,8 @@
    "score": 7
   },
   {
-   "id": "5ba1b03e7546d129",
-   "nom": "Hotel de Ville - Lille",
+   "id": "20b6a407c9936d94",
+   "nom": "Hôtel de ville",
    "ville": "Lille",
    "adresse": "Pl. Augustin Laurent, 59800 Lille",
    "distance": 1,
@@ -1985,7 +1985,10 @@
    "distance": 2,
    "site": "http://www.legrandbleu.com",
    "telephone": "0320098844",
-   "emails": [],
+   "emails": [
+    "lcosta@legrandbleu.com",
+    "billetterie@legrandbleu.com"
+   ],
    "nb_concerts": 6,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -2012,7 +2015,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 6
+   "score": 6,
+   "emails_du_site": true
   },
   {
    "id": "9ac83141be7948af",
@@ -2101,6 +2105,7 @@
    "site": "https://aquaspot-carvin.fr/",
    "telephone": "03 59 93 82 90",
    "emails": [
+    "contact@aquaspot-carvin.fr",
     "cesec@carvin.fr"
    ],
    "nb_concerts": 7,
@@ -2129,7 +2134,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 6
+   "score": 6,
+   "emails_du_site": true
   },
   {
    "id": "0ff34073c448268e",
@@ -2140,7 +2146,8 @@
    "site": "https://www.concertsdepoche.com/france/concerts/",
    "telephone": "",
    "emails": [
-    "ecole-musique@ville-bailleul.fr"
+    "ecole-musique@ville-bailleul.fr",
+    "communication@concertsdepoche.com"
    ],
    "nb_concerts": 5,
    "nb_style": 1,
@@ -2168,7 +2175,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 6
+   "score": 6,
+   "emails_du_site": true
   },
   {
    "id": "2c44db69ed756a0f",
@@ -2251,7 +2259,9 @@
    "distance": 0,
    "site": "https://pba.lille.fr",
    "telephone": "0320067800",
-   "emails": [],
+   "emails": [
+    "protectiondesdonnees@mairie-lille.fr"
+   ],
    "nb_concerts": 6,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -2278,7 +2288,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 5
+   "score": 5,
+   "emails_du_site": true
   },
   {
    "id": "5fe4feea50f0a159",
@@ -2352,7 +2363,9 @@
    "distance": 3,
    "site": "https://info.euratechnologies.com/founder-2-founder-fr",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "contact@euratechnologies.com"
+   ],
    "nb_concerts": 6,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -2379,7 +2392,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 5
+   "score": 5,
+   "emails_du_site": true
   },
   {
    "id": "929af300e6e64987",
@@ -2389,7 +2403,9 @@
    "distance": 10,
    "site": "https://bit.ly/4vSmYvG",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "press@bitly.com"
+   ],
    "nb_concerts": 2,
    "nb_style": 1,
    "scenes_ouvertes": 0,
@@ -2406,7 +2422,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 5
+   "score": 5,
+   "emails_du_site": true
   },
   {
    "id": "b13491d52913c122",
@@ -2480,7 +2497,9 @@
    "distance": 67,
    "site": "https://www.fracgrandlarge-hdf.fr",
    "telephone": "+33328658420",
-   "emails": [],
+   "emails": [
+    "contact@fracgrandlarge-hdf.fr"
+   ],
    "nb_concerts": 3,
    "nb_style": 0,
    "scenes_ouvertes": 1,
@@ -2502,7 +2521,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 5
+   "score": 5,
+   "emails_du_site": true
   },
   {
    "id": "210f1fcb7a8035b4",
@@ -2556,7 +2576,9 @@
    "distance": 1,
    "site": "https://www.lillepianosfestival.fr",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "lpf2026@adans-th.com"
+   ],
    "nb_concerts": 5,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -2583,7 +2605,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "b1c7879c0fe63faa",
@@ -2902,8 +2925,8 @@
    "score": 4
   },
   {
-   "id": "24cee38a30c74d54",
-   "nom": "Le Fresnoy - Studio national des arts contemporains",
+   "id": "37c378a79ac91d44",
+   "nom": "Le Fresnoy, Studio National des Arts Contemporains",
    "ville": "Tourcoing",
    "adresse": "22 Rue du Fresnoy 59200 Tourcoing",
    "distance": 10,
@@ -2938,7 +2961,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "9259ed8b91b855d1",
@@ -3164,7 +3188,9 @@
    "distance": 34,
    "site": "https://hormur.com/place/0195912e-d521-73ed-89c8-434ca03bf301",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "contact@hormur.com"
+   ],
    "nb_concerts": 1,
    "nb_style": 1,
    "scenes_ouvertes": 0,
@@ -3176,7 +3202,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "1a3d9b1648138f97",
@@ -3187,7 +3214,10 @@
    "site": "http://www.smitlap.fr",
    "telephone": "",
    "emails": [
-    "harpistiq@gmail.com"
+    "contact@smitlap.fr",
+    "c-i.carlier@laposte.net",
+    "pheug@wanadoo.fr",
+    "lacalonnie@lallau.fr"
    ],
    "nb_concerts": 4,
    "nb_style": 0,
@@ -3215,7 +3245,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "c92eac8f00a5e500",
@@ -3269,7 +3300,9 @@
    "distance": 40,
    "site": "https://raismesfest.fr/",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "programmation@raismesfest.fr"
+   ],
    "nb_concerts": 1,
    "nb_style": 1,
    "scenes_ouvertes": 0,
@@ -3281,7 +3314,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "568c5dc72cfda238",
@@ -3313,7 +3347,10 @@
    "distance": 58,
    "site": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/546082",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "meeia.00559@francetravail.fr",
+    "deudmesevenementsemploi.00589@francetravail.fr"
+   ],
    "nb_concerts": 1,
    "nb_style": 1,
    "scenes_ouvertes": 0,
@@ -3325,7 +3362,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "ceb0284806bb636f",
@@ -3357,7 +3395,11 @@
    "distance": 59,
    "site": "https://lequesnoy.fr/",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "l.duchatel@lequesnoy.fr",
+    "christie.coune@nord.gouv.fr",
+    "bruno.dieu@nord.gouv.fr"
+   ],
    "nb_concerts": 1,
    "nb_style": 1,
    "scenes_ouvertes": 0,
@@ -3369,7 +3411,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "e0c9f6fdaad58bee",
@@ -3533,7 +3576,9 @@
    "distance": 66,
    "site": "https://www.agitateurspublic.com/",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "agitateurspublic@gmail.com"
+   ],
    "nb_concerts": 1,
    "nb_style": 1,
    "scenes_ouvertes": 0,
@@ -3545,7 +3590,8 @@
     }
    ],
    "pertinence": 2,
-   "score": 4
+   "score": 4,
+   "emails_du_site": true
   },
   {
    "id": "b4bfb373d7d0f82b",
@@ -3818,7 +3864,12 @@
    "distance": 1,
    "site": "http://lecirqueduboutdumonde.fr/",
    "telephone": "0320884831",
-   "emails": [],
+   "emails": [
+    "contact@lecirqueduboutdumonde.fr",
+    "comm-diff@lecirqueduboutdumonde.fr",
+    "ecole@lecirqueduboutdumonde.fr",
+    ""
+   ],
    "nb_concerts": 1,
    "nb_style": 0,
    "scenes_ouvertes": 1,
@@ -3830,7 +3881,8 @@
     }
    ],
    "pertinence": 3,
-   "score": 3
+   "score": 3,
+   "emails_du_site": true
   },
   {
    "id": "de5be0f098bf4368",
@@ -3840,7 +3892,10 @@
    "distance": 2,
    "site": "https://www.lille.fr/Nature-a-Lille/content/view/full/432267",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "prada@mairie-lille.fr",
+    "protectiondesdonnees@mairie-lille.fr"
+   ],
    "nb_concerts": 3,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -3862,7 +3917,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 3
+   "score": 3,
+   "emails_du_site": true
   },
   {
    "id": "01e6629b141cbd79",
@@ -3938,7 +3994,9 @@
    "distance": 5,
    "site": "https://eu-submit.jotform.com/243644051453351",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "support@jotform.com"
+   ],
    "nb_concerts": 4,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -3965,7 +4023,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 3
+   "score": 3,
+   "emails_du_site": true
   },
   {
    "id": "0686a236fd21cfd5",
@@ -4009,7 +4068,9 @@
    "distance": 13,
    "site": "https://www.ima-tourcoing.fr",
    "telephone": "0328350400",
-   "emails": [],
+   "emails": [
+    "accueil@ima-tourcoing.fr"
+   ],
    "nb_concerts": 3,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -4031,7 +4092,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 3
+   "score": 3,
+   "emails_du_site": true
   },
   {
    "id": "5962f4e2b336c1e8",
@@ -4107,7 +4169,9 @@
    "distance": 26,
    "site": "https://cinema-leflandria.fr",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "flandria@ville-bailleul.fr"
+   ],
    "nb_concerts": 3,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -4129,7 +4193,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 3
+   "score": 3,
+   "emails_du_site": true
   },
   {
    "id": "99908b145d4fb2d9",
@@ -4139,7 +4204,10 @@
    "distance": 30,
    "site": "https://www.tandem-arrasdouai.eu/",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "communication@tandem.email",
+    "billetterie@tandem.email"
+   ],
    "nb_concerts": 3,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -4161,7 +4229,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 3
+   "score": 3,
+   "emails_du_site": true
   },
   {
    "id": "4a8526d5f5971033",
@@ -4480,7 +4549,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "2151893d52c73d3c",
@@ -4568,8 +4638,8 @@
    "score": 2
   },
   {
-   "id": "941b23e29f338d75",
-   "nom": "place François Mitterrand Lille",
+   "id": "1ea5a69e6637bbff",
+   "nom": "Place François Mitterrand",
    "ville": "Lille",
    "adresse": "place François Mitterrand Lille",
    "distance": 1,
@@ -4603,6 +4673,8 @@
    "site": "https://www.lille.fr/Nature-a-Lille/content/view/full/432267",
    "telephone": "",
    "emails": [
+    "prada@mairie-lille.fr",
+    "protectiondesdonnees@mairie-lille.fr",
     "lilou.theret-desire@gon.fr"
    ],
    "nb_concerts": 2,
@@ -4621,7 +4693,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "77482ce957c7ef13",
@@ -4744,7 +4817,10 @@
    "site": "http://www.cabb-lille.fr",
    "telephone": "03 20 86 25 71",
    "emails": [
-    "contact@cabb-lille.fr"
+    "contact@cabb-lille.fr",
+    "christelledewulf@cabb-lille.fr",
+    "corinebachy@cabb-lille.fr",
+    "mathildemalapel@cabb-lille.fr"
    ],
    "nb_concerts": 2,
    "nb_style": 0,
@@ -4762,7 +4838,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "139a3a55b380e17a",
@@ -4826,7 +4903,11 @@
    "distance": 2,
    "site": "https://www.chaudbouillon.earth/",
    "telephone": "0320580068",
-   "emails": [],
+   "emails": [
+    "prog@chaudbouillon.earth",
+    "contact@chaudbouillon.earth",
+    "monevent@chaudbouillon.earth"
+   ],
    "nb_concerts": 2,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -4843,7 +4924,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "fb483d990599cba5",
@@ -4880,7 +4962,9 @@
    "distance": 2,
    "site": "http://jardinecologiquedelille.fr",
    "telephone": "0622783767",
-   "emails": [],
+   "emails": [
+    "asso.lisieres@gmail.com"
+   ],
    "nb_concerts": 2,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -4897,7 +4981,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "e5cd38848e7c1fd0",
@@ -5349,14 +5434,19 @@
    "score": 2
   },
   {
-   "id": "ccd068b4cf3813c9",
-   "nom": "Quartier du Pile - Roubaix",
+   "id": "e39fe2c5b1bdc948",
+   "nom": "Quartier du Pile, Roubaix",
    "ville": "Roubaix",
    "adresse": "Rue du Pile Roubaix",
    "distance": 11,
    "site": "https://laconditionpublique.com/agenda/pile-au-rendez-vous-le-festival-du-pile",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "contact@laconditionpublique.com",
+    "privatisations@laconditionpublique.com",
+    "agence.labo148@gmail.com",
+    "communication@laconditionpublique.com"
+   ],
    "nb_concerts": 2,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -5373,7 +5463,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "9943fe5b1335f3eb",
@@ -5491,7 +5582,12 @@
    "distance": 20,
    "site": "https://9-9bis.com/",
    "telephone": "03 21 08 08 00",
-   "emails": [],
+   "emails": [
+    "info@9-9bis.com",
+    "groupes@9-9bis.com",
+    "marie-anne.leclerc@9-9bis.com",
+    "manon.chevalier@9-9bis.com"
+   ],
    "nb_concerts": 2,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -5508,7 +5604,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "375f643ee540bb12",
@@ -5518,7 +5615,9 @@
    "distance": 24,
    "site": "https://www.fermebeck.net/festival",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "contact@fermebeck.net"
+   ],
    "nb_concerts": 2,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -5535,7 +5634,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "3878ae88f2ee5bae",
@@ -5657,7 +5757,11 @@
    "distance": 28,
    "site": "https://www.vractech.com/",
    "telephone": "",
-   "emails": [],
+   "emails": [
+    "david.gillet@gl-events.com",
+    "melanie.perrin@gl-events.com",
+    "mehdi.boutria@gl-events.com"
+   ],
    "nb_concerts": 2,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -5674,7 +5778,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "62cc3ff9b1bc7759",
@@ -5738,7 +5843,10 @@
    "distance": 32,
    "site": "http://www.malraux-spectacles.com/histoire-d-eux",
    "telephone": "0759543890",
-   "emails": [],
+   "emails": [
+    "n.delcampe@malraux-spectacles.com",
+    "billetterie@malraux-spectacles.com"
+   ],
    "nb_concerts": 2,
    "nb_style": 0,
    "scenes_ouvertes": 0,
@@ -5755,7 +5863,8 @@
     }
    ],
    "pertinence": 1,
-   "score": 2
+   "score": 2,
+   "emails_du_site": true
   },
   {
    "id": "e9f7bf03514bf67d",
@@ -6297,6 +6406,28 @@
      "titre": "Ça brasse à Moulins !",
      "date": "2026-06-07",
      "url": "https://openagenda.com/rdvj-2026-hauts-de-france/events/ca-brasse-a-moulins"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "efa86d810915f734",
+   "nom": "Centre Westfield Euralille",
+   "ville": "Lille",
+   "adresse": "Euralille, lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "L'IA avec NOUS - Anne Horel",
+     "date": "2026-06-11",
+     "url": "https://openagenda.com/planlibre/events/lia-avec-nous-anne-horel"
     }
    ],
    "pertinence": 1,
