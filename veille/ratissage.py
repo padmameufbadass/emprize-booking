@@ -33,6 +33,13 @@ def ident(*parts: str) -> str:
     return hashlib.sha1("|".join(sa(p).strip() for p in parts).encode()).hexdigest()[:16]
 
 
+def moins_mois(d: date, n: int) -> date:
+    m = d.month - n
+    a = d.year + (m - 1) // 12
+    m = (m - 1) % 12 + 1
+    return date(a, m, min(d.day, 28))
+
+
 def km(lat1, lon1, lat2, lon2) -> float:
     r = math.radians
     a = math.sin(r(lat2 - lat1) / 2) ** 2 + math.cos(r(lat1)) * math.cos(r(lat2)) * math.sin(r(lon2 - lon1) / 2) ** 2
@@ -279,6 +286,7 @@ def openagenda(zone: dict, aujourdhui: date, horizon_mois: int = 9) -> tuple[lis
                 "lien_candidature": next((l for l in liens if not re.search(BILLETTERIE, l)), ""), "url": e.get("canonicalurl") or "",
                 "source": "OpenAgenda", "resume": re.sub(r"\s+", " ", e.get("description_fr") or "")[:220],
                 "pertinence": 1 + (st == 2) + (typ in ("tremplin", "appel", "scene")), "methode": "agenda", "origine": "openagenda",
+                "limite_estimee": (moins_mois(date.fromisoformat(d1), 4).isoformat() if typ == "festival" and d1 > auj and moins_mois(date.fromisoformat(d1), 4) > aujourdhui else ""),
                 "distance": dist, "telephone": tels[0] if tels else (e.get("location_phone") or ""),
                 "site": e.get("location_website") or "", "portee": "zone",
                 "id": ident(titre, d1, e.get("location_city") or ""),

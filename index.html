@@ -20,8 +20,6 @@
   --bg:#07080a;--surface:#0f1113;--surface-2:#16191c;--line:#23282c;--line-2:#323a40;
   --ink:#eef4ea;--ink-2:#aab3a7;--ink-3:#6f786c;
   --acid:#8cff1a;--acid-ink:#0a1400;--acid-soft:rgba(140,255,26,.11);--acid-line:rgba(140,255,26,.38);
-  --amber:#ffb547;--amber-soft:rgba(255,181,71,.13);--red:#ff6b6b;--red-soft:rgba(255,107,107,.13);
-  --blue:#7cc8ff;--blue-soft:rgba(124,200,255,.13);--violet:#c4a8ff;--violet-soft:rgba(196,168,255,.13);
   --display:"Archivo",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,sans-serif;
   --safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px);
   color-scheme:dark;
@@ -67,11 +65,8 @@ nav.tabs .n{font-size:10px;background:var(--acid);color:var(--acid-ink);border-r
 .desc{color:var(--ink-3);font-size:13px;margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tag{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--surface-2);color:var(--ink-2)}
-.tag.appel,.tag.tremplin{background:var(--amber-soft);color:var(--amber)}
-.tag.scene{background:var(--blue-soft);color:var(--blue)}
-.tag.festival{background:var(--violet-soft);color:var(--violet)}
-.tag.urgent{background:var(--red-soft);color:var(--red)}
-.tag.ok{background:var(--acid-soft);color:var(--acid)}
+.tag.urgent{background:none;border:1px solid var(--acid);color:var(--acid)}
+.tag.ok{background:none;color:var(--acid);padding-left:0}
 .tag.new{background:var(--acid);color:var(--acid-ink)}
 .actions{display:flex;gap:8px;margin-top:12px;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line-2);background:var(--surface-2);border-radius:11px;padding:10px 14px;font-weight:650;font-size:14px;text-decoration:none;min-height:44px}
@@ -83,8 +78,8 @@ nav.tabs .n{font-size:10px;background:var(--acid);color:var(--acid-ink);border-r
 .empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
 .section-t{font:800 13px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:22px 0 10px}
 .addbar{display:flex;gap:8px;margin:0 0 12px}
-.warn{display:flex;gap:10px;background:var(--amber-soft);color:var(--amber);border-radius:12px;padding:11px 13px;font-size:13.5px;margin-bottom:12px}
-.warn a{font-weight:700}
+.warn{display:flex;gap:10px;background:var(--surface);border:1px solid var(--line-2);color:var(--ink-2);border-radius:12px;padding:11px 13px;font-size:13.5px;margin-bottom:12px}
+.warn a{font-weight:700;color:var(--acid)}
 
 /* ---------- feuille (envoi, ajout) ---------- */
 dialog.sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:640px;max-height:94vh;background:var(--surface);color:var(--ink);border-radius:20px 20px 0 0;box-shadow:0 -20px 60px rgba(0,0,0,.6)}
@@ -113,7 +108,14 @@ label.f textarea{font-size:14px;line-height:1.5;resize:vertical}
 .row .grow{flex:1;min-width:0}
 .row .grow b{display:block;font-size:14.5px}
 .row .grow span{display:block;color:var(--ink-3);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.miss{color:var(--amber)!important}
+.miss{color:var(--ink-3)!important;font-style:italic}
+.sec-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 10px}
+.sec-h .section-t{margin:0}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:13px}
+.vars{display:flex;flex-wrap:wrap;gap:6px}
+.vars code{font:600 12px/1 ui-monospace,monospace;background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:5px 7px;color:var(--ink-2)}
+select.sel{width:100%;background:var(--bg);border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;font-size:15px}
+.lien-row{display:grid;grid-template-columns:1fr 1.6fr;gap:8px}
 .toast{position:fixed;left:50%;bottom:calc(150px + var(--safe-b));transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:650;font-size:14px;transition:.2s;z-index:20;pointer-events:none;max-width:90vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -141,6 +143,8 @@ label.f textarea{font-size:14px;line-height:1.5;resize:vertical}
     <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/></symbol>
     <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
     <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12.5 20 4M16 8l3 3"/></symbol>
     <symbol id="i-news" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2"/><path d="M8 9h5M8 13h5" stroke-linecap="round"/></symbol>
   </defs>
 </svg>
@@ -185,8 +189,44 @@ const abs=p=>!p?'':/^https?:/.test(p)?p:new URL(p,BASE).href;
 /* =====================================================================
    Données
    ===================================================================== */
+/* ---------- modification partagée : le kit et les documents sont des fichiers du dépôt GitHub ---------- */
+const GH=(()=>{const m=location.hostname.match(/^([^.]+)\.github\.io$/);const seg=location.pathname.split('/').filter(Boolean)[0]||'';
+  return {owner:m?m[1]:'padmameufbadass',repo:m&&seg&&!seg.includes('.')?seg:'emprize-booking',branch:'main'}})();
+const tok=()=>{try{return localStorage.getItem('emprize-gh')||''}catch(e){return ''}};
+const setTok=v=>{try{v?localStorage.setItem('emprize-gh',v):localStorage.removeItem('emprize-gh')}catch(e){}};
+const b64=str=>btoa(unescape(encodeURIComponent(str)));
+const unb64=b=>decodeURIComponent(escape(atob(String(b).replace(/\s/g,''))));
+async function gh(method,path,body,token=tok()){
+  const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}${path?'/'+path:''}`,{method,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});
+  if(!r.ok){const e=new Error('HTTP '+r.status);e.status=r.status;e.body=await r.json().catch(()=>({}));throw e}
+  return r.status===204?null:r.json();
+}
+const ghErr=e=>e.status===401?'Clé refusée ou expirée : recrée-la.':e.status===403||e.status===404?'Cette clé n’a pas le droit de modifier le dépôt (permission « Contents : Read and write »).':e.status===409||e.status===422?'Quelqu’un a modifié en même temps : recharge la page et recommence.':'Pas de réseau ou GitHub injoignable ('+(e.message||e)+').';
+const canEdit=()=>!!tok();
+/* fn reçoit la version la plus récente du kit sur GitHub : on ne retire pas les modifications des autres */
+async function saveKit(fn,msg){
+  const cur=await gh('GET',`contents/kit.json?ref=${GH.branch}`);
+  const kit=fn(JSON.parse(unb64(cur.content)));
+  await gh('PUT','contents/kit.json',{message:msg,content:b64(JSON.stringify(kit,null,2)+'\n'),sha:cur.sha,branch:GH.branch});
+  KIT=kit;
+}
+const slug=n=>{const m=String(n).match(/^(.*?)(\.[A-Za-z0-9]{1,5})?$/);return noAcc(m[1]).replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60)+(m[2]||'').toLowerCase()};
+async function uploadDoc(file,nom){
+  const path='docs/'+slug(file.name);
+  const content=await new Promise((ok,ko)=>{const fr=new FileReader();fr.onload=()=>ok(String(fr.result).split(',')[1]);fr.onerror=ko;fr.readAsDataURL(file)});
+  let sha;try{sha=(await gh('GET',`contents/${path}?ref=${GH.branch}`)).sha}catch(e){if(e.status!==404)throw e}
+  await gh('PUT','contents/'+path,{message:'Document : '+nom,content,sha,branch:GH.branch});
+  await saveKit(k=>({...k,documents:[...(k.documents||[]).filter(d=>d.nom!==nom),{nom,fichier:path}]}),'Kit : ajout du document « '+nom+' »');DOCS[nom]=true;
+}
+async function removeDoc(nom){
+  const d=(KIT.documents||[]).find(x=>x.nom===nom);if(!d)return;
+  if(d.fichier){try{const cur=await gh('GET',`contents/${d.fichier}?ref=${GH.branch}`);await gh('DELETE','contents/'+d.fichier,{message:'Retrait : '+nom,sha:cur.sha,branch:GH.branch})}catch(e){if(e.status!==404)throw e}}
+  await saveKit(k=>({...k,documents:(k.documents||[]).filter(x=>x.nom!==nom)}),'Kit : retrait du document « '+nom+' »');delete DOCS[nom];
+}
+
 async function load(){
-  const [d,k]=await Promise.allSettled([fetch('data/veille.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)),fetch('kit.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status))]);
+  const getKit=async()=>{if(tok()){try{const j=await gh('GET',`contents/kit.json?ref=${GH.branch}`);return JSON.parse(unb64(j.content))}catch(e){}}return fetch('kit.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status))};
+  const [d,k]=await Promise.allSettled([fetch('data/veille.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)),getKit()]);
   if(d.status==='fulfilled')DATA=d.value;
   KIT=k.status==='fulfilled'?k.value:{};
   render();
@@ -241,7 +281,7 @@ function cardOpp(x){
   const when=x.date?`${icon('cal')} ${fmt(x.date,{weekday:'short',day:'numeric',month:'short'})}${x.date_fin&&x.date_fin!==x.date?' → '+fmt(x.date_fin):''}`:x.publie?`${icon('news')} article du ${fmt(x.publie)}`:'';
   const where=[x.lieu,x.ville].filter(Boolean).join(', ')+(x.distance!=null?` · ${x.distance} km`:'');
   return `<article class="card ${sent?'sent':''}">
-    <div class="tags"><span class="tag ${esc(x.type)}">${esc(TYPES[x.type]||'Annonce')}</span>${x.nouveau&&!sent?'<span class="tag new">Nouveau</span>':''}${x.date_limite?`<span class="tag ${x.urgent?'urgent':''}">Clôture ${fmt(x.date_limite)}${x.urgent?` · J-${Math.max(0,days(x.date_limite))}`:''}</span>`:''}${sent?`<span class="tag ok">${icon('check')} Envoyé ${fmt(sent.slice(0,10))}</span>`:''}</div>
+    <div class="tags"><span class="tag ${esc(x.type)}">${esc(TYPES[x.type]||'Annonce')}</span>${x.nouveau&&!sent?'<span class="tag new">Nouveau</span>':''}${x.date_limite?`<span class="tag ${x.urgent?'urgent':''}">Clôture ${fmt(x.date_limite)}${x.urgent?` · J-${Math.max(0,days(x.date_limite))}`:''}</span>`:x.limite_estimee?`<span class="tag" title="Estimation : les festivals recrutent souvent environ 4 mois avant">Clôture estimée ~ ${fmt(x.limite_estimee)}</span>`:''}${sent?`<span class="tag ok">${icon('check')} Envoyé ${fmt(sent.slice(0,10))}</span>`:''}</div>
     <h3>${esc(x.titre)}</h3>
     <div class="meta">${when?`<span>${when}</span>`:''}${where?`<span>${icon('pin')} ${esc(where)}</span>`:''}<span>${esc(x.source||'')}</span></div>
     ${x.resume?`<p class="desc">${esc(x.resume)}</p>`:''}
@@ -268,22 +308,114 @@ function cardLieu(v){
   </article>`;
 }
 function viewKit(){
-  const k=KIT||{};const c=k.contact||{};
+  const k=KIT||{};const c=k.contact||{};const ed=canEdit();
   const links=(k.liens||[]);const docs=(k.documents||[]);
-  const editUrl='https://github.com/padmameufbadass/emprize-booking/edit/main/kit.json';
   return `<div class="kit-h"><svg aria-hidden="true"><use href="#logo"/></svg><div><h2>${esc(k.groupe||'Emprize')}</h2><p>${esc([k.style,k.ville].filter(Boolean).join(' · '))}</p></div></div>
-  ${k.accroche?`<p>${esc(k.accroche)}</p>`:`<div class="warn">${icon('kit')}<div>Présentation à compléter dans <b>kit.json</b>.</div></div>`}
-  <div class="actions" style="margin-top:4px"><button class="btn primary" data-act="copyBio">${icon('copy')} Copier la présentation</button><a class="btn" href="kit.html" target="_blank" rel="noopener">${icon('ext')} Page presse</a></div>
+  ${k.accroche?`<p>${esc(k.accroche)}</p>`:`<div class="warn">${icon('kit')}<div>Présentation à compléter.</div></div>`}
+  <div class="actions" style="margin-top:4px">${ed?`<button class="btn primary" data-act="editKit">${icon('edit')} Modifier le kit</button>`:`<button class="btn primary" data-act="copyBio">${icon('copy')} Copier la présentation</button>`}<a class="btn" href="kit.html" target="_blank" rel="noopener">${icon('ext')} Page presse</a></div>
   <div class="section-t">Écouter et voir</div>
   <div class="card">${links.map(l=>`<div class="row"><div class="grow"><b>${esc(l.nom)}</b><span class="${l.url?'':'miss'}">${esc(l.url||'à ajouter')}</span></div>${safeUrl(l.url)?`<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir">${icon('ext')}</a>`:''}</div>`).join('')||'<div class="empty">Aucun lien.</div>'}</div>
-  <div class="section-t">Documents</div>
-  <div class="card">${docs.map(d=>{const ok=DOCS[d.nom];const u=abs(d.fichier||d.url);return `<div class="row">${icon('file')}<div class="grow"><b>${esc(d.nom)}</b><span class="${ok===false?'miss':''}">${ok===false?(d.fichier?'fichier absent : déposer '+esc(d.fichier):'lien à ajouter'):ok?'prêt, joint aux mails par lien':'vérification…'}</span></div>${ok&&safeUrl(u)?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${icon('ext')}</a>`:''}</div>`}).join('')||'<div class="empty">Aucun document.</div>'}</div>
+  <div class="sec-h"><div class="section-t">Documents</div>${ed?`<button class="btn sm" data-act="addDoc">${icon('plus')} Ajouter</button>`:''}</div>
+  <div class="card">${docs.map(d=>{const ok=DOCS[d.nom];const u=abs(d.fichier||d.url);return `<div class="row">${icon('file')}<div class="grow"><b>${esc(d.nom)}</b><span class="${ok===false?'miss':''}">${ok===false?(d.fichier?'fichier absent':'lien à ajouter'):ok?'prêt, en lien dans les mails':'vérification…'}</span></div>${ok&&safeUrl(u)?`<a class="btn sm" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Ouvrir">${icon('ext')}</a>`:''}${ed?`<button class="btn sm ghost" data-deldoc="${esc(d.nom)}" aria-label="Retirer">${icon('x')}</button>`:''}</div>`}).join('')||`<div class="empty">Aucun document.${ed?'':' Pour en ajouter, active la modification ci-dessous.'}</div>`}</div>
   <div class="section-t">Contact booking</div>
   <div class="card"><div class="row"><div class="grow"><b>${esc(c.nom||'—')}</b><span class="${c.email?'':'miss'}">${esc([c.email||'e-mail à ajouter',c.telephone].filter(Boolean).join(' · '))}</span></div></div>
   ${k.copie_au_groupe?`<div class="row"><div class="grow"><b>Copie de chaque mail</b><span>${esc(k.copie_au_groupe)}</span></div></div>`:''}</div>
-  <p class="note" style="margin-top:16px">Le kit est le même pour tout le groupe. Pour le modifier : <a href="${editUrl}" target="_blank" rel="noopener">kit.json sur GitHub</a>, et déposer les PDF et photos dans le dossier <b>docs</b>.</p>
-  <p class="note">Ajouter l’outil à l’écran d’accueil : dans le navigateur, menu <b>Partager</b> (iPhone) ou <b>⋮</b> (Android) → « Sur l’écran d’accueil ».</p>
+  <div class="sec-h"><div class="section-t">Modèles de mail</div>${ed?`<button class="btn sm" data-act="editMail">${icon('edit')} Modifier</button>`:''}</div>
+  <div class="card">${MODELES_NOMS.map(([key,nom])=>`<div class="row"><div class="grow"><b>${nom}</b><span>${esc((modele(key).objet||'').replace(/\{\{[^}]+\}\}/g,'…'))}</span></div>${k.modeles?.[key]?'<span class="tag">modifié</span>':''}</div>`).join('')}</div>
+  <div class="section-t">Modification partagée</div>
+  <div class="card" style="padding:14px"><p class="note" style="margin:0 0 10px">${ed?'Activée sur ce téléphone : ce que tu modifies ici change le kit pour tout le groupe.':'Pour modifier le kit, ajouter des documents ou changer les mails depuis l’outil, il faut une clé GitHub (à créer une seule fois, par une seule personne du groupe).'}</p>
+  <div class="actions" style="margin:0"><button class="btn" data-act="ghSetup">${icon('key')} ${ed?'Gérer la clé':'Activer la modification'}</button></div></div>
+  <p class="note" style="margin-top:16px">Ajouter l’outil à l’écran d’accueil : menu <b>Partager</b> (iPhone) ou <b>⋮</b> (Android) → « Sur l’écran d’accueil ».</p>
   <p class="note"><a href="complet.html">Ancienne version complète (ordinateur)</a></p>`;
+}
+
+/* ---------- fenêtres d'édition ---------- */
+function ghSetupSheet(){
+  const ed=canEdit();
+  openSheet(`<div class="sh-h"><h2>Activer la modification<small>Une seule personne du groupe le fait, sur son téléphone.</small></h2><button class="x" data-close aria-label="Fermer">${icon('x')}</button></div>
+  <form class="sh-b" id="ghForm">
+    ${ed?'<p class="note" style="margin:0">La clé est enregistrée sur ce téléphone. Les autres membres voient les modifications sans rien faire.</p>':`<ol class="note" style="margin:0;padding-left:18px;display:grid;gap:6px">
+      <li>Sur github.com : photo de profil → <b>Settings</b> → tout en bas <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+      <li>Nom : <b>emprize</b>. Expiration : 1 an.</li>
+      <li><b>Repository access</b> → <i>Only select repositories</i> → <b>${esc(GH.repo)}</b>.</li>
+      <li><b>Permissions</b> → <i>Repository permissions</i> → <b>Contents</b> → <i>Read and write</i>.</li>
+      <li><b>Generate token</b>, copie la clé (elle commence par <code>github_pat_</code>) et colle-la ici.</li></ol>`}
+    <label class="f">Clé GitHub<input type="password" name="t" value="${esc(tok())}" placeholder="github_pat_…" autocomplete="off"></label>
+    <p class="note" id="ghMsg" style="margin:0"></p>
+    <button class="btn primary full">${icon('check')} ${ed?'Enregistrer':'Tester et activer'}</button>
+    ${ed?`<button type="button" class="btn full" data-act="ghOff">Retirer la clé de ce téléphone</button>`:''}
+  </form>`);
+  $('#ghForm').onsubmit=async e=>{e.preventDefault();const t=e.target.t.value.trim();const msg=$('#ghMsg');
+    if(!t){setTok('');closeSheet();render();return}
+    msg.textContent='Vérification…';
+    try{const r=await gh('GET','',null,t);if(!r.permissions?.push)throw Object.assign(new Error('403'),{status:403});setTok(t);closeSheet();await load();toast('Modification activée ✓')}
+    catch(err){msg.textContent=ghErr(err)}};
+}
+function kitSheet(){
+  const k=KIT||{};const c=k.contact||{};
+  const f=(n,l,v,t='text',ph='')=>`<label class="f">${l}<input type="${t}" name="${n}" value="${esc(v||'')}" placeholder="${esc(ph)}"></label>`;
+  const links=[...(k.liens||[])];
+  openSheet(`<div class="sh-h"><h2>Modifier le kit<small>Visible par tout le groupe et dans les mails.</small></h2><button class="x" data-close aria-label="Fermer">${icon('x')}</button></div>
+  <form class="sh-b" id="kitForm">
+    ${f('groupe','Nom du groupe',k.groupe)}${f('style','Style',k.style,'text','rock / punk rock')}${f('ville','Ville',k.ville)}
+    ${f('formation','Formation',k.formation,'text','4 musiciens (chant, guitare, basse, batterie)')}
+    <label class="f">Accroche <span class="hint">2 phrases, reprises dans chaque mail</span><textarea name="accroche" rows="3">${esc(k.accroche||'')}</textarea></label>
+    <label class="f">Présentation longue <span class="hint">pour la page presse</span><textarea name="bio" rows="5">${esc(k.bio||'')}</textarea></label>
+    <div class="section-t" style="margin:6px 0 0">Contact booking</div>
+    ${f('cnom','Nom',c.nom)}${f('cemail','E-mail',c.email,'email')}${f('ctel','Téléphone',c.telephone,'tel')}
+    ${f('copie','Adresse qui reçoit une copie de chaque mail',k.copie_au_groupe,'email')}
+    <div class="section-t" style="margin:6px 0 0">Liens</div>
+    ${links.map((l,i)=>`<div class="lien-row"><input type="text" name="ln${i}" value="${esc(l.nom)}" aria-label="Nom du lien"><input type="url" name="lu${i}" value="${esc(l.url)}" placeholder="https://…" aria-label="Adresse"></div>`).join('')}
+    <div class="lien-row"><input type="text" name="lnNew" placeholder="Autre lien (nom)"><input type="url" name="luNew" placeholder="https://…"></div>
+    <p class="note" id="kMsg" style="margin:0"></p>
+    <button class="btn primary full">${icon('check')} Enregistrer pour tout le groupe</button>
+  </form>`);
+  $('#kitForm').onsubmit=async e=>{e.preventDefault();const F=Object.fromEntries(new FormData(e.target));const msg=$('#kMsg');
+    const liens=links.map((l,i)=>({nom:F['ln'+i]||l.nom,url:(F['lu'+i]||'').trim()}));if(F.lnNew&&F.luNew)liens.push({nom:F.lnNew,url:F.luNew.trim()});
+    msg.textContent='Enregistrement…';
+    /* on n'applique que ce qui a changé ici : les modifications faites entre-temps par d'autres restent */
+    const o={groupe:k.groupe||'',style:k.style||'',ville:k.ville||'',formation:k.formation||'',accroche:k.accroche||'',bio:k.bio||'',cnom:c.nom||'',cemail:c.email||'',ctel:c.telephone||'',copie:k.copie_au_groupe||''};
+    const ch=n=>F[n]!==o[n];
+    try{await saveKit(r=>{const n={...r},ct={...(r.contact||{})};
+      for(const x of ['groupe','style','ville','formation','accroche','bio'])if(ch(x))n[x]=F[x];
+      if(ch('cnom'))ct.nom=F.cnom;if(ch('cemail'))ct.email=F.cemail;if(ch('ctel'))ct.telephone=F.ctel;n.contact=ct;
+      if(ch('copie'))n.copie_au_groupe=F.copie;
+      if(JSON.stringify(liens)!==JSON.stringify(k.liens||[]))n.liens=liens;
+      return n},'Kit : mise à jour');closeSheet();render();toast('Kit enregistré ✓')}catch(err){msg.textContent=ghErr(err)}};
+}
+function docSheet(){
+  openSheet(`<div class="sh-h"><h2>Ajouter un document<small>PDF, photo… Il sera en lien dans tous les mails.</small></h2><button class="x" data-close aria-label="Fermer">${icon('x')}</button></div>
+  <form class="sh-b" id="docForm">
+    <label class="f">Fichier <span class="hint">20 Mo maximum</span><input type="file" name="f" required></label>
+    <label class="f">Nom affiché dans les mails<input type="text" name="nom" required placeholder="Dossier de presse (PDF)" list="nomsdoc"><datalist id="nomsdoc"><option value="Dossier de presse (PDF)"><option value="Fiche technique (PDF)"><option value="Photo presse HD"><option value="Rider"><option value="Plan de scène"></datalist></label>
+    <p class="note" style="margin:0">Si un document porte déjà ce nom, il est remplacé.</p>
+    <p class="note" id="dMsg" style="margin:0"></p>
+    <button class="btn primary full">${icon('plus')} Envoyer</button>
+  </form>`);
+  const form=$('#docForm');
+  form.f.onchange=()=>{if(!form.nom.value&&form.f.files[0])form.nom.value=form.f.files[0].name.replace(/\.[^.]+$/,'').replace(/[-_]+/g,' ')};
+  form.onsubmit=async e=>{e.preventDefault();const file=form.f.files[0];const msg=$('#dMsg');if(!file)return;
+    if(file.size>20*1024*1024){msg.textContent='Fichier trop lourd (20 Mo maximum).';return}
+    msg.textContent='Envoi en cours…';
+    try{await uploadDoc(file,form.nom.value.trim());closeSheet();render();toast('Document ajouté ✓ (en ligne dans 1 à 2 min)')}catch(err){msg.textContent=ghErr(err)}};
+}
+function mailEditSheet(key='appel'){
+  const base=DEFAULT_MODELES[key],cur=modele(key);
+  openSheet(`<div class="sh-h"><h2>Modèles de mail<small>Les variables entre {{ }} sont remplacées automatiquement.</small></h2><button class="x" data-close aria-label="Fermer">${icon('x')}</button></div>
+  <form class="sh-b" id="mailForm">
+    <div class="chips" style="margin:0 -16px">${MODELES_NOMS.map(([k,n])=>`<button type="button" class="chip" data-mk="${k}" aria-pressed="${k===key}">${n}</button>`).join('')}</div>
+    <label class="f">Objet<input type="text" name="objet" value="${esc(cur.objet)}"></label>
+    <label class="f">Message<textarea name="corps" rows="14">${esc(cur.corps)}</textarea></label>
+    <div class="vars">${['groupe','style','ville','formation','accroche','presentation','evenement','du','au','ou','quand','pieces','liens','signature','contact'].map(v=>`<code>{{${v}}}</code>`).join('')}</div>
+    <p class="note" style="margin:0">Dans l’objet et le message, tu peux aussi supprimer ou déplacer librement les variables.</p>
+    <p class="note" id="mMsg" style="margin:0"></p>
+    <button class="btn primary full">${icon('check')} Enregistrer pour tout le groupe</button>
+    <button type="button" class="btn full" data-act="mailReset" data-mk="${key}">Rétablir le modèle d’origine</button>
+  </form>`);
+  const form=$('#mailForm');form.dataset.key=key;
+  form.onsubmit=async e=>{e.preventDefault();const msg=$('#mMsg');msg.textContent='Enregistrement…';
+    const nouveau={objet:form.objet.value,corps:form.corps.value};
+    try{await saveKit(r=>({...r,modeles:{...(r.modeles||{}),[key]:nouveau}}),'Kit : modèle de mail « '+key+' »');msg.textContent='Enregistré ✓';render()}catch(err){msg.textContent=ghErr(err)}};
 }
 
 /* =====================================================================
@@ -302,35 +434,43 @@ function blocLiens(){
 }
 const deL=n=>/^le\s/i.test(n)?'du '+n.slice(3):/^les\s/i.test(n)?'des '+n.slice(4):'de '+n;
 const aL=n=>/^le\s/i.test(n)?'au '+n.slice(3):/^les\s/i.test(n)?'aux '+n.slice(4):'à '+n;
-function compose(x,isLieu){
-  const k=KIT||{};const g=k.groupe||'Emprize';const c=k.contact||{};
-  const ou=isLieu?x.nom:[x.lieu,x.ville].filter(Boolean).join(' à ');
-  const qui=`Nous sommes ${g}${k.formation?', '+k.formation.replace(/^\w/,m=>m.toLowerCase()):''}${k.style?', '+k.style:''}${k.ville?' de '+k.ville:''}.`;
-  let objet,demande;
-  if(isLieu){objet=`${g} (${k.style||'rock'}${k.ville?', '+k.ville:''}) — proposition de date ${aL(x.nom)}`;
-    demande=`Nous suivons la programmation ${deL(x.nom)} et nous aimerions beaucoup y jouer : en tête d’affiche d’une petite soirée, en première partie ou sur un plateau partagé avec d’autres groupes. Nous pouvons nous adapter à vos dates et à vos conditions.`}
-  else if(['appel','tremplin'].includes(x.type)){objet=`Candidature ${g} — ${x.titre}`.slice(0,140);
-    demande=`Nous avons vu votre appel « ${x.titre} »${ou?' ('+ou+')':''} et nous souhaitons y présenter notre candidature.${x.pieces?.length?' Vous trouverez ci-dessous les éléments demandés ('+x.pieces.join(', ')+').':''}`}
-  else if(x.type==='festival'){objet=`${g} (${k.style||'rock'}) — candidature pour ${x.titre}`.slice(0,140);
-    demande=`Nous aimerions faire partie de la programmation ${deL(x.titre)}${x.date?' ('+fmt(x.date,{day:'numeric',month:'long',year:'numeric'})+')':''}. Si la programmation est déjà bouclée, nous serions ravis d’être gardés en tête pour une prochaine édition ou un autre événement.`}
-  else if(x.type==='scene'){objet=`${g} — participation à ${x.titre}`.slice(0,140);
-    demande=`Nous aimerions participer à « ${x.titre} »${ou?' ('+ou+')':''}${x.date?', par exemple le '+fmt(x.date,{day:'numeric',month:'long'}):''}. Comment faut-il s’inscrire ?`}
-  else{objet=`${g} (${k.style||'rock'}) — proposition de concert`;
-    demande=`Nous avons vu « ${x.titre} »${ou?' ('+ou+')':''} et nous aimerions vous proposer notre groupe pour une prochaine date.`}
-  const corps=`Bonjour,
+const CORPS=(milieu)=>`Bonjour,
 
-${qui}${k.accroche?' '+k.accroche:''}
+{{presentation}}
 
-${demande}
+${milieu}
 
 Pour nous découvrir :
-${blocLiens()}
+{{liens}}
 
-${k.signature||'Merci pour votre écoute, et à bientôt nous l’espérons !'}
+{{signature}}
 
-${[c.nom,g].filter(Boolean).join(' — ')}
-${[c.telephone,c.email].filter(Boolean).join(' · ')}`.replace(/\n{3,}/g,'\n\n');
-  return {objet,corps};
+{{contact}}`;
+const DEFAULT_MODELES={
+  appel:{objet:'Candidature {{groupe}} — {{evenement}}',corps:CORPS('Nous avons vu votre appel « {{evenement}} »{{ou}} et nous souhaitons y présenter notre candidature.{{pieces}}')},
+  festival:{objet:'{{groupe}} ({{style}}) — candidature pour {{evenement}}',corps:CORPS('Nous aimerions faire partie de la programmation {{du}}{{quand}}. Si la programmation est déjà bouclée, nous serions ravis d’être gardés en tête pour une prochaine édition ou un autre événement.')},
+  scene:{objet:'{{groupe}} — participation à {{evenement}}',corps:CORPS('Nous aimerions participer à « {{evenement}} »{{ou}}{{quand}}. Comment faut-il s’inscrire ?')},
+  lieu:{objet:'{{groupe}} ({{style}}, {{ville}}) — proposition de date {{au}}',corps:CORPS('Nous suivons la programmation {{du}} et nous aimerions beaucoup y jouer : en tête d’affiche d’une petite soirée, en première partie ou sur un plateau partagé avec d’autres groupes. Nous pouvons nous adapter à vos dates et à vos conditions.')},
+  autre:{objet:'{{groupe}} ({{style}}) — proposition de concert',corps:CORPS('Nous avons vu « {{evenement}} »{{ou}} et nous aimerions vous proposer notre groupe pour une prochaine date.')}
+};
+const MODELES_NOMS=[['appel','Appel / tremplin'],['festival','Festival'],['scene','Scène ouverte'],['lieu','Salle / lieu'],['autre','Autre annonce']];
+const modele=key=>({...DEFAULT_MODELES[key],...((KIT||{}).modeles||{})[key]});
+function compose(x,isLieu){
+  const k=KIT||{};const g=k.groupe||'Emprize';const c=k.contact||{};
+  const key=isLieu?'lieu':['appel','tremplin'].includes(x.type)?'appel':x.type==='festival'?'festival':x.type==='scene'?'scene':'autre';
+  const nom=isLieu?x.nom:x.titre;
+  const ou=isLieu?'':[x.lieu,x.ville].filter(Boolean).join(' à ');
+  const V={groupe:g,style:k.style||'rock',ville:k.ville||'',formation:k.formation||'',accroche:k.accroche||'',
+    presentation:`Nous sommes ${g}${k.formation?', '+k.formation.replace(/^\w/,m=>m.toLowerCase()):''}${k.style?', '+k.style:''}${k.ville?' de '+k.ville:''}.${k.accroche?' '+k.accroche:''}`,
+    evenement:nom,du:isLieu?deL(nom):'de « '+nom+' »',au:isLieu?aL(nom):'à « '+nom+' »',ou:ou?' ('+ou+')':'',
+    quand:!isLieu&&x.date?' le '+fmt(x.date,{day:'numeric',month:'long',year:'numeric'}):'',
+    pieces:!isLieu&&x.pieces?.length?' Vous trouverez ci-dessous les éléments demandés ('+x.pieces.join(', ')+').':'',
+    liens:blocLiens(),signature:k.signature||'Merci pour votre écoute, et à bientôt nous l’espérons !',
+    contact:[[c.nom,g].filter(Boolean).join(' — '),[c.telephone,c.email].filter(Boolean).join(' · ')].filter(Boolean).join('\n')};
+  const fill=t=>String(t||'').replace(/\{\{(\w+)\}\}/g,(m,n)=>n in V?V[n]:m);
+  const m=modele(key);
+  return {objet:fill(m.objet).replace(/\s+/g,' ').replace(/\(\s*,\s*/g,'(').replace(/,\s*\)/g,')').slice(0,140),
+    corps:fill(m.corps).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()};
 }
 function mailSheet(id,isLieu){
   const x=isLieu?(DATA.lieux||[]).find(v=>v.id===id):opps().find(o=>o.id===id);if(!x)return;
@@ -419,8 +559,16 @@ document.addEventListener('click',async e=>{
   if(d.rayon){L.rayon=+d.rayon;persist();render();return}
   if(d.mail){mailSheet(d.mail,!!d.lieu);return}
   if(d.hide){L.hidden[d.hide]=1;persist();render();toast('Masqué');return}
+  if(d.mk&&!d.act){mailEditSheet(d.mk);return}
+  if(d.deldoc){if(confirm('Retirer « '+d.deldoc+' » du kit ?')){t.disabled=true;try{await removeDoc(d.deldoc);render();toast('Document retiré')}catch(err){toast(ghErr(err));t.disabled=false}}return}
   const a=d.act;if(!a)return;
   if(a==='paste')pasteSheet();
+  if(a==='ghSetup')ghSetupSheet();
+  if(a==='ghOff'){setTok('');closeSheet();render();toast('Clé retirée de ce téléphone')}
+  if(a==='editKit')kitSheet();
+  if(a==='addDoc')docSheet();
+  if(a==='editMail')mailEditSheet();
+  if(a==='mailReset'){t.disabled=true;try{await saveKit(r=>{const m={...(r.modeles||{})};delete m[d.mk];return {...r,modeles:m}},'Kit : modèle rétabli');mailEditSheet(d.mk);toast('Modèle d’origine rétabli')}catch(err){toast(ghErr(err));t.disabled=false}}
   if(a==='copyBio')copy(presentation()+'\n\n'+blocLiens(),'Présentation copiée');
   if(a==='copyMail'){const m=mailParts();copy(m.body,'Texte copié : colle-le où tu veux')}
   if(a==='send'){const m=mailParts();const p=new URLSearchParams();if(m.cc)p.set('cc',m.cc);p.set('subject',m.sub);p.set('body',m.body);

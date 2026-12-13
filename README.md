@@ -7,7 +7,7 @@ L'outil de booking du groupe, pensé pour le téléphone :
   dans la presse locale (Google Actualités) et les agendas publics (OpenAgenda), plus les annonces collées à la main.
 - **Lieux** : les salles, bars et lieux qui programment des concerts autour de Lille, classés selon la place qu'ils
   font au rock / punk / metal, avec leurs contacts (trouvés dans les agendas et sur leur site).
-- **Notre kit** : présentation, liens, documents. C'est ce qui remplit chaque mail.
+- **Notre kit** : présentation, liens, documents et modèles de mail, modifiables dans l'outil. C'est ce qui remplit chaque mail.
 
 Sur chaque fiche, **« Envoyer le mail »** ouvre la messagerie du téléphone avec le destinataire, l'objet et un
 message rédigé (présentation, liens d'écoute, dossier de presse, fiche technique, page presse). On relit, on envoie.
@@ -18,13 +18,23 @@ Ouvrir l'adresse ci-dessus, puis :
 - **iPhone (Safari)** : bouton Partager → « Sur l'écran d'accueil » ;
 - **Android (Chrome)** : menu ⋮ → « Ajouter à l'écran d'accueil ».
 
-## À faire une fois : le kit
+## Modifier le kit, les documents et les mails (depuis l'outil)
 
-1. Modifier **`kit.json`** (sur GitHub : ouvrir le fichier → crayon ✏️ → *Commit changes*) :
-   présentation, formation, ville, liens, contact booking, et `copie_au_groupe` (une adresse qui reçoit
-   une copie de chaque mail envoyé : tout le groupe voit ce qui est parti, pas de doublon).
-2. Déposer dans le dossier **`docs/`** (*Add file → Upload files*) : `dossier-de-presse.pdf`,
-   `fiche-technique.pdf`, `photo-presse.jpg`.
+Onglet **Notre kit** : présentation, liens, contact, **documents** (PDF, photos) et **modèles de mail**
+se modifient directement dans l'outil, et valent pour tout le groupe.
+
+Pour cela, **une seule personne** du groupe active la modification sur son téléphone (une fois) :
+onglet *Notre kit* → **Activer la modification**, puis créer une clé GitHub :
+
+1. github.com → photo de profil → **Settings** → tout en bas **Developer settings** →
+   **Personal access tokens** → **Fine-grained tokens** → **Generate new token** ;
+2. *Repository access* : **Only select repositories** → `emprize-booking` ;
+3. *Permissions* → *Repository permissions* → **Contents : Read and write** ;
+4. **Generate token**, copier la clé (`github_pat_…`) et la coller dans l'outil.
+
+La clé reste sur ce téléphone seulement. Les autres membres n'ont rien à faire : ils voient le kit à jour
+(à peu près une minute après chaque modification). Un document ajouté est publié dans le dossier `docs/` du dépôt
+et mis en lien dans les mails. Sans clé, tout reste consultable, seule la modification est désactivée.
 
 La page presse **`kit.html`** est générée à partir du kit : c'est le lien envoyé aux programmateurs.
 
@@ -55,8 +65,8 @@ là-bas se copie et se colle avec **« Coller une annonce »**.
 
 ```
 index.html            l'outil (téléphone)
-kit.json              le kit du groupe      ← à remplir
-docs/                 PDF et photos         ← à déposer
+kit.json              le kit du groupe et les modèles de mail (modifiés depuis l'outil)
+docs/                 PDF et photos ajoutés depuis l'outil
 kit.html              la page presse
 complet.html          l'ancienne version complète (ordinateur : pipeline, agenda, Firebase)
 veille/veille.py      la recherche de nuit ; veille/ratissage.py : presse, agendas, contacts des lieux

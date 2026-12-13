@@ -1,11 +1,6 @@
 # Documents du groupe
 
-Déposer ici (bouton **Add file → Upload files** sur GitHub) les fichiers envoyés aux programmateurs,
-avec exactement ces noms :
+Les documents (dossier de presse, fiche technique, photos…) s'ajoutent **depuis l'outil** :
+onglet *Notre kit* → *Documents* → *Ajouter* (après avoir activé la modification, voir le README).
 
-- `dossier-de-presse.pdf`
-- `fiche-technique.pdf`
-- `photo-presse.jpg`
-
-Ils sont mis en lien dans chaque mail et sur la page presse. Pour en ajouter d'autres,
-les déclarer aussi dans `kit.json` (rubrique `documents`).
+Les fichiers sont rangés ici et mis en lien dans chaque mail et sur la page presse.
