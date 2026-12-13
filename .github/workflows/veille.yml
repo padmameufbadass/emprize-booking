@@ -73,7 +73,8 @@ jobs:
           FTP_DOSSIER: ${{ vars.FTP_DOSSIER || 'booking' }}
         if: env.FTP_ACTIF == 'true'
         run: |
-          for f in index.html data/veille.json; do
+          for f in index.html complet.html kit.html kit.json manifest.webmanifest sw.js data/veille.json icones/* docs/*; do
+            [ -f "$f" ] || continue
             curl -sS --ssl-reqd --ftp-create-dirs -T "$f" \
               --user "$FTP_UTILISATEUR:$FTP_MOT_DE_PASSE" \
               "ftp://$FTP_HOTE/$FTP_DOSSIER/$f"

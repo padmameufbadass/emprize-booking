@@ -1,7 +1,6306 @@
 {
- "genere_le": "2026-12-12T19:48:44+00:00",
+ "genere_le": "2026-12-13T17:54:45+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
- "sources": [],
- "items": []
+ "sources": [
+  {
+   "nom": "Actualités (Google)",
+   "url": "",
+   "ok": true,
+   "nb": 4,
+   "detail": "20 recherches"
+  },
+  {
+   "nom": "Agendas publics (OpenAgenda)",
+   "url": "",
+   "ok": true,
+   "nb": 5,
+   "detail": "3809 événements lus, 200 lieux"
+  }
+ ],
+ "zone": {
+  "nom": "Lille",
+  "lat": 50.6311,
+  "lon": 3.0586,
+  "rayon_km": 80
+ },
+ "items": [
+  {
+   "titre": "Jam Session",
+   "type": "scene",
+   "lieu": "La malterie",
+   "ville": "Lille",
+   "date": "2026-12-16",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "Entrée libre",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://openagenda.com/planlibre/events/jam-session-2692558",
+   "source": "OpenAgenda",
+   "resume": "Revient régulièrement, prochaines dates : 20/01, 17/02, 17/03, 14/04, 12/05. Les jam sessions du Conservatoire sont de retour à la malterie !",
+   "pertinence": 2,
+   "methode": "agenda",
+   "origine": "openagenda",
+   "distance": 1,
+   "telephone": "",
+   "site": "",
+   "portee": "zone",
+   "id": "23cd514fdb12e1fc",
+   "autres_dates": [
+    "2027-01-20",
+    "2027-02-17",
+    "2027-03-17",
+    "2027-04-14",
+    "2027-05-12"
+   ],
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "[SCENE OUVERTE] - Plateau 100% féminin",
+   "type": "scene",
+   "lieu": "Le cirque du bout du monde",
+   "ville": "Lille",
+   "date": "2027-02-27",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "Sur inscription",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "https://lecirqueduboutdumonde.fr/les-scenes-ouvertes/",
+   "url": "https://openagenda.com/region-hauts-de-france/events/scene-ouverte-plateau-100percent-feminin",
+   "source": "OpenAgenda",
+   "resume": "[SCENE OUVERTE] - Plateau 100% féminin",
+   "pertinence": 2,
+   "methode": "agenda",
+   "origine": "openagenda",
+   "distance": 1,
+   "telephone": "0320884831",
+   "site": "http://lecirqueduboutdumonde.fr/",
+   "portee": "zone",
+   "id": "ec7d902e4a55683b",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Sunbreak Festival - 7 & 8 Mai 2027",
+   "type": "festival",
+   "lieu": "Arleux",
+   "ville": "Arleux",
+   "date": "2027-05-07",
+   "date_fin": "2027-05-08",
+   "date_limite": "",
+   "conditions": "À partir de 22.19 €",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://openagenda.com/shotgun/events/sunbreak-festival-7-and-8-mai-2027",
+   "source": "OpenAgenda",
+   "resume": "🎉 SUNBREAK FESTIVAL - 5ᵉ ÉDITION 🎉 ☀️ Vendredi 7 et Samedi 8 Mai 2027 ☀️ 📍 À partir de 15h00 à L'InSensée Event, Arleux 🔗 Préventes disponibles exclusivement ici On vient à peine de terminer la…",
+   "pertinence": 1,
+   "methode": "agenda",
+   "origine": "openagenda",
+   "distance": 40,
+   "telephone": "",
+   "site": "",
+   "portee": "zone",
+   "id": "fc6c1827c50d36eb",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Blue Moon Festival 2027",
+   "type": "festival",
+   "lieu": "LE PHARE DE TOURCOING ( Ex-Saint-Louis )",
+   "ville": "Tourcoing",
+   "date": "2027-05-21",
+   "date_fin": "2027-05-22",
+   "date_limite": "",
+   "conditions": "De 13.56 € à 22.61 €",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://openagenda.com/shotgun/events/blue-moon-festival-2027",
+   "source": "OpenAgenda",
+   "resume": "🌙 Viens célébrer la lune bleue avec Le Coven, le dimanche 31 mai 2026, de 14h à 23h dans une église désacralisée à Tourcoing ! Concerts, expositions, marché ésotérique, vjing, lightshows… et plein…",
+   "pertinence": 1,
+   "methode": "agenda",
+   "origine": "openagenda",
+   "distance": 12,
+   "telephone": "",
+   "site": "",
+   "portee": "zone",
+   "id": "f2929f4193928446",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Festival Plein Air 2027 - Douai",
+   "type": "festival",
+   "lieu": "Parc de loisirs Jacques Vernier",
+   "ville": "Douai",
+   "date": "2027-06-25",
+   "date_fin": "2027-06-27",
+   "date_limite": "",
+   "conditions": "De 0 € à 195.23 €",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://openagenda.com/shotgun/events/festival-plein-air-2027-douai",
+   "source": "OpenAgenda",
+   "resume": "Merci pour cette édition 2026. Cette année nous a fait vivre beaucoup d’émotions. Malgré les difficultés, une chose est restée intacte : votre énergie et votre soutien. Merci d’avoir fait partie de…",
+   "pertinence": 1,
+   "methode": "agenda",
+   "origine": "openagenda",
+   "distance": 28,
+   "telephone": "",
+   "site": "",
+   "portee": "zone",
+   "id": "86b3527ca2e19e9a",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Jeunesses Musicales de France : un jeune tromboniste d'Amiens, Ao-Sola, remporte un tremplin musical national",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Amiens",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa3lMamxESDh5SjdvbUh3YzMxaE5CcDB4UGtYek12QkliTmxVeEpvbm1keHBmX0UtMUVtYWg4OG1KbUJNaV9xSHJxS0FCZEp6TWQxYlMwUHJBRUJKRnZQUEpTTDFoYnpTUF9PMzhVSVd2NmRlakJpY2ljSFI2blVMM3ctN3pOQk5ZV0MxSGVyLTFHaGNKNDFaMFllV1dxeE9oaUlUN2tFUFhnbE1hQ19Ud3hBc3NsWW81blgxV3MxWTVIN1pWYWlxbjBnZFlvMXRtdnc0MFQ1c1BFd3F0U0k5MVpiY2MzX1hrLUxFbWdEWkZpSG5Kd1E?oc=5",
+   "source": "Actualités · Actu.fr",
+   "resume": "Article sur une édition passée : à surveiller pour la prochaine. Publié le 15/11/2026.",
+   "pertinence": 1,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-11-15",
+   "portee": "zone",
+   "id": "d0657ed83d4d4018",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Roubaix : l’ARA relance Double Dièse, un tremplin musical pour les artistes émergents",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Roubaix",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekRLcVZiOXgxOVcxWjN0THVadVlNUDZ6RFBGNmxKMWR4THVMMUpsOXdIeFNzMGo0N0w1VFp1aEU3dlhZYkNFUzc4a2VsUnlNbGdKZU9RRjdBeTNBdHU2c193cmFrN3dQa2NmRnQxMF9UeGhGUVQwaWFmVW9Mdl85SlRGUnl6eVNjOHBzZFNJY3NMVGpfOWFvZERCX3QyWjNkYjE5NGxMa0NCc2Zmc0E0UkZwM192azlnWTJzWjk2M3FxeFNIdmc?oc=5",
+   "source": "Actualités · La Voix du Nord",
+   "resume": "Publié le 29/10/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-10-29",
+   "portee": "zone",
+   "id": "62c90757b73e2593",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Scène ouverte et visites nocturnes au LaM de Villeneuve-d'Ascq ce mercredi : voici le programme",
+   "type": "scene",
+   "lieu": "",
+   "ville": "Villeneuve-d'Ascq",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUVMzbU9SUlBsRHlhclFtYVlWcXVkYjJobm5KNFI1OG1xUWxvWmsxTkRhTEVydFVFTUVUYTNOUE5zcXdZUWhxR3BiVW5pamJWNVY4UFZ1b3g4ZzI5RUpzLWlXNUs5NE5mdXZuRUFDY1ZxZUtEeE5wb0hXZ09FSkJjckpENHA3d2pKRE16NFdJNUJYZ1JMWkhYMHM4XzRJRHZJWHBmdk9zREcxM1VHc3czVUpCWWt5VDVncVhvNzFIX1VMM1hnVzlqcXRBenVmUEZUa2c2Z2o0bUdYUnZRN2Z4TEhXYkpwMUFEVmFqa2dIYkNsaEVX?oc=5",
+   "source": "Actualités · Actu.fr",
+   "resume": "Publié le 01/11/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-11-01",
+   "portee": "zone",
+   "id": "cb923c0d47d25f12",
+   "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "La Jam du W, scène ouverte Le W bar terrasse events Lille – 29 novembre 2026",
+   "type": "scene",
+   "lieu": "",
+   "ville": "Lille",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTFtTVZwYmlqR0ZXUGlMdE9UbzNmSHN5LVhLQlpmZmJwN1dPRktHNk8yeHFjNlFucDJSYVJSREktSW9nYU5uWnFNY3pMaVpDZzJXNVBvb3Z5d3FRYWlWWUhtcHF4cm5pQVpkM3lLdG1FbThLNTVGcE9ycjZ3U1BJY3dnUFNKVnpIOVY1eA?oc=5",
+   "source": "Actualités · Unidivers",
+   "resume": "Publié le 29/11/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-11-29",
+   "portee": "zone",
+   "id": "deaf2e0beabe2cd3",
+   "premiere_vue": "2026-12-13"
+  }
+ ],
+ "lieux": [
+  {
+   "id": "4a23e4e759c15d3b",
+   "nom": "Le Bistrot de St So",
+   "ville": "Lille",
+   "adresse": "17 Boulevard Jean-Baptiste Lebas",
+   "distance": 1,
+   "site": "https://shorturl.at/8az55",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 110,
+   "nb_style": 20,
+   "scenes_ouvertes": 4,
+   "exemples": [
+    {
+     "titre": "Swamp Evil + Project + Red Cloud",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/planlibre/events/swamp-evil-project-red-cloud"
+    },
+    {
+     "titre": "Soirée Blindtest + DJ SET",
+     "date": "2026-12-02",
+     "url": "https://openagenda.com/planlibre/events/soiree-blindtest-dj-set-5847388"
+    },
+    {
+     "titre": "Les Dimanches en Famille",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/planlibre/events/les-dimanches-en-famille-8076291"
+    },
+    {
+     "titre": "Manu Le Malin + David Asko",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/planlibre/events/manu-le-malin-david-asko"
+    }
+   ],
+   "pertinence": 3,
+   "score": 173
+  },
+  {
+   "id": "2ef90535260b533e",
+   "nom": "L'Aéronef",
+   "ville": "Lille",
+   "adresse": "Av. Willy Brandt 59777 Euralille",
+   "distance": 1,
+   "site": "https://aeronef.fr",
+   "telephone": "0320135000",
+   "emails": [],
+   "nb_concerts": 71,
+   "nb_style": 30,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "JEANJASS – LILLE",
+     "date": "2027-02-03",
+     "url": "https://openagenda.com/shotgun/events/jeanjass-lille"
+    },
+    {
+     "titre": "The Klittens, Library Card et Seedy Liars",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/planlibre/events/the-klittens-library-card-et-seedy-liars"
+    },
+    {
+     "titre": "Boy Harsher et Choir Boy",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/planlibre/events/boy-harsher-et-choir-boy"
+    },
+    {
+     "titre": "Spider Zed et Justeniels",
+     "date": "2026-11-26",
+     "url": "https://openagenda.com/planlibre/events/spider-zed-et-justeniels"
+    }
+   ],
+   "pertinence": 3,
+   "score": 159
+  },
+  {
+   "id": "ee20a24fd7f070ef",
+   "nom": "La malterie",
+   "ville": "Lille",
+   "adresse": "250 bis Boulevard Victor Hugo 59000 Lille",
+   "distance": 1,
+   "site": "http://muzzix.info/M-A-VACarm-Pauline-Weidmann-FR-Julien-Claire-Julien-Desprez-Claire-Gapenne-FR-2472",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 39,
+   "nb_style": 15,
+   "scenes_ouvertes": 12,
+   "exemples": [
+    {
+     "titre": "Jam Session",
+     "date": "2026-12-16",
+     "url": "https://openagenda.com/planlibre/events/jam-session-2692558"
+    },
+    {
+     "titre": "Jam Session",
+     "date": "2027-01-20",
+     "url": "https://openagenda.com/planlibre/events/jam-session-9457522"
+    },
+    {
+     "titre": "Jam Session",
+     "date": "2027-02-17",
+     "url": "https://openagenda.com/planlibre/events/jam-session-676066"
+    },
+    {
+     "titre": "Jam Session",
+     "date": "2026-11-18",
+     "url": "https://openagenda.com/planlibre/events/jam-session-5461068"
+    }
+   ],
+   "pertinence": 3,
+   "score": 105
+  },
+  {
+   "id": "c9680b8ac87900e7",
+   "nom": "le musical",
+   "ville": "Lille",
+   "adresse": "59 rue de Flers 59800 LILLE Fives",
+   "distance": 2,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 41,
+   "nb_style": 11,
+   "scenes_ouvertes": 17,
+   "exemples": [
+    {
+     "titre": "La jam du musical",
+     "date": "2026-10-28",
+     "url": "https://openagenda.com/planlibre/events/la-jam-du-musical-8447486"
+    },
+    {
+     "titre": "Live: Inverness (post rock) + Hibou Chevelu (post rock instrumental)",
+     "date": "2026-10-24",
+     "url": "https://openagenda.com/planlibre/events/live-inverness-post-rock-hibou-chevelu-post-rock-instrumental"
+    },
+    {
+     "titre": "Live: Later 14 (blues, folk, pop, country, bluegrass)",
+     "date": "2026-10-16",
+     "url": "https://openagenda.com/planlibre/events/live-later-14-blues-folk-pop-country-bluegrass"
+    },
+    {
+     "titre": "La jam du musical",
+     "date": "2026-10-14",
+     "url": "https://openagenda.com/planlibre/events/la-jam-du-musical-8581060"
+    }
+   ],
+   "pertinence": 3,
+   "score": 105
+  },
+  {
+   "id": "3ec3cd2938a240a0",
+   "nom": "Gare saint Sauveur",
+   "ville": "Lille",
+   "adresse": "Gare Saint Sauveur Lille",
+   "distance": 1,
+   "site": "http://garesaintsauveur.lille3000.eu",
+   "telephone": "0320313000",
+   "emails": [
+    "contact@lillecinephile.fr"
+   ],
+   "nb_concerts": 87,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Forum des Libertés",
+     "date": "2026-12-10",
+     "url": "https://openagenda.com/planlibre/events/forum-des-libertes-4874041"
+    },
+    {
+     "titre": "La voix de Hind Rajab - de Kaouther Ben Hania",
+     "date": "2026-12-03",
+     "url": "https://openagenda.com/planlibre/events/la-voix-de-hind-rajab-de-kaouther-ben-hania"
+    },
+    {
+     "titre": "2 salles 2 ambiances : Drag Attack Wrestling OU Cumbia Del Infinito",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/planlibre/events/drag-attack-wrestling-cumbia-del-infinito"
+    },
+    {
+     "titre": "Hoodoo Tones + The Liquidators + Da Ez Shake",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/planlibre/events/hodoo-tones-x-the-liquidators-x-da-ez-shake"
+    }
+   ],
+   "pertinence": 3,
+   "score": 91
+  },
+  {
+   "id": "c1dcd86be5b212d6",
+   "nom": "Le Splendid",
+   "ville": "Lille",
+   "adresse": "14 pl Mont de Terre, 59800 Lille",
+   "distance": 2,
+   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/62940",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 51,
+   "nb_style": 4,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ADÈLE CASTILLON - LE SPLENDID - LILLE",
+     "date": "2027-01-21",
+     "url": "https://openagenda.com/shotgun/events/adele-castillon-le-splendid-lille"
+    },
+    {
+     "titre": "MYRA : YAPI TOUR - LILLE",
+     "date": "2027-01-22",
+     "url": "https://openagenda.com/shotgun/events/myra-yapi-tour-lille"
+    },
+    {
+     "titre": "Tahiti 80",
+     "date": "2027-01-28",
+     "url": "https://openagenda.com/planlibre/events/tahiti-80-2761606"
+    },
+    {
+     "titre": "Mig + Kerchak",
+     "date": "2026-12-12",
+     "url": "https://openagenda.com/planlibre/events/mig-kerchak-7870135"
+    }
+   ],
+   "pertinence": 3,
+   "score": 63
+  },
+  {
+   "id": "3aa4f9baa5729a3d",
+   "nom": "FLOW - Centre Eurorégional des Cultures Urbaines",
+   "ville": "Lille",
+   "adresse": "1 rue de Fontenoy, Lille",
+   "distance": 1,
+   "site": "https://www.flow.lille.fr",
+   "telephone": "03 62 14 59 52",
+   "emails": [
+    "flow@mairie-lille.fr",
+    "sessionliveluccicandidatures@gmail.com"
+   ],
+   "nb_concerts": 50,
+   "nb_style": 1,
+   "scenes_ouvertes": 2,
+   "exemples": [
+    {
+     "titre": "[COMPLET] concert : Typhee",
+     "date": "2027-03-26",
+     "url": "https://openagenda.com/planlibre/events/concert-typhee"
+    },
+    {
+     "titre": "Showcase de CJM'S & Battle all style",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/planlibre/events/showcase-de-cjms-and-battle-all-style"
+    },
+    {
+     "titre": "Concert : Scred Connexion",
+     "date": "2026-12-05",
+     "url": "https://openagenda.com/planlibre/events/concert-scred-connexion"
+    },
+    {
+     "titre": "Concert : Nuttea",
+     "date": "2026-12-04",
+     "url": "https://openagenda.com/planlibre/events/concert-nuttea"
+    }
+   ],
+   "pertinence": 3,
+   "score": 55
+  },
+  {
+   "id": "994fbafa5b9b26d8",
+   "nom": "AMUL SOLO",
+   "ville": "Lille",
+   "adresse": "9 rue des Arts, 59000 Lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "03 20 74 44 90",
+   "emails": [],
+   "nb_concerts": 16,
+   "nb_style": 11,
+   "scenes_ouvertes": 3,
+   "exemples": [
+    {
+     "titre": "HAZEL",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/hazel"
+    },
+    {
+     "titre": "WILD FOAKS",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/wild-foaks"
+    },
+    {
+     "titre": "TREEFINGERS KID",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/treefingers-kid-2384529"
+    },
+    {
+     "titre": "SHAKE'EM & THE JUKES",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/shakeem-and-the-jukes"
+    }
+   ],
+   "pertinence": 3,
+   "score": 55
+  },
+  {
+   "id": "23c181f522486bcc",
+   "nom": "Le Grand Sud",
+   "ville": "Lille",
+   "adresse": "50 rue de l'Europe, 59800 Lille",
+   "distance": 2,
+   "site": "http://www.grandsud-lille.fr",
+   "telephone": "03 20 88 89 90",
+   "emails": [
+    "contact@attacafa.com",
+    "info@leprato.fr",
+    "pthorin@mairie-lille.fr"
+   ],
+   "nb_concerts": 48,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "XXL - Sofiane Chalal",
+     "date": "2027-01-26",
+     "url": "https://openagenda.com/planlibre/events/xxl-sofiane-chalal-4375964"
+    },
+    {
+     "titre": "47TER - LILLE",
+     "date": "2027-05-13",
+     "url": "https://openagenda.com/shotgun/events/47ter-lille"
+    },
+    {
+     "titre": "Hip Hop Games Finale Internationale : Chorégraphie (jour 1)",
+     "date": "2026-12-12",
+     "url": "https://openagenda.com/planlibre/events/hip-hop-games-finale-internationale-choregraphie-jour-1"
+    },
+    {
+     "titre": "Tout petit pixel - Compagnie Sous les étoiles",
+     "date": "2026-12-02",
+     "url": "https://openagenda.com/planlibre/events/tout-petit-pixel-compagnie-minuscule-mecanique-4011070"
+    }
+   ],
+   "pertinence": 3,
+   "score": 45
+  },
+  {
+   "id": "8f51b06ee3c5e006",
+   "nom": "La Cave aux poètes",
+   "ville": "Roubaix",
+   "adresse": "16 rue du grand chemin Roubaix",
+   "distance": 10,
+   "site": "https://caveauxpoetes.com/evenement/andeol-1ere-partie/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 15,
+   "nb_style": 9,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Tracy De Sà + iNi",
+     "date": "2027-01-21",
+     "url": "https://openagenda.com/shotgun/events/tracy-de-sa-ini"
+    },
+    {
+     "titre": "Feathers in dub #4",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/shotgun/events/feathers-in-dub-4"
+    },
+    {
+     "titre": "Le Talu + Rolli",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/region-hauts-de-france/events/le-talu-rolli"
+    },
+    {
+     "titre": "Le Talu + Rolli",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/shotgun/events/le-talu-rolli-2999596"
+    }
+   ],
+   "pertinence": 3,
+   "score": 42
+  },
+  {
+   "id": "afe5e775c1b18970",
+   "nom": "maison Folie Wazemmes",
+   "ville": "Lille",
+   "adresse": "70 Rue des Sarrazins, 59000 Lille",
+   "distance": 1,
+   "site": "https://maisonsfolie.lille.fr/",
+   "telephone": "0320782023",
+   "emails": [
+    "contact@attacafa.com",
+    "mfwazemmes@mairie-lille.fr",
+    "mjiquel@mairie-lille.fr"
+   ],
+   "nb_concerts": 46,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Fakir - Le temps de l'orage - Release Party",
+     "date": "2026-12-16",
+     "url": "https://openagenda.com/planlibre/events/fakir-le-temps-de-lorage-release-party"
+    },
+    {
+     "titre": "Noël des Waz'ins",
+     "date": "2026-12-12",
+     "url": "https://openagenda.com/planlibre/events/noel-des-wazins-8028103"
+    },
+    {
+     "titre": "Les aventures extraordinaires du Baron de Münchhausen - Compagnie JOKER",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/planlibre/events/les-aventures-extraordinaires-du-baron-de-munchhausen-compagnie-joker"
+    },
+    {
+     "titre": "Lymph Blood Story 9424 - Compagnie Yonsk",
+     "date": "2026-12-04",
+     "url": "https://openagenda.com/planlibre/events/lymph-blood-story-9424-compagnie-yonsk"
+    }
+   ],
+   "pertinence": 1,
+   "score": 40
+  },
+  {
+   "id": "a6b189a10d27de6e",
+   "nom": "Zénith de Lille",
+   "ville": "Lille",
+   "adresse": "1 BD des Cités Unies, 59800 Lille",
+   "distance": 1,
+   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/56281",
+   "telephone": "05.49.73.66.16",
+   "emails": [],
+   "nb_concerts": 37,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "K-POP Forever !",
+     "date": "2026-12-22",
+     "url": "https://openagenda.com/unidivers-oui-sortir/events/k-pop-forever-6732950"
+    },
+    {
+     "titre": "So Floyd !",
+     "date": "2027-01-07",
+     "url": "https://openagenda.com/planlibre/events/so-floyd-1286446"
+    },
+    {
+     "titre": "Veronic Dicaire",
+     "date": "2027-01-27",
+     "url": "https://openagenda.com/planlibre/events/veronic-dicaire-8685417"
+    },
+    {
+     "titre": "Saez",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/saez-9622558"
+    }
+   ],
+   "pertinence": 2,
+   "score": 38
+  },
+  {
+   "id": "25e0b9146082c7e3",
+   "nom": "Espace Flandre",
+   "ville": "Hazebrouck",
+   "adresse": "50.71889925800909, 2.541489484654449",
+   "distance": 38,
+   "site": "https://linktr.ee/organisationmissflandre",
+   "telephone": "07.59.54.38.90",
+   "emails": [],
+   "nb_concerts": 34,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "JUST VOX",
+     "date": "2027-01-23",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/just-vox-7724223"
+    },
+    {
+     "titre": "RAPHAËL",
+     "date": "2027-03-05",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/raphael-4973460"
+    },
+    {
+     "titre": "ARNAUD TSAMERE",
+     "date": "2027-04-07",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/arnaud-tsamere-2839583"
+    },
+    {
+     "titre": "PEACE & LOBE",
+     "date": "2026-12-08",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/peace-and-lobe-7691331"
+    }
+   ],
+   "pertinence": 2,
+   "score": 35
+  },
+  {
+   "id": "7147906ddde46bb6",
+   "nom": "Maison Folie Moulins",
+   "ville": "Lille",
+   "adresse": "47/49 rue d'Arras Lille",
+   "distance": 1,
+   "site": "https://maisonsfolie.lille.fr/",
+   "telephone": "03 20 95 08 82",
+   "emails": [
+    "mfmoulins@mairie-lille.fr",
+    "microfolie@mairie-lille.fr"
+   ],
+   "nb_concerts": 28,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Trouble Fête #2",
+     "date": "2026-11-23",
+     "url": "https://openagenda.com/planlibre/events/trouble-fete-2"
+    },
+    {
+     "titre": "La Baleine Tatouée - Compagnie du Bonjour",
+     "date": "2026-11-13",
+     "url": "https://openagenda.com/planlibre/events/la-baleine-tatouee-compagnie-du-bonjour"
+    },
+    {
+     "titre": "Dia de los Muertos à la Micro-Folie",
+     "date": "2026-11-01",
+     "url": "https://openagenda.com/planlibre/events/dia-de-los-muertos-a-la-micro-folie"
+    },
+    {
+     "titre": "Art, culture & santé mentale",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/planlibre/events/art-culture-and-sante-mentale"
+    }
+   ],
+   "pertinence": 3,
+   "score": 34
+  },
+  {
+   "id": "098f9430321be6a0",
+   "nom": "La Condition Publique - Roubaix",
+   "ville": "Roubaix",
+   "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
+   "distance": 11,
+   "site": "http://www.laconditionpublique.com",
+   "telephone": "03 28 33 48 33",
+   "emails": [],
+   "nb_concerts": 17,
+   "nb_style": 5,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ULTRA VOMIT - ROUBAIX",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/shotgun/events/ultra-vomit-roubaix"
+    },
+    {
+     "titre": "Aupinard à Roubaix",
+     "date": "2027-02-25",
+     "url": "https://openagenda.com/shotgun/events/aupinard-a-roubaix"
+    },
+    {
+     "titre": "DANYL - ROUBAIX",
+     "date": "2027-03-31",
+     "url": "https://openagenda.com/shotgun/events/danyl-roubaix"
+    },
+    {
+     "titre": "Rounhaa - Roubaix - La Condition Publique",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/shotgun/events/rounhaa-roubaix-la-condition-publique"
+    }
+   ],
+   "pertinence": 3,
+   "score": 32
+  },
+  {
+   "id": "a6bc159ce256bf21",
+   "nom": "La Bulle Café",
+   "ville": "Lille",
+   "adresse": "47/49 rue d'Arras, Lille",
+   "distance": 1,
+   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/63435",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 18,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Edouard Bielle",
+     "date": "2027-01-22",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/edouard-bielle-4557011"
+    },
+    {
+     "titre": "ESTL",
+     "date": "2027-02-09",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/estl"
+    },
+    {
+     "titre": "26Keuss",
+     "date": "2027-03-11",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/26keuss-9632946"
+    },
+    {
+     "titre": "Marie Jay",
+     "date": "2026-12-10",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/marie-jay"
+    }
+   ],
+   "pertinence": 3,
+   "score": 23
+  },
+  {
+   "id": "7918bda8d2e703bf",
+   "nom": "Le Vivat",
+   "ville": "Armentières",
+   "adresse": "Place Saint Vaast, Armentières",
+   "distance": 14,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 20,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Saltation · Ludivine Large-Bessette et Mathieu Calmelet, LAC Project",
+     "date": "2026-12-18",
+     "url": "https://openagenda.com/le-vivat/events/saltation-ludivine-large-bessette-et-mathieu-calmelet-lac-project"
+    },
+    {
+     "titre": "Open my chest and place our tomorrows inside · Emmanuel Eggermont, L'Anthracite",
+     "date": "2027-01-16",
+     "url": "https://openagenda.com/le-vivat/events/open-my-chest-and-place-our-tomorrows-inside-emmanuel-eggermont-lanthracite"
+    },
+    {
+     "titre": "J'ai plusieurs terres · Mavikana Badinga, Cie Yaena",
+     "date": "2027-01-19",
+     "url": "https://openagenda.com/le-vivat/events/jai-plusieurs-terres-mavikana-badinga-cie-yaena"
+    },
+    {
+     "titre": "The Award · Back Pocket",
+     "date": "2026-12-09",
+     "url": "https://openagenda.com/le-vivat/events/the-award-back-pocket"
+    }
+   ],
+   "pertinence": 1,
+   "score": 19
+  },
+  {
+   "id": "0b4ed7403e15b323",
+   "nom": "Le Majestic",
+   "ville": "Carvin",
+   "adresse": "Rue du 8 mai 1945, Carvin",
+   "distance": 17,
+   "site": "http://www.facebook.com/lemajesticcarvin",
+   "telephone": "0321747437",
+   "emails": [
+    "ecoledemusique@carvin.fr",
+    "mediaresa@carvin.fr",
+    "service.culture@carvin.fr"
+   ],
+   "nb_concerts": 17,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Light Show : L'Asie par L'Orchestre d'Harmonie de Carvin",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/estevelles-direct/events/light-show-lasie-par-lorchestre-dharmonie-de-carvin"
+    },
+    {
+     "titre": "Carte blanche à OSE ARTS",
+     "date": "2026-11-21",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/carte-blanche-a-ose-arts"
+    },
+    {
+     "titre": "Spectacle \"Drive\"",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/spectacle-drive"
+    },
+    {
+     "titre": "Spectacle \"Aequilibrium\"",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/spectacle-aequilibrium"
+    }
+   ],
+   "pertinence": 3,
+   "score": 18
+  },
+  {
+   "id": "c3e811baafa655ea",
+   "nom": "Salle des Fêtes de Fives",
+   "ville": "Lille",
+   "adresse": "91 rue de Lannoy, 59800 lille",
+   "distance": 3,
+   "site": "http://www.ohlf.fr",
+   "telephone": "0320331126",
+   "emails": [
+    "contact@attacafa.com",
+    "info@leprato.fr",
+    "resasff@mairie-lille.fr"
+   ],
+   "nb_concerts": 16,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Je suis une libre - Compagnie des Vagabondes",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/region-hauts-de-france/events/je-suis-une-libre-compagnie-des-vagabondes"
+    },
+    {
+     "titre": "Sounds Good : Antal, Donov & Supa",
+     "date": "2026-11-08",
+     "url": "https://openagenda.com/shotgun/events/sounds-good-antal-donov-and-supa-2027168"
+    },
+    {
+     "titre": "Bal Roots Rock'Kabylie",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/planlibre/events/bal-roots-rockkabylie"
+    },
+    {
+     "titre": "Bal Funk & Raï",
+     "date": "2026-09-26",
+     "url": "https://openagenda.com/planlibre/events/bal-funk-and-rai"
+    }
+   ],
+   "pertinence": 2,
+   "score": 17
+  },
+  {
+   "id": "58936faca78d5245",
+   "nom": "Boîte À Musiques",
+   "ville": "Wattrelos",
+   "adresse": "15 rue Amédée Prouvost, 59150 Wattrelos",
+   "distance": 13,
+   "site": "",
+   "telephone": "03 20 75 85 86",
+   "emails": [],
+   "nb_concerts": 17,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert LOUISE CONTRE ATTAQUE",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/concert-louise-contre-attaque"
+    },
+    {
+     "titre": "Concert SELEKTAZ et TAMASHA ROOTS",
+     "date": "2026-12-04",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/concert-selektaz-et-tamasha-roots"
+    },
+    {
+     "titre": "Concert THE ZAC SCHULZE GANG",
+     "date": "2026-11-23",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/concert-the-zac-schulze-gang"
+    },
+    {
+     "titre": "Concert PICON MON AMOUR",
+     "date": "2026-10-22",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/concert-picon-mon-amour-2897395"
+    }
+   ],
+   "pertinence": 1,
+   "score": 17
+  },
+  {
+   "id": "433ff62ccc7944b8",
+   "nom": "MUSICAL",
+   "ville": "Lille",
+   "adresse": "59 Rue de Flers, 59800 Lille",
+   "distance": 2,
+   "site": "https://www.lemusical.fr/",
+   "telephone": "09 84 16 04 52",
+   "emails": [],
+   "nb_concerts": 8,
+   "nb_style": 1,
+   "scenes_ouvertes": 2,
+   "exemples": [
+    {
+     "titre": "BIVOUAK",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/bivouak"
+    },
+    {
+     "titre": "REQUEST FAILED",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/request-failed"
+    },
+    {
+     "titre": "RUA PHILADELPHIA",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/rua-philadelphia"
+    },
+    {
+     "titre": "ZABABOUM",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/zababoum"
+    }
+   ],
+   "pertinence": 3,
+   "score": 15
+  },
+  {
+   "id": "e881f53fdfc32210",
+   "nom": "La Source",
+   "ville": "Roncq",
+   "adresse": "293 rue de Lille 59223 RONCQ",
+   "distance": 13,
+   "site": "https://lasource.roncq.fr/",
+   "telephone": "03.20.25.64.30",
+   "emails": [],
+   "nb_concerts": 15,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Vers l'infini...et en musique ! - Concert de la Philharmonie",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/la-source-roncq/events/vers-linfiniet-en-musique-concert-de-la-philharmonie"
+    },
+    {
+     "titre": "Handsome Jack - concert Jazz en Nord",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/la-source-roncq/events/handsome-jack-concert-jazz-en-nord"
+    },
+    {
+     "titre": "Concert Karaoké par l'Harmonie du Blanc-Four",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/la-source-roncq/events/concert-karaoke-par-lharmonie-du-blanc-four"
+    },
+    {
+     "titre": "Jean-Louis and Co- Tribute Téléphone\nconcert",
+     "date": "2026-09-25",
+     "url": "https://openagenda.com/la-source-roncq/events/jean-louis-and-co-tribute-telephone-concert"
+    }
+   ],
+   "pertinence": 3,
+   "score": 15
+  },
+  {
+   "id": "87f4d18551ff215e",
+   "nom": "Théâtre Sébastopol",
+   "ville": "lille",
+   "adresse": "Place Sébastopol",
+   "distance": 0,
+   "site": "http://www.theatre-sebastopol.fr",
+   "telephone": "03 20 54 44 50",
+   "emails": [],
+   "nb_concerts": 9,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Marc Lavoine",
+     "date": "2027-03-22",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/marc-lavoine-8542306"
+    },
+    {
+     "titre": "Stephan Eicher",
+     "date": "2026-11-25",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/stephan-eicher-9216607"
+    },
+    {
+     "titre": "Amandine Lourdel",
+     "date": "2026-11-14",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/amandine-lourdel-1505749"
+    },
+    {
+     "titre": "The 5 Rosies",
+     "date": "2026-11-11",
+     "url": "https://openagenda.com/planlibre/events/the-5-rosies-9016669"
+    }
+   ],
+   "pertinence": 3,
+   "score": 14
+  },
+  {
+   "id": "208de2e58fb4c62c",
+   "nom": "Kodz",
+   "ville": "Englos",
+   "adresse": "Aushopping Englos Les Géants, 59320 Englos, France",
+   "distance": 7,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "KODZ X SKIP THE BEAT PRESENTS : SAMUEL MORIERO, FLYMEON...",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/shotgun/events/kodz-x-skip-the-beat-presents-samuel-moriero-flymeon"
+    },
+    {
+     "titre": "23:59 PRESENTS : ROOLER, DUAL DAMAGE, INCULT, GHOSTY...",
+     "date": "2026-11-10",
+     "url": "https://openagenda.com/shotgun/events/2359-presents-rooler-dual-damage-incult-ghosty"
+    },
+    {
+     "titre": "KODZ X BLIZZARD FESTIVAL : ANGERFIST, ONLYNUMBERS & MORE",
+     "date": "2026-10-16",
+     "url": "https://openagenda.com/shotgun/events/kodz-x-blizzard-festival-angerfist-onlynumbers-and-more"
+    },
+    {
+     "titre": "KODZ X RÊVES SO NORD PRESENTS : VON BIKRÄV, KIMBERLAID...",
+     "date": "2026-10-09",
+     "url": "https://openagenda.com/shotgun/events/kodz-x-reves-so-nord-presents-von-bikrav-kimberlaid"
+    }
+   ],
+   "pertinence": 3,
+   "score": 13
+  },
+  {
+   "id": "bc0ec62e4f372b95",
+   "nom": "Le Zéphyr",
+   "ville": "Hem",
+   "adresse": "Rue du Tilleul 59510 HEM",
+   "distance": 10,
+   "site": "",
+   "telephone": "03 76 01 02 00",
+   "emails": [],
+   "nb_concerts": 9,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Orchestre National de Lille",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/le-zephyr/events/orchestre-national-de-lille-8444898"
+    },
+    {
+     "titre": "The 3eatles",
+     "date": "2027-01-16",
+     "url": "https://openagenda.com/le-zephyr/events/the-3eatles"
+    },
+    {
+     "titre": "Garou",
+     "date": "2027-01-23",
+     "url": "https://openagenda.com/le-zephyr/events/garou-5562086"
+    },
+    {
+     "titre": "Archimède",
+     "date": "2026-12-05",
+     "url": "https://openagenda.com/le-zephyr/events/archimede-695021"
+    }
+   ],
+   "pertinence": 2,
+   "score": 11
+  },
+  {
+   "id": "78b2a89f4985a9de",
+   "nom": "Faubourg des Musiques",
+   "ville": "Lille",
+   "adresse": "15 Avenue Verhaeren 59000 Lille",
+   "distance": 2,
+   "site": "https://www.le-site-de.com/faubourg-des-musiques-ecole-samain-lille_62599.html",
+   "telephone": "0320448996",
+   "emails": [
+    "faubourgdesmusiques@mairie-lille.fr"
+   ],
+   "nb_concerts": 4,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Vendredi si ça vous dit : Canal Poussière",
+     "date": "2026-05-29",
+     "url": "https://openagenda.com/planlibre/events/vendredi-si-ca-vous-dit-canal-poussiere"
+    },
+    {
+     "titre": "Vendredi Si Ça Vous Dit spécial ensembles du Faubourg des Musiques",
+     "date": "2026-04-10",
+     "url": "https://openagenda.com/planlibre/events/vendredi-si-ca-vous-dit-special-ensembles-du-faubourg-des-musiques"
+    },
+    {
+     "titre": "Vendredi Si Ça Vous Dit : BROAM",
+     "date": "2026-03-20",
+     "url": "https://openagenda.com/planlibre/events/vendredi-si-ca-vous-dit-broam"
+    },
+    {
+     "titre": "Stéfan",
+     "date": "2026-02-13",
+     "url": "https://openagenda.com/planlibre/events/stefan"
+    }
+   ],
+   "pertinence": 3,
+   "score": 10
+  },
+  {
+   "id": "2ac62dfd5c411dcc",
+   "nom": "La Ferme d'en Haut",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "268 rue Jules Guesde, 59650 Villeneuve d'Ascq",
+   "distance": 5,
+   "site": "https://reservations.villeneuvedascq.fr/event/la-ferme-d-en-haut-3-eme-trimestre",
+   "telephone": "03 20 31 90 50",
+   "emails": [],
+   "nb_concerts": 13,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert jazz : Shooqa 22 proposé par Jazz à Véd’à",
+     "date": "2026-12-13",
+     "url": "https://openagenda.com/region-hauts-de-france/events/concert-jazz-shooqa-22-propose-par-jazz-a-veda"
+    },
+    {
+     "titre": "Classique à la Ferme avec Vivat Musica",
+     "date": "2026-12-06",
+     "url": "https://openagenda.com/region-hauts-de-france/events/classique-a-la-ferme-avec-vivat-musica-8824621"
+    },
+    {
+     "titre": "Concert Jessica93 + Seedy Liars + Real Farmer, 20éme éditions de Tour de Chauffe",
+     "date": "2026-11-19",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/concert-jessica93-seedy-liars-20eme-editions-de-tour-de-chauffe"
+    },
+    {
+     "titre": "Soirée \"En attendant le grand soir\" + \"Lbrzl, et nous regardons ailleurs\", par la Cie La Vache bleue dans le cadre du week-end mANIFESTE",
+     "date": "2026-11-13",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/soiree-en-attendant-le-grand-soir-lbrzl-et-nous-regardons-ailleurs-par-la-cie-la-vache-bleue"
+    }
+   ],
+   "pertinence": 2,
+   "score": 10
+  },
+  {
+   "id": "2fa2d56c41c46b32",
+   "nom": "le BUNKER PAILLETTES",
+   "ville": "Hallennes-lez-Haubourdin",
+   "adresse": "420 Rue des Bourreliers, Parc des Pyramides, 59320 Hallennes-lez-Haubourdin, France",
+   "distance": 8,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 1,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "TRIBUTE TO JAMIROQUAI - Synkronized",
+     "date": "2026-12-05",
+     "url": "https://openagenda.com/shotgun/events/tribute-to-jamiroquai-synkronized"
+    },
+    {
+     "titre": "DJ Gauthier - Macumba Forever",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/shotgun/events/dj-gauthier-macumba-forever"
+    },
+    {
+     "titre": "TRIBUTE TO MUSE - HYPERMASSIVE",
+     "date": "2026-11-07",
+     "url": "https://openagenda.com/shotgun/events/tribute-to-muse-hypermassive"
+    },
+    {
+     "titre": "R.O.X.X. & Arflodi",
+     "date": "2026-11-06",
+     "url": "https://openagenda.com/shotgun/events/roxx-and-arflodi"
+    }
+   ],
+   "pertinence": 3,
+   "score": 10
+  },
+  {
+   "id": "3205630b8a90901f",
+   "nom": "Institut du monde arabe-Tourcoing",
+   "ville": "Tourcoing",
+   "adresse": "9 Rue Gabriel Péri, 59200 Tourcoing",
+   "distance": 13,
+   "site": "http://www.ima-tourcoing.fr",
+   "telephone": "0328350400",
+   "emails": [],
+   "nb_concerts": 9,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "Le Liban de Serge Najjar - Photographie, Architecture, Abstraction",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/saison-mediterranee-2026/events/le-liban-de-serge-najjar-photographie-architecture-abstraction-4823057"
+    },
+    {
+     "titre": "Brunch | Street food tunisienne",
+     "date": "2027-01-17",
+     "url": "https://openagenda.com/musee-des-ecoles/events/brunch-or-street-food-tunisienne"
+    },
+    {
+     "titre": "La numérisation patrimoniale, outil de rayonnement",
+     "date": "2027-04-03",
+     "url": "https://openagenda.com/bicentenaire-photographie-fr/events/la-numerisation-patrimoniale-outil-de-rayonnement"
+    },
+    {
+     "titre": "FAKIR TRIO",
+     "date": "2026-11-22",
+     "url": "https://openagenda.com/musee-des-ecoles/events/fakir-trio-924909"
+    }
+   ],
+   "pertinence": 3,
+   "score": 10
+  },
+  {
+   "id": "5e99c65a42486d56",
+   "nom": "Bazaar St-So",
+   "ville": "Lille",
+   "adresse": "292 rue Camille Guérin",
+   "distance": 1,
+   "site": "https://www.bazaar.coop/agenda/lille-vinyl-event-5/",
+   "telephone": "",
+   "emails": [
+    "hello@waao.fr"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Terre et Briques 2026 - Festival de céramiques",
+     "date": "2026-11-07",
+     "url": "https://openagenda.com/region-hauts-de-france/events/terre-et-briques-2026-festival-de-ceramiques"
+    },
+    {
+     "titre": "Lille Archi Market 2026",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/planlibre/events/lille-archi-market-2026"
+    },
+    {
+     "titre": "UK Vibes Vol.2",
+     "date": "2026-10-09",
+     "url": "https://openagenda.com/shotgun/events/uk-vibes-vol2"
+    },
+    {
+     "titre": "Festival Microtopies 2026 : Construisez ensemble près de chez vous !",
+     "date": "2026-07-03",
+     "url": "https://openagenda.com/planlibre/events/festival-microtopies-2026-construisez-ensemble-pres-de-chez-vous"
+    }
+   ],
+   "pertinence": 2,
+   "score": 9
+  },
+  {
+   "id": "b24429359ee28034",
+   "nom": "CAF&DISKAIRE",
+   "ville": "Lille",
+   "adresse": "79 rue Colbert, 59000 Lille",
+   "distance": 1,
+   "site": "https://www.cafediskaire.fr/?fbclid=IwY2xjawNwIGRleHRuA2FlbQIxMABicmlkETFFSmdnVmFLSjZ5ekJMR245AR5MLEnB6Qb7NT1HQXKk02YjNOLuSKxX8dJ_BMiJUQPT6yrQj3CrRai-R72kpA_aem_nLmLfDy2go80PHJPO2xA8Q",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "FRAME + LOREM IPSUM",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/frame-lorem-ipsum"
+    },
+    {
+     "titre": "DUDIN + POUNQUE",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/soiree-paix-joie-et-rockn-roll"
+    },
+    {
+     "titre": "KOUWIIIIIZ",
+     "date": "2026-11-26",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/kouwiiiiiz"
+    }
+   ],
+   "pertinence": 3,
+   "score": 9
+  },
+  {
+   "id": "32782704dde0cf27",
+   "nom": "Cité de l'Agriculture",
+   "ville": "Saint-Laurent-Blangy",
+   "adresse": "56 avenue Roger Salengro 62223 Saint-Laurent-Blangy",
+   "distance": 42,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "terres-en-fete@hautsdefrance.chambagri.fr"
+   ],
+   "nb_concerts": 9,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Terres en Fête - Village gourmand",
+     "date": "2026-06-05",
+     "url": "https://openagenda.com/jna2026/events/terres-en-fete-village-gourmand"
+    },
+    {
+     "titre": "Terres en Fête - Organismes Professionnels Agricoles",
+     "date": "2026-06-05",
+     "url": "https://openagenda.com/jna2026/events/terres-en-fete-organismes-professionnels-agricoles"
+    },
+    {
+     "titre": "Terres en Fête - Village équestre",
+     "date": "2026-06-05",
+     "url": "https://openagenda.com/jna2026/events/terres-en-fete-village-equestre"
+    },
+    {
+     "titre": "Terres en Fête - Démo show",
+     "date": "2026-06-05",
+     "url": "https://openagenda.com/jna2026/events/terres-en-fete-demo-show"
+    }
+   ],
+   "pertinence": 1,
+   "score": 9
+  },
+  {
+   "id": "a6d0277fb231b325",
+   "nom": "L'hybride",
+   "ville": "Lille",
+   "adresse": "18 rue Gosselet",
+   "distance": 1,
+   "site": "http://www.lhybride.org",
+   "telephone": "0320532484",
+   "emails": [],
+   "nb_concerts": 8,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Coups de cœur des bénévoles",
+     "date": "2026-10-22",
+     "url": "https://openagenda.com/planlibre/events/coups-de-coeur-des-benevoles-6176669"
+    },
+    {
+     "titre": "Festival International du Court Métrage : Palmarès 2026",
+     "date": "2026-10-16",
+     "url": "https://openagenda.com/planlibre/events/festival-international-du-court-metrage-palmares-2026"
+    },
+    {
+     "titre": "Il était une fois à Chelles - Rétrospective Martin Jauvat",
+     "date": "2026-07-09",
+     "url": "https://openagenda.com/planlibre/events/il-etait-une-fois-a-chelles-retrospective-martin-jauvat-1721004"
+    },
+    {
+     "titre": "Lille et images : voyages à travers les archives",
+     "date": "2026-05-28",
+     "url": "https://openagenda.com/planlibre/events/lille-et-images-voyages-a-travers-les-archives"
+    }
+   ],
+   "pertinence": 1,
+   "score": 8
+  },
+  {
+   "id": "9c975ac7ec1bd7d5",
+   "nom": "le Prato - Pôle National Cirque - Lille",
+   "ville": "Lille",
+   "adresse": "6 allée de la Filature 59000",
+   "distance": 2,
+   "site": "http://www.leprato.fr",
+   "telephone": "03 20 52 71 24",
+   "emails": [
+    "info@leprato.fr"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "La Saint Sida",
+     "date": "2026-12-05",
+     "url": "https://openagenda.com/rencontres-du-spectacle-vivant-2026/events/la-saint-sida"
+    },
+    {
+     "titre": "Jamais | Cie l’Heure Avant l’Aube",
+     "date": "2026-12-04",
+     "url": "https://openagenda.com/rencontres-du-spectacle-vivant-2026/events/jamais-or-cie-lheure-avant-laube"
+    },
+    {
+     "titre": "Les 3e année en piste | élèves du CRAC de Lomme",
+     "date": "2026-05-12",
+     "url": "https://openagenda.com/planlibre/events/les-3e-annee-en-piste-or-eleves-du-crac-de-lomme"
+    },
+    {
+     "titre": "Tendre | Cie Le Jardin des Délices",
+     "date": "2026-04-30",
+     "url": "https://openagenda.com/planlibre/events/tendre-or-cie-le-jardin-des-delices"
+    }
+   ],
+   "pertinence": 3,
+   "score": 8
+  },
+  {
+   "id": "e8c42c3701b20af3",
+   "nom": "Le Hangar(t)",
+   "ville": "Lille",
+   "adresse": "14 rue Garibaldi, 59000 LILLE",
+   "distance": 2,
+   "site": "https://www.lehangart.fr/",
+   "telephone": "06 31 41 90 24",
+   "emails": [],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "40 ans du Slam",
+     "date": "2026-09-26",
+     "url": "https://openagenda.com/planlibre/events/40-ans-du-slam"
+    },
+    {
+     "titre": "Nitsa",
+     "date": "2026-09-25",
+     "url": "https://openagenda.com/planlibre/events/nitsa"
+    },
+    {
+     "titre": "- Mémoires mauves – sur la trace des poétes.ses LGBTQIA+",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/planlibre/events/memoires-mauves-sur-la-trace-des-poetesses-lgbtqia-693699"
+    },
+    {
+     "titre": "Joyeux collage d'affiches",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/joyeux-collage-daffiches"
+    }
+   ],
+   "pertinence": 3,
+   "score": 8
+  },
+  {
+   "id": "b6a4b513ff2aeba0",
+   "nom": "Bureau d'Art et de Recherche | La QSP Galerie",
+   "ville": "Roubaix",
+   "adresse": "112 avenue Jean Lebas, 59100 Roubaix",
+   "distance": 10,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "afps.art@gmail.com"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "De l'eau, de l'eau… Films d'animation & documentaire",
+     "date": "2026-10-01",
+     "url": "https://openagenda.com/eurometropolis-lille-kortrijk-tournai/events/de-leau-de-leau-films-danimation-and-documentaire"
+    },
+    {
+     "titre": "Crying boys / Isham One",
+     "date": "2026-06-12",
+     "url": "https://openagenda.com/eurometropolis-lille-kortrijk-tournai/events/crying-boys-isham-one"
+    },
+    {
+     "titre": "Chats d’amour / SHORTY’MAN",
+     "date": "2026-06-12",
+     "url": "https://openagenda.com/eurometropolis-lille-kortrijk-tournai/events/chats-damour-shortyman"
+    },
+    {
+     "titre": "Manœuvres sentimentales - concert",
+     "date": "2026-05-30",
+     "url": "https://openagenda.com/eurometropolis-lille-kortrijk-tournai/events/manoeuvres-sentimentales-concert"
+    }
+   ],
+   "pertinence": 2,
+   "score": 8
+  },
+  {
+   "id": "9b87196c19a26977",
+   "nom": "Le Grand Mix",
+   "ville": "Tourcoing",
+   "adresse": "5 Place Notre Dame 59200 Tourcoing",
+   "distance": 12,
+   "site": "https://legrandmix.com/fr",
+   "telephone": "0320701000",
+   "emails": [
+    "ludotheque@ville-tourcoing.fr"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "LUSHE à Tourcoing",
+     "date": "2027-04-09",
+     "url": "https://openagenda.com/shotgun/events/lushe-a-tourcoing"
+    },
+    {
+     "titre": "Paolo.",
+     "date": "2027-04-14",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/paolo-5484621"
+    },
+    {
+     "titre": "10 ans ! Fanfaraï Big Band + Karaoké de bled + Ben Bella Jazz",
+     "date": "2026-11-21",
+     "url": "https://openagenda.com/musee-des-ecoles/events/fanfarai-big-band-karaoke-de-bled-ben-bella-jazz"
+    },
+    {
+     "titre": "Projection du documentaire : « Welcome to Portishead » (réalisé par Pascal Signolet, 1998)",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/projection-du-documentaire-welcome-to-portishead-realise-par-pascal-signolet-1998"
+    }
+   ],
+   "pertinence": 2,
+   "score": 8
+  },
+  {
+   "id": "ca17bba6a4826619",
+   "nom": "Gayant Expo Concerts",
+   "ville": "Douai",
+   "adresse": "rives de gayant, 59500 Douai, France",
+   "distance": 28,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DYSTOPIA 2027 • LILLE-DOUAI",
+     "date": "2027-04-16",
+     "url": "https://openagenda.com/shotgun/events/dystopia-2027-lille-douai"
+    },
+    {
+     "titre": "NEWRAVE : THE LAST DANCE",
+     "date": "2026-11-21",
+     "url": "https://openagenda.com/shotgun/events/newrave-the-last-dance"
+    }
+   ],
+   "pertinence": 3,
+   "score": 8
+  },
+  {
+   "id": "f93f9b5540ee2e4f",
+   "nom": "Palais du Littoral",
+   "ville": "Grande-Synthe",
+   "adresse": "6 rue Garnier 59760 Grande Synthe",
+   "distance": 69,
+   "site": "https://www.facebook.com/Palaisdulittoral/",
+   "telephone": "03 28 24 49 00",
+   "emails": [],
+   "nb_concerts": 14,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NEUVIEME PLANETE - Couleur Terre",
+     "date": "2026-12-16",
+     "url": "https://openagenda.com/region-hauts-de-france/events/neuvieme-planete-couleur-terre-2567630"
+    },
+    {
+     "titre": "DANAKIL",
+     "date": "2026-12-18",
+     "url": "https://openagenda.com/region-hauts-de-france/events/danakil-6689930"
+    },
+    {
+     "titre": "FELIX RADU",
+     "date": "2027-01-19",
+     "url": "https://openagenda.com/region-hauts-de-france/events/felix-radu-7013945"
+    },
+    {
+     "titre": "MEDINE - Les Enfants du Destin",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/region-hauts-de-france/events/medine-les-enfants-du-destin"
+    }
+   ],
+   "pertinence": 1,
+   "score": 8
+  },
+  {
+   "id": "0d05943ff1655e4c",
+   "nom": "Albedo Kitchen",
+   "ville": "Lille",
+   "adresse": "222 rue léon gambetta, lille",
+   "distance": 0,
+   "site": "https://www.eventbrite.fr/e/cupidon-en-mission-speed-dating-special-saint-valentin-a-lille-tickets-1979986436732",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 7,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Nos Corps",
+     "date": "2026-10-22",
+     "url": "https://openagenda.com/planlibre/events/nos-corps-atelier-corporel-performance-et-demonstration-culinaire-x-albedo-kitchen-22-octobre"
+    },
+    {
+     "titre": "W-E FINISSAGE ÉLIE MIRDAIN #2 - CONCERT DUOS (Cécile GUIONNET | François ELLA-MEYE | Alix LÊ VÂN)",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/eurometropolis-lille-kortrijk-tournai/events/w-e-finissage-elie-mirdain-2-concert-duos-cecile-guionnet-or-francois-ella-meye-or-alix-le-van"
+    },
+    {
+     "titre": "Concert x SuperBravo x Mimi Mono chez Albedo Kitchen",
+     "date": "2026-05-07",
+     "url": "https://openagenda.com/planlibre/events/concert-x-superbravo-x-mimi-mono-chez-albedo-kitchen"
+    },
+    {
+     "titre": "DJ SET DONOV + VERNISSAGE ALEXIS TOMALTCHEV /ZEDEN",
+     "date": "2026-03-27",
+     "url": "https://openagenda.com/planlibre/events/dj-set-donov-vernissage-alexis-tomaltchev-zeden"
+    }
+   ],
+   "pertinence": 1,
+   "score": 7
+  },
+  {
+   "id": "7056cb35a2f978ff",
+   "nom": "Casino Barrière de Lille",
+   "ville": "Lille",
+   "adresse": "777 pont de Flandres, 59777 LILLE",
+   "distance": 1,
+   "site": "https://www.casinosbarriere.com/fr/lille.html",
+   "telephone": "0328144777",
+   "emails": [
+    "accueil-lille@groupebarriere.com"
+   ],
+   "nb_concerts": 9,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Hiba Tawaji invite Ibrahim Maalouf",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/planlibre/events/hiba-tawaji-invite-ibrahim-maalouf"
+    },
+    {
+     "titre": "Chilly Gonzales et La Rumeur",
+     "date": "2027-01-21",
+     "url": "https://openagenda.com/planlibre/events/chilly-gonzales-et-la-rumeur"
+    },
+    {
+     "titre": "Boulevard des airs",
+     "date": "2027-03-14",
+     "url": "https://openagenda.com/planlibre/events/boulevard-des-airs-1175334"
+    },
+    {
+     "titre": "Laurent Voulzy",
+     "date": "2026-10-24",
+     "url": "https://openagenda.com/planlibre/events/laurent-voulzy-555950"
+    }
+   ],
+   "pertinence": 2,
+   "score": 7
+  },
+  {
+   "id": "971a3e9de79f1e70",
+   "nom": "Le Flow",
+   "ville": "Lille",
+   "adresse": "1 rue de Fontenoy 59000 Lille",
+   "distance": 1,
+   "site": "https://agauchedelalune.tickandyou.com/home/2922-zed.html",
+   "telephone": "",
+   "emails": [
+    "flow@mairie-lille.fr"
+   ],
+   "nb_concerts": 5,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "Ajna",
+     "date": "2026-11-07",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/ajna-2891984"
+    },
+    {
+     "titre": "Concert : Zed",
+     "date": "2026-10-02",
+     "url": "https://openagenda.com/planlibre/events/concert-zed"
+    },
+    {
+     "titre": "BUSTA FLEX (concert)",
+     "date": "2026-04-03",
+     "url": "https://openagenda.com/planlibre/events/concert-de-busta-flex-et-la-scred-connexion"
+    },
+    {
+     "titre": "JOURNÉE PROFESSIONNELLE \"Discours croisés : place des femmes et dialogue entre disciplines artistiques autour de l'art urbain\"",
+     "date": "2026-03-26",
+     "url": "https://openagenda.com/planlibre/events/temps-de-rencontres-autour-de-lart-urbain"
+    }
+   ],
+   "pertinence": 3,
+   "score": 7
+  },
+  {
+   "id": "8d4c4b4bcde9cc84",
+   "nom": "Centre Culturel Robert Delefosse Wattignies",
+   "ville": "Wattignies",
+   "adresse": "Avenue des Arts, 59139 Wattignies",
+   "distance": 5,
+   "site": "http://www.mairie-wattignies.com",
+   "telephone": "03 20 95 45 71",
+   "emails": [
+    "centreculturel@mairie-wattignies.com"
+   ],
+   "nb_concerts": 4,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Cocktail musical",
+     "date": "2026-10-02",
+     "url": "https://openagenda.com/region-hauts-de-france/events/cocktail-musical"
+    },
+    {
+     "titre": "Ch'est d'min coin - Repas moules frites",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/region-hauts-de-france/events/chest-dmin-coin-repas-moules-frites"
+    },
+    {
+     "titre": "Ch'est d'min coin",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/region-hauts-de-france/events/chest-dmin-coin-6552264"
+    },
+    {
+     "titre": "\"CH'EST D'MIN COIN\"",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/chest-dmin-coin"
+    }
+   ],
+   "pertinence": 2,
+   "score": 7
+  },
+  {
+   "id": "a48c7be960283b72",
+   "nom": "Restaurant La Crémaillère",
+   "ville": "Carvin",
+   "adresse": "25 Place de la Gare, Carvin",
+   "distance": 17,
+   "site": "http://www.lacremaillere-carvin.fr",
+   "telephone": "03 21 74 63 33",
+   "emails": [
+    "maisondesaidants@ghsc.fr"
+   ],
+   "nb_concerts": 7,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-07-16",
+     "url": "https://openagenda.com/estevelles-direct/events/cafe-des-aidants-1971205"
+    },
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-06-18",
+     "url": "https://openagenda.com/estevelles-direct/events/cafe-des-aidants-9497625"
+    },
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-05-21",
+     "url": "https://openagenda.com/ccas-carvin/events/cafe-des-aidants-4603014"
+    },
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-04-09",
+     "url": "https://openagenda.com/ccas-carvin/events/cafe-des-aidants-3679304"
+    }
+   ],
+   "pertinence": 1,
+   "score": 7
+  },
+  {
+   "id": "7e21b3807c65fe2f",
+   "nom": "La Maison de la Bataille",
+   "ville": "Noordpeene",
+   "adresse": "200 Rue de la Mairie, 59670 Noordpeene",
+   "distance": 50,
+   "site": "",
+   "telephone": "03 28 40 67 36",
+   "emails": [
+    "musee@noordpeene.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 1,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "Hop's session - Musique au Musée",
+     "date": "2026-04-10",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/hops-session"
+    },
+    {
+     "titre": "Scène ouverte -  Poèmes en néerlandais et en flamand -- Printemps des Poètes",
+     "date": "2026-03-21",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/poemes-en-neerlandais-et-en-flamand-printemps-des-poetes"
+    }
+   ],
+   "pertinence": 3,
+   "score": 7
+  },
+  {
+   "id": "5ba1b03e7546d129",
+   "nom": "Hotel de Ville - Lille",
+   "ville": "Lille",
+   "adresse": "Pl. Augustin Laurent, 59800 Lille",
+   "distance": 1,
+   "site": "http://archives.lille.fr",
+   "telephone": "07 84 07 82 41",
+   "emails": [
+    "patrimoines@mairie-lille.fr",
+    "patrimoines@mamirie-lille.fr"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le comité d'entraide sociale du quartier Saint-Sauveur fête ses 90 ans",
+     "date": "2026-10-15",
+     "url": "https://openagenda.com/planlibre/events/visite-guidee-de-lexposition-le-comite-dentraide-sociale-du-quartier-saint-sauveur-fete-ses-90-ans"
+    },
+    {
+     "titre": "Visites guidées des Archives municipales de Lille",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/planlibre/events/visites-guidees-des-archives-municipales-de-lille"
+    },
+    {
+     "titre": "Portes ouvertes à l'Hôtel de Ville : Temps jeunes publics",
+     "date": "2026-09-18",
+     "url": "https://openagenda.com/region-hauts-de-france/events/portes-ouvertes-a-lhotel-de-ville-temps-jeunes-publics-4570536"
+    },
+    {
+     "titre": "Le comité d'entraide sociale du quartier Saint-Sauveur fête ses 90 ans !",
+     "date": "2026-09-18",
+     "url": "https://openagenda.com/planlibre/events/le-comite-dentraide-sociale-du-quartier-saint-sauveur-fete-ses-90-ans"
+    }
+   ],
+   "pertinence": 1,
+   "score": 6
+  },
+  {
+   "id": "c0402a8f9d7ffd31",
+   "nom": "Le Grand Bleu",
+   "ville": "Lille",
+   "adresse": "36 avenue Marx Dormoy, Lille",
+   "distance": 2,
+   "site": "http://www.legrandbleu.com",
+   "telephone": "0320098844",
+   "emails": [],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "L'amour de Phèdre 02/04 - 15h00",
+     "date": "2026-04-02",
+     "url": "https://openagenda.com/planlibre/events/lamour-de-phedre-0204-15h00"
+    },
+    {
+     "titre": "L'amour de Phèdre 01/04 - 15h00",
+     "date": "2026-04-01",
+     "url": "https://openagenda.com/planlibre/events/lamour-de-phedre-0104-15h00"
+    },
+    {
+     "titre": "L'amour de Phèdre 01/04 - 19h00",
+     "date": "2026-04-01",
+     "url": "https://openagenda.com/planlibre/events/lamour-de-phedre-0104-19h00"
+    },
+    {
+     "titre": "Souvenirshop ~ BRONKS & Not Standing (Belgique) - Alexander Vantournhout",
+     "date": "2026-03-25",
+     "url": "https://openagenda.com/planlibre/events/souvenirshop-bronks-and-not-standing-belgique-alexander-vantournhout"
+    }
+   ],
+   "pertinence": 1,
+   "score": 6
+  },
+  {
+   "id": "9ac83141be7948af",
+   "nom": "Le Nouveau Chapitre",
+   "ville": "Seclin",
+   "adresse": "7 rue Jean Jaurès, 59113 Seclin",
+   "distance": 9,
+   "site": "https://ville-seclin.notre-billetterie.fr/billets?kld=1",
+   "telephone": "03 20 62 94 43",
+   "emails": [
+    "culture@ville-seclin.fr"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert | Futur 2000 – The Wackids",
+     "date": "2026-12-18",
+     "url": "https://openagenda.com/ville-de-seclin/events/concert-or-futur-2000-the-wackids"
+    },
+    {
+     "titre": "Concert | Atomic Ladies – Girls just wanna have… FunK !",
+     "date": "2027-01-29",
+     "url": "https://openagenda.com/ville-de-seclin/events/concert-or-atomic-ladies-girls-just-wanna-have-funk"
+    },
+    {
+     "titre": "Concert | THE DEPECHE MODE EXPERIENCE",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/ville-de-seclin/events/concert-or-the-depeche-mode-experience"
+    },
+    {
+     "titre": "Concert | Les Fo'Plafonds",
+     "date": "2026-11-06",
+     "url": "https://openagenda.com/ville-de-seclin/events/concert-or-les-foplafonds"
+    }
+   ],
+   "pertinence": 2,
+   "score": 6
+  },
+  {
+   "id": "194a2c26000df3db",
+   "nom": "Centre Socio Éducatif",
+   "ville": "Wattrelos",
+   "adresse": "10 rue Gustave Delory 59150 Wattrelos",
+   "distance": 14,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "culture@ville-wattrelos.fr"
+   ],
+   "nb_concerts": 7,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Chorale Grain d'Phonie",
+     "date": "2026-09-26",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/chorale-grain-dphonie-5621737"
+    },
+    {
+     "titre": "Cérémonie / Concert",
+     "date": "2026-07-01",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/ceremonie-concert"
+    },
+    {
+     "titre": "Spectacle \"Et pluie c'est tout\"",
+     "date": "2026-05-25",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/spectacle-et-pluie-cest-tout"
+    },
+    {
+     "titre": "Concert LOS INES",
+     "date": "2026-04-25",
+     "url": "https://openagenda.com/ville-de-wattrelos/events/concert-los-ines-9407084"
+    }
+   ],
+   "pertinence": 1,
+   "score": 6
+  },
+  {
+   "id": "49ee585a7ef4874c",
+   "nom": "Aquaspot - Centre aquatique",
+   "ville": "Carvin",
+   "adresse": "105 Chemin du Moulin, Carvin",
+   "distance": 18,
+   "site": "https://aquaspot-carvin.fr/",
+   "telephone": "03 59 93 82 90",
+   "emails": [
+    "cesec@carvin.fr"
+   ],
+   "nb_concerts": 7,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Matinée santé à Aquaspot",
+     "date": "2026-10-13",
+     "url": "https://openagenda.com/estevelles-direct/events/octobre-rose-or-sensibilisation"
+    },
+    {
+     "titre": "🎀 OCTOBRE ROSE | BODYPALM GÉANT",
+     "date": "2026-10-09",
+     "url": "https://openagenda.com/estevelles-direct/events/octobre-rose-or-bodypalm-geant"
+    },
+    {
+     "titre": "Carvin à vélo, au fil de l'eau.",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/carvin-a-velo-au-fil-de-leau"
+    },
+    {
+     "titre": "Pool Party",
+     "date": "2026-06-18",
+     "url": "https://openagenda.com/estevelles-direct/events/pool-party-4533438"
+    }
+   ],
+   "pertinence": 1,
+   "score": 6
+  },
+  {
+   "id": "0ff34073c448268e",
+   "nom": "Salle des fêtes",
+   "ville": "Bailleul",
+   "adresse": "57 rue de Lille, 59270 Bailleul",
+   "distance": 25,
+   "site": "https://www.concertsdepoche.com/france/concerts/",
+   "telephone": "",
+   "emails": [
+    "ecole-musique@ville-bailleul.fr"
+   ],
+   "nb_concerts": 5,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert de Poche",
+     "date": "2026-12-08",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/concert-de-poche-3914562"
+    },
+    {
+     "titre": "HERESIE II",
+     "date": "2026-11-10",
+     "url": "https://openagenda.com/shotgun/events/heresie-ii"
+    },
+    {
+     "titre": "Concert de fin d'année des ensembles de l'EMMAD",
+     "date": "2026-06-17",
+     "url": "https://openagenda.com/ville-de-bailleul/events/concert-de-fin-dannee-des-ensembles-de-lemmad"
+    },
+    {
+     "titre": "Les orchestres d'harmonie sont en fête",
+     "date": "2026-06-16",
+     "url": "https://openagenda.com/ville-de-bailleul/events/les-orchestres-dharmonie-sont-en-fete"
+    }
+   ],
+   "pertinence": 2,
+   "score": 6
+  },
+  {
+   "id": "2c44db69ed756a0f",
+   "nom": "BASE EEDF DU PARC",
+   "ville": "Morbecque",
+   "adresse": "63 rue du parc 59190 Morbecque",
+   "distance": 36,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Les 50 ans de la base du parc - Le Bal Folk",
+     "date": "2026-05-29",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/les-50-ans-de-la-base-du-parc-le-bal-folk"
+    },
+    {
+     "titre": "Les 50 ans de la base du parc - journée famille",
+     "date": "2026-05-24",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/les-50-ans-de-la-base-du-parc-journee-famille"
+    },
+    {
+     "titre": "Les 50 ans de la base du parc - Le festival",
+     "date": "2026-05-23",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/les-50-ans-de-la-base-du-parc-le-festival"
+    }
+   ],
+   "pertinence": 2,
+   "score": 6
+  },
+  {
+   "id": "f71a96e44f2275f9",
+   "nom": "Maison de la Musique Hazebrouck",
+   "ville": "Hazebrouck",
+   "adresse": "5 Rue d'Aire, 59190 Hazebrouck",
+   "distance": 38,
+   "site": "",
+   "telephone": "03 28 50 99 79",
+   "emails": [
+    "aroyc@ville-hazebrouck.fr",
+    "aroye@ville-hazebrouck.fr",
+    "emm@ville-hazebrouck.fr"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Noël à la Maison de la Musique",
+     "date": "2026-12-15",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/noel-a-la-maison-de-la-musique"
+    },
+    {
+     "titre": "La Maison de la musique en fête",
+     "date": "2026-06-17",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/la-maison-de-la-musique-en-fete"
+    },
+    {
+     "titre": "Portes ouvertes de l'Ecole municipale de musique",
+     "date": "2026-06-01",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/portes-ouvertes-de-lecole-municipale-de-musique-52160"
+    },
+    {
+     "titre": "La maison de la musique fête la Mi-Carême",
+     "date": "2026-03-25",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/la-maison-de-la-musique-fete-la-mi-careme"
+    }
+   ],
+   "pertinence": 1,
+   "score": 6
+  },
+  {
+   "id": "471be66b921d6546",
+   "nom": "Palais des beaux-arts",
+   "ville": "Lille",
+   "adresse": "Place de la République (Lille), 59000 Lille, France",
+   "distance": 0,
+   "site": "https://pba.lille.fr",
+   "telephone": "0320067800",
+   "emails": [],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert Peter Doherty (solo)",
+     "date": "2026-12-01",
+     "url": "https://openagenda.com/planlibre/events/concert-peter-doherty-solo"
+    },
+    {
+     "titre": "Envers du décor",
+     "date": "2026-11-12",
+     "url": "https://openagenda.com/planlibre/events/envers-du-decor-8634366"
+    },
+    {
+     "titre": "La nuit des ombres",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/planlibre/events/la-nuit-des-ombres-6354830"
+    },
+    {
+     "titre": "Musiques des Confins - Groupe Fakir",
+     "date": "2026-10-18",
+     "url": "https://openagenda.com/planlibre/events/musiques-des-confins-groupe-fakir"
+    }
+   ],
+   "pertinence": 1,
+   "score": 5
+  },
+  {
+   "id": "5fe4feea50f0a159",
+   "nom": "Lieu",
+   "ville": "Lille",
+   "adresse": "Lille, France",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le Jardin d'Hiver 2027 - Lille",
+     "date": "2027-03-05",
+     "url": "https://openagenda.com/shotgun/events/le-jardin-dhiver-2027-lille"
+    },
+    {
+     "titre": "Festival solidaire Le Père Noël est-il un Rocker?",
+     "date": "2026-11-24",
+     "url": "https://openagenda.com/shotgun/events/festival-solidaire-le-pere-noel-est-il-un-rocker"
+    }
+   ],
+   "pertinence": 2,
+   "score": 5
+  },
+  {
+   "id": "8dc49815b385fe05",
+   "nom": "SARRAZINS",
+   "ville": "Lille",
+   "adresse": "54 Rue des Sarrazins, 59000 Lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "LE BEAU MILO",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/le-beau-milo-2144349"
+    },
+    {
+     "titre": "TROPICAL COMBO",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/tropical-combo"
+    },
+    {
+     "titre": "JAM SESSION",
+     "date": "2026-11-26",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/jam-session-3583795"
+    },
+    {
+     "titre": "BLIND TEST DRAG AVEC ENBYSTIAL",
+     "date": "2026-11-25",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/blind-test-drag-avec-enbystial"
+    }
+   ],
+   "pertinence": 3,
+   "score": 5
+  },
+  {
+   "id": "c7f9f0db7572d752",
+   "nom": "EuraTechnologies",
+   "ville": "Lille",
+   "adresse": "165 Av. de Bretagne, 59000 Lille",
+   "distance": 3,
+   "site": "https://info.euratechnologies.com/founder-2-founder-fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Lille Street Food Festival - 6ème édition",
+     "date": "2026-10-03",
+     "url": "https://openagenda.com/planlibre/events/lille-street-food-festival-6eme-edition"
+    },
+    {
+     "titre": "Lille Street Food Festival 2026 : quatre jours dédiés à la gastronomie | 1er–4 octobre",
+     "date": "2026-10-01",
+     "url": "https://openagenda.com/francenum/events/lille-street-food-festival-2026-quatre-jours-dedies-a-la-gastronomie-or-1er-4-octobre"
+    },
+    {
+     "titre": "Lille Street Food Festival",
+     "date": "2026-10-01",
+     "url": "https://openagenda.com/region-hauts-de-france/events/lille-street-food-festival-9771685"
+    },
+    {
+     "titre": "Founder 2 Founder",
+     "date": "2026-04-09",
+     "url": "https://openagenda.com/campus-cyber-hauts-de-france-lille-metropole/events/founder-2-founder"
+    }
+   ],
+   "pertinence": 1,
+   "score": 5
+  },
+  {
+   "id": "929af300e6e64987",
+   "nom": "Salle Watremez",
+   "ville": "Roubaix",
+   "adresse": "13 rue de l'Hospice, 59100 Roubaix",
+   "distance": 10,
+   "site": "https://bit.ly/4vSmYvG",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Bandit Bandit + Madam + Nûr",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/region-hauts-de-france/events/bandit-bandit-madam-nur"
+    },
+    {
+     "titre": "[Coupe du Monde 2026] France- Espagne",
+     "date": "2026-07-14",
+     "url": "https://openagenda.com/region-hauts-de-france/events/coupe-du-monde-2026-france-espagne"
+    }
+   ],
+   "pertinence": 2,
+   "score": 5
+  },
+  {
+   "id": "b13491d52913c122",
+   "nom": "Le Nautilys",
+   "ville": "Comines",
+   "adresse": "Rue Kléber Loquet 59 560 Comines",
+   "distance": 15,
+   "site": "https://vostickets.net/billet/FR/catalogue-COMINES.wb",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Festival Tour de Chauffe",
+     "date": "2026-11-21",
+     "url": "https://openagenda.com/region-hauts-de-france/events/festival-tour-de-chauffe-9166539"
+    },
+    {
+     "titre": "Concert de Bärlin & Nile on Wax",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/region-hauts-de-france/events/concert-de-barlin-and-nile-on-wax"
+    }
+   ],
+   "pertinence": 2,
+   "score": 5
+  },
+  {
+   "id": "f753515ca9f7a711",
+   "nom": "Salle des Fêtes Le Patio",
+   "ville": "Carvin",
+   "adresse": "Route de Meurchin, Carvin",
+   "distance": 17,
+   "site": "http://www.carvin.fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Bal d'Halloween",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/estevelles-direct/events/bal-dhalloween-6089426"
+    },
+    {
+     "titre": "Concert Matt Van T. Two-Man-Band",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/estevelles-direct/events/concert-matt-van-t-two-man-band"
+    },
+    {
+     "titre": "DON DU SANG",
+     "date": "2026-08-20",
+     "url": "https://openagenda.com/estevelles-direct/events/don-du-sang-1533614"
+    },
+    {
+     "titre": "DON DU SANG",
+     "date": "2026-07-23",
+     "url": "https://openagenda.com/estevelles-direct/events/don-du-sang-9843234"
+    }
+   ],
+   "pertinence": 1,
+   "score": 5
+  },
+  {
+   "id": "08107519f71204ec",
+   "nom": "FRAC Grand Large - Hauts-de-France",
+   "ville": "Dunkerque",
+   "adresse": "503 avenue des bancs de Flandres, 59140 Dunkerque, France",
+   "distance": 67,
+   "site": "https://www.fracgrandlarge-hdf.fr",
+   "telephone": "+33328658420",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "Je rêvais d'un autre monde",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/bicentenaire-photographie-fr/events/je-revais-dun-autre-monde-2623332"
+    },
+    {
+     "titre": "Expérience backstage : une invitation à découvrir le Frac comme vous ne l’avez jamais vu",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/jnarchi-2026-hauts-de-france/events/experience-backstage-une-invitation-a-decouvrir-le-frac-comme-vous-ne-lavez-jamais-vu"
+    },
+    {
+     "titre": "Performance \"Memento vivere\", Compagnie Zaoum",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/performance-memento-vivere-compagnie-zaoum"
+    }
+   ],
+   "pertinence": 3,
+   "score": 5
+  },
+  {
+   "id": "210f1fcb7a8035b4",
+   "nom": "High Voltage Bar",
+   "ville": "Lille",
+   "adresse": "151 Rue Solférino, 59000 Lille, France",
+   "distance": 0,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "SUNDAY METALCORE MATINEE SHOW",
+     "date": "2026-10-18",
+     "url": "https://openagenda.com/shotgun/events/sunday-metalcore-matinee-show"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "50b5803923c34986",
+   "nom": "Coco",
+   "ville": "Lille",
+   "adresse": "3 Rue Masséna, 59800 Lille, France",
+   "distance": 0,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "100% MICHAEL JACKSON PARTY IN LILLE !! (SPECIAL HALLOWEEN)",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/shotgun/events/100percent-michael-jackson-party-in-lille-special-halloween"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "ad9cd8c6e96d9df2",
+   "nom": "Lille",
+   "ville": "Lille",
+   "adresse": "Lille",
+   "distance": 1,
+   "site": "https://www.lillepianosfestival.fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Halloween Music Festival 2026",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/shotgun/events/halloween-music-festival-2026"
+    },
+    {
+     "titre": "MAMAN SORT CE SOIR LILLE",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/shotgun/events/maman-sort-ce-soir-lille"
+    },
+    {
+     "titre": "Infamous Bal : la tournée estivale",
+     "date": "2026-06-27",
+     "url": "https://openagenda.com/planlibre/events/infamous-bal-la-tournee-estivale"
+    },
+    {
+     "titre": "Lille Piano(s) Festival",
+     "date": "2026-06-11",
+     "url": "https://openagenda.com/festivals-dete/events/lille-pianos-festival-839214"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "b1c7879c0fe63faa",
+   "nom": "104 rue esquermoise, Lille",
+   "ville": "Lille",
+   "adresse": "104 rue Esquermoise, 59800 LILLE",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert pop rock",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/concert-pop-rock-7046410"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "060e6bbdbd5c472f",
+   "nom": "La Brat Cave",
+   "ville": "Lille",
+   "adresse": "113 Rue Barthélémy Delespaul, 59000 Lille, France",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Downterra + guest - Brat Cave, Lille",
+     "date": "2026-12-12",
+     "url": "https://openagenda.com/shotgun/events/downterra-guest-brat-cave-lille"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "515f149e0876de0c",
+   "nom": "cour jean francois cail",
+   "ville": "Lille",
+   "adresse": "passage de l 'international",
+   "distance": 2,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Prometheus' Echo — Konstantinos Rizos",
+     "date": "2026-06-14",
+     "url": "https://openagenda.com/planlibre/events/prometheus-echo-konstantinos-rizos"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "12f1f34d9e82eaf7",
+   "nom": "Parc de l'Hôtel de Ville",
+   "ville": "Mons-en-Barœul",
+   "adresse": "2 avenue Foch Mons en Baroeul",
+   "distance": 3,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "The ODDS",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/the-odds"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "e1118b13398a5277",
+   "nom": "Espace Rose des Vents",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "Bd Van Gogh, 59650 Villeneuve-d'Ascq",
+   "distance": 5,
+   "site": "https://reservations.villeneuvedascq.fr/event/semainemusicaleunjourunconcert",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Épopée – Ensemble Némésis et Akram Ben Romdhane",
+     "date": "2027-02-05",
+     "url": "https://openagenda.com/espace-rose-des-vents/events/epopee-ensemble-nemesis-et-akram-ben-romdhane"
+    },
+    {
+     "titre": "Concerts - Bicentenaire de la mort de Beethoven",
+     "date": "2027-06-16",
+     "url": "https://openagenda.com/espace-rose-des-vents/events/concerts-dans-le-cadre-du-bicentenaire-de-la-mort-de-beethoven"
+    },
+    {
+     "titre": "Eclisse Totale – Quatuor Léonis",
+     "date": "2026-12-09",
+     "url": "https://openagenda.com/espace-rose-des-vents/events/eclisse-totale-quatuor-leonis-7745872"
+    },
+    {
+     "titre": "Soirée musicale : \"Balade en Fauré\"",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/soiree-musicale-balade-en-faure"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "b50237685d13abdd",
+   "nom": "La Passerelle",
+   "ville": "Marcq-en-Barœul",
+   "adresse": "56 rue Raymond Derain 59700 Marcq en Baroeul",
+   "distance": 5,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Lightning en concert à La Passerelle",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/lightning-en-concert-a-la-passerelle"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "29dcfa359d7a95b0",
+   "nom": "ENSAPL",
+   "ville": "Villeneuve d'Ascq",
+   "adresse": "2 rue verte 59650 Villeneuve d'Ascq",
+   "distance": 5,
+   "site": "https://reservations.villeneuvedascq.fr/event/jep-2026",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert du groupe CORDES à l'école d'architecture (ENSAPL)",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/concert-du-groupe-cordes-a-lecole-darchitecture-ensapl"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "0cd8983a5ce0a24e",
+   "nom": "THE BLACK LAB",
+   "ville": "Wasquehal",
+   "adresse": "8 Rue des Champs, 59290 Wasquehal, France",
+   "distance": 5,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ME GUSTAS TU - WASQUEHAL",
+     "date": "2027-04-09",
+     "url": "https://openagenda.com/shotgun/events/me-gustas-tu-wasquehal"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "12c18b27855aea9d",
+   "nom": "Ferme Dupire Villeneuve d'Ascq",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "80 rue Yves Decugis 59650 Villeneuve d'Ascq",
+   "distance": 6,
+   "site": "https://reservations.villeneuvedascq.fr/event/jep-2026",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Murder Party géante à la ferme Dupire",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/murder-party-geante-a-la-ferme-dupire"
+    },
+    {
+     "titre": "Spectacle \"Les temps changent mais les goûts restent \" à la ferme Dupire",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/spectacle-les-temps-changent-mais-les-gouts-restent-a-la-ferme-dupire"
+    },
+    {
+     "titre": "mini-concert/lectures/vidéos du Collectif artistique OSIRYS",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/mini-concertlecturesvideos-du-collectif-artistique-osirys"
+    },
+    {
+     "titre": "Spectacle \"Le Grand déménagement\" à la ferme Dupire",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/le-grand-demenagement-8738923"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "807c330990091096",
+   "nom": "Maison de quartier Pasteur",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "107 rue de Babylone",
+   "distance": 7,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert The Blue Waffles à la Maison de quartier Pasteur - Fête de la musique",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/concert-the-blue-waffles-a-la-maison-de-quartier-pasteur-fete-de-la-musique"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "600e8e9ad1ed3fcd",
+   "nom": "LaM - Lille Métropole Musée d'art moderne, d'art contemporain et d'art brut",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "1 Allée du Musée, 59650 Villeneuve-d'Ascq, France",
+   "distance": 7,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Nocturne 1000 Morceaux : Canblaster, Aina Alegre, La Cohue",
+     "date": "2026-10-07",
+     "url": "https://openagenda.com/shotgun/events/nocturne-1000-morceaux-canblaster-aina-alegre-la-cohue"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "b24f497a46ce5791",
+   "nom": "Luminaria",
+   "ville": "Seclin",
+   "adresse": "6 Rue du Rouge Bouton, 59113 Seclin, France",
+   "distance": 7,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "BANGER FESTIVAL : STV invite",
+     "date": "2026-10-23",
+     "url": "https://openagenda.com/shotgun/events/banger-festival-stv-invite"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "f7643f375053a8cb",
+   "nom": "Bar Mac ALLAN'S LILLE",
+   "ville": "Croix",
+   "adresse": "28 rue jean Baptiste LEBAS LILLE",
+   "distance": 8,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Scène JB LEBAS avec le groupe HERNEST",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/scene-jb-lebas-avec-le-groupe-hernest"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "24cee38a30c74d54",
+   "nom": "Le Fresnoy - Studio national des arts contemporains",
+   "ville": "Tourcoing",
+   "adresse": "22 Rue du Fresnoy 59200 Tourcoing",
+   "distance": 10,
+   "site": "http://www.lefresnoy.net/fr",
+   "telephone": "03 20 28 38 00",
+   "emails": [
+    "accueil@lefresnoy.net"
+   ],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Avant-première | Dans la gueule de l’ogre",
+     "date": "2026-11-14",
+     "url": "https://openagenda.com/planlibre/events/premiere-or-dans-la-gueule-de-logre"
+    },
+    {
+     "titre": "Masterclass | Hassen Ferhani",
+     "date": "2026-11-13",
+     "url": "https://openagenda.com/planlibre/events/masterclass-or-hassen-ferhani"
+    },
+    {
+     "titre": "Avant-première | Alea Jacarandas",
+     "date": "2026-11-13",
+     "url": "https://openagenda.com/planlibre/events/premiere-or-alea-jacarandas"
+    },
+    {
+     "titre": "La Fête de la science 2026, Festival du CNRS, s’installe au Fresnoy",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/planlibre/events/het-wetenschapsfestival-2026-georganiseerd-door-het-cnrs-komt-naar-le-fresnoy"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "9259ed8b91b855d1",
+   "nom": "Salle Henri Watremez",
+   "ville": "Roubaix",
+   "adresse": "13 Rue de l'Hospice, 59100 Roubaix, France",
+   "distance": 10,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Bandit Bandit + Madam + Nûr",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/shotgun/events/bandit-bandit-madam-nur-6461681"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "125d0ebb880e4cdc",
+   "nom": "La Condition Publique de Roubaix",
+   "ville": "Roubaix",
+   "adresse": "14 place Faidherbe, 59100 Roubaix",
+   "distance": 11,
+   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/63012",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Théa",
+     "date": "2027-04-03",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/thea-9446758"
+    },
+    {
+     "titre": "Sniper",
+     "date": "2026-10-22",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/sniper-1012746"
+    },
+    {
+     "titre": "RSKO",
+     "date": "2026-02-14",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/rsko-3344297"
+    },
+    {
+     "titre": "Perceval",
+     "date": "2026-02-05",
+     "url": "https://openagenda.com/tu-metonnes-productions/events/perceval-en-concert-a-la-condition-publique"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "afa3589c6e2d851f",
+   "nom": "L'Atelier Media",
+   "ville": "Carvin",
+   "adresse": "Place de la Gare, Carvin",
+   "distance": 17,
+   "site": "https://www.mediatheques-rcm.fr/",
+   "telephone": "03 21 74 74 30",
+   "emails": [
+    "mediaresa@carvin.fr"
+   ],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Capsules UBER GANG",
+     "date": "2026-11-19",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/capsules-uber-gang"
+    },
+    {
+     "titre": "Carvin à Vél'eau",
+     "date": "2026-10-11",
+     "url": "https://openagenda.com/estevelles-direct/events/carvin-a-veleau"
+    },
+    {
+     "titre": "Concert \"MATT VAN T\"",
+     "date": "2026-06-19",
+     "url": "https://openagenda.com/estevelles-direct/events/concert-matt-van-t-4156488"
+    },
+    {
+     "titre": "Concert \"Ch'est d'min coin\"",
+     "date": "2026-03-21",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/concert-chest-dmin-coin"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "b91b331df5ce54e0",
+   "nom": "rue Florent Evrard, 62220 Carvin",
+   "ville": "Carvin",
+   "adresse": "rue Florent Evrard, 62220 Carvin",
+   "distance": 18,
+   "site": "http://espacefamille.carvin.fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Mission Carv'impossible, au coeur du Labyrinthe de Carvin !",
+     "date": "2026-08-18",
+     "url": "https://openagenda.com/estevelles-direct/events/mission-carvimpossible-au-coeur-du-labyrinthe-de-carvin-7985841"
+    },
+    {
+     "titre": "Mission Carv'impossible, au coeur du Labyrinthe de Carvin !",
+     "date": "2026-08-04",
+     "url": "https://openagenda.com/estevelles-direct/events/mission-carvimpossible-au-coeur-du-labyrinthe-de-carvin-4120020"
+    },
+    {
+     "titre": "Mission Carv'impossible, au coeur du Labyrinthe de Carvin !",
+     "date": "2026-07-21",
+     "url": "https://openagenda.com/estevelles-direct/events/mission-carvimpossible-au-coeur-du-labyrinthe-de-carvin-9459315"
+    },
+    {
+     "titre": "Mission Carv'impossible, au coeur du Labyrinthe de Carvin !",
+     "date": "2026-07-21",
+     "url": "https://openagenda.com/estevelles-direct/events/mission-carvimpossible-au-coeur-du-labyrinthe-de-carvin"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "b5f3615193880162",
+   "nom": "Le Métaphone",
+   "ville": "Oignies",
+   "adresse": "Rue Alain Bashung, 62590 Oignies, France",
+   "distance": 19,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "JAHNERATION - OIGNIES",
+     "date": "2027-03-27",
+     "url": "https://openagenda.com/shotgun/events/jahneration-oignies"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "084390784f519612",
+   "nom": "Neuf-Berquin",
+   "ville": "Neuf-Berquin",
+   "adresse": "Place Robert Devos",
+   "distance": 27,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "5ème foire aux disques de Neuf-Berquin",
+     "date": "2026-03-08",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/5eme-foire-aux-disques-de-neuf-berquin"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "1d01551619371b14",
+   "nom": "Le Passage à Niveaux",
+   "ville": "Béthune",
+   "adresse": "30 rue Henri Barbusse 62400\tBéthune",
+   "distance": 32,
+   "site": "https://cats-lenvol.com/le-passage-a-niveaux/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Jeffy et Emy Stars - In Illo Tempore",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/jeffy-et-emy-stars-in-illo-tempore"
+    },
+    {
+     "titre": "Concert Matt Van T.",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/concert-matt-van"
+    },
+    {
+     "titre": "Epiphytes - Compagnie Les Chaussons Rouges",
+     "date": "2026-09-11",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/epiphytes-compagnie-les-chaussons-rouges"
+    },
+    {
+     "titre": "Friandises velicyclopédiques - Vincent Warin - Compagnie 3.6/3.4 et La\nBanda de Chez Kantins",
+     "date": "2026-09-11",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/friandises-velicyclopediques-vincent-warin-compagnie-3634-et-la-banda-de-chez-kantins"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "31309d1e3e4beb31",
+   "nom": "Maison avec jardin.",
+   "ville": "Fenain",
+   "adresse": "59179 Fenain",
+   "distance": 34,
+   "site": "https://hormur.com/place/0195912e-d521-73ed-89c8-434ca03bf301",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert folk chez l'habitant à Fenain",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/hormur-plateforme-devenements-artistiques-dans-des-lieux-non-conventionnels/events/concert-folk-chez-lhabitant-a-fenain"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "1a3d9b1648138f97",
+   "nom": "Salle des Augustins",
+   "ville": "Hazebrouck",
+   "adresse": "Place Degroote Hazebrouck",
+   "distance": 38,
+   "site": "http://www.smitlap.fr",
+   "telephone": "",
+   "emails": [
+    "harpistiq@gmail.com"
+   ],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Soirée année 80",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/soiree-annee-80-8324821"
+    },
+    {
+     "titre": "Concertation quartier du Nouveau rivage : diagnostic en marchant",
+     "date": "2026-09-16",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/concertation-quartier-du-nouveau-rivage-diagnostic-en-marchant"
+    },
+    {
+     "titre": "FETE A SMITLAP",
+     "date": "2025-12-20",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/fete-a-smitlap-5212128"
+    },
+    {
+     "titre": "Concert HARPOP",
+     "date": "2025-12-16",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/harpop"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "c92eac8f00a5e500",
+   "nom": "Skatepark Hazebrouck",
+   "ville": "Hazebrouck",
+   "adresse": "square Saint-Eloi hazebrouck",
+   "distance": 38,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Zemofest V",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/zemofest-v"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "a778f5bf59a3f1d4",
+   "nom": "La Bulle Café",
+   "ville": "Fampoux",
+   "adresse": "47/49 Rue d'Arras",
+   "distance": 39,
+   "site": "https://ypl.me/RTy",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert live psych rock : HIBUSHIBIRE  heavy psych rock, Japon + ATOKO psych jazz, Lille",
+     "date": "2026-09-14",
+     "url": "https://openagenda.com/region-hauts-de-france/events/concert-live-psych-rock-hibushibire-heavy-psych-rock-japon-atoko-psych-jazz-lille"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "e2f3a06e26029a4a",
+   "nom": "Château de la Princesse d'Arenbeg",
+   "ville": "Raismes",
+   "adresse": "Avenue du Château 59590\tRaismes",
+   "distance": 40,
+   "site": "https://raismesfest.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Raismes Fest",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/festivals-dete/events/raismes-fest"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "568c5dc72cfda238",
+   "nom": "Salle des fêtes - Le Tordoir - Raillencourt-Sainte-Olle",
+   "ville": "Raillencourt-Sainte-Olle",
+   "adresse": "385 Rte d'Arras, 59554 Raillencourt-Sainte-Olle",
+   "distance": 49,
+   "site": "",
+   "telephone": "0683046889",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert Pop Rock 🎸🎗️",
+     "date": "2026-10-03",
+     "url": "https://openagenda.com/cac-raillencourt-sainte-olle/events/concert-pop-rock-84790"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "3e8175546e3772a9",
+   "nom": "Agence LE QUESNOY",
+   "ville": "Le Quesnoy",
+   "adresse": "59530 Le Quesnoy",
+   "distance": 58,
+   "site": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/546082",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "VFC DIRECT METAL",
+     "date": "2025-12-17",
+     "url": "https://openagenda.com/francetravail/events/vfc-direct-metal"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "ceb0284806bb636f",
+   "nom": "Chapelle des Jésuites",
+   "ville": "Saint-Omer",
+   "adresse": "Rue du Lycée, 62500 Saint-Omer, France",
+   "distance": 58,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NAME Festival à Saint Omer 2026",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/shotgun/events/name-festival-a-saint-omer-2026"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "99f2379dbdd7d7b4",
+   "nom": "Kiosque",
+   "ville": "Le Quesnoy",
+   "adresse": "Place des All Blacks 59530 LE QUESNOY",
+   "distance": 59,
+   "site": "https://lequesnoy.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Marching Band Quercitain",
+     "date": "2026-09-13",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/marching-band-quercitain"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "e0c9f6fdaad58bee",
+   "nom": "Place Lavarande de Senlis",
+   "ville": "Senlis",
+   "adresse": "Senlis",
+   "distance": 65,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Senlis en Musique - Place Lavarande",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/place-lavarande-6035072"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "cdea3e92e16e04d2",
+   "nom": "Jardin de l'évêché de Senlis",
+   "ville": "Senlis",
+   "adresse": "Senlis",
+   "distance": 65,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Senlis en musique - Jardin de l'évêché",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/jardin-de-leveche-5162737"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "c7b126e207853734",
+   "nom": "Rue de Beauvais de Senlis",
+   "ville": "Senlis",
+   "adresse": "Senlis",
+   "distance": 65,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Senlis en musique - Rue de Beauvais",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/rue-de-beauvais-4668256"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "95625a4b2bd989ed",
+   "nom": "Square des Etats-Unis de Senlis",
+   "ville": "Senlis",
+   "adresse": "Senlis",
+   "distance": 65,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Senlis en musique  - Square des Etats-Unis",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/square-des-etats-unis-1401850"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "05877256870cd4e7",
+   "nom": "Place Aulas de la Bruyère de Senlis",
+   "ville": "Senlis",
+   "adresse": "Senlis",
+   "distance": 65,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Senlis en musique - Place Aulas de la Bruyère",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/place-aulas-de-la-bruyere-6963548"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "da32eb5aba413fa8",
+   "nom": "Rue Bellon de Senlis",
+   "ville": "Senlis",
+   "adresse": "Senlis",
+   "distance": 65,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Senlis en musique - Rue Bellon",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/rue-bellon-6313677"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "a637ae7c42f225e6",
+   "nom": "Rue Odent",
+   "ville": "Senlis",
+   "adresse": "Senlis",
+   "distance": 65,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Senlis en musique - Rue Odent",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/rue-odent-6284409"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "2f3755c1a637deed",
+   "nom": "Parc Urbain du Grand Large",
+   "ville": "Dunkerque",
+   "adresse": "550 rue André Malraux\t59140 DUNKERQUE",
+   "distance": 66,
+   "site": "https://www.agitateurspublic.com/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "VNR – Quartet Buccal",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/vnr-quartet-buccal-8222949"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "b4bfb373d7d0f82b",
+   "nom": "Salle de sport",
+   "ville": "Ruminghem",
+   "adresse": "116 Petit Chemin de l'Église, 62370 Ruminghem, France",
+   "distance": 68,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Retro Wave Festival 2k26",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/shotgun/events/retro-wave-festival-2k26"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "9ff25b1ee5107700",
+   "nom": "Alkern",
+   "ville": "Loon-Plage",
+   "adresse": "Rue de l'Helle 59279 Loon-Plage",
+   "distance": 71,
+   "site": "https://reservation.dunkerque-tourisme.fr/visites-d-entreprises.html",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Fabuleuses Visites - Alkern",
+     "date": "2026-11-18",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/fabuleuses-visites-alkern"
+    },
+    {
+     "titre": "Fabuleuses Visites - Alkern",
+     "date": "2026-11-18",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/fabuleuses-visites-alkern-5567956"
+    },
+    {
+     "titre": "Fabuleuses Visites - Alkern",
+     "date": "2026-11-18",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/fabuleuses-visites-alkern-1484548"
+    },
+    {
+     "titre": "Fabuleuses Visites - Alkern",
+     "date": "2026-11-18",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/fabuleuses-visites-alkern-6203817"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
+   "id": "c696a5d8f3374c6a",
+   "nom": "Nuits Secrètes",
+   "ville": "Aulnoye-Aymeries",
+   "adresse": "Place du Docteur Guersant\t59620\tAulnoye-Aymeries",
+   "distance": 73,
+   "site": "https://lesnuitssecretes.com/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Les Nuits Secrètes",
+     "date": "2026-07-10",
+     "url": "https://openagenda.com/festivals-dete/events/les-nuits-secretes-8649401"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "1226a87868b635c2",
+   "nom": "Relais de l'écluse",
+   "ville": "Maroilles",
+   "adresse": "1 écluse d'Hachette  - 59 Maroilles",
+   "distance": 73,
+   "site": "https://www.facebook.com/parasitescollectif/?locale=fr_FR",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Boubou Chapka",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/boubou-chapka"
+    }
+   ],
+   "pertinence": 2,
+   "score": 4
+  },
+  {
+   "id": "188c1e59c8c4f08f",
+   "nom": "Palais des Beaux-Arts de Lille",
+   "ville": "Lille",
+   "adresse": "Place de la République Lille",
+   "distance": 0,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "War(m) - Danses pour demain",
+     "date": "2026-02-08",
+     "url": "https://openagenda.com/planlibre/events/performance-de-la-danseur-choregraphe-olga-dukhovna"
+    },
+    {
+     "titre": "Petite histoire de Géants : la légende de Lydéric et Phinaert",
+     "date": "2025-09-18",
+     "url": "https://openagenda.com/planlibre/events/une-petite-histoire-de-geants-la-legende-de-lyderic-et-phinaert"
+    },
+    {
+     "titre": "Éclats en Échos par Felice Varini",
+     "date": "2025-04-26",
+     "url": "https://openagenda.com/maiavelo/events/eclats-en-echos-par-felice-varini"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "8a3633577aca6e20",
+   "nom": "La Barraca Zem",
+   "ville": "Lille",
+   "adresse": "38 rue d'Anvers, Lille",
+   "distance": 0,
+   "site": "https://www.barracazem.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Cool Chic Club",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/region-hauts-de-france/events/cool-chic-club-8587035"
+    },
+    {
+     "titre": "Cool Chic Club",
+     "date": "2027-05-21",
+     "url": "https://openagenda.com/region-hauts-de-france/events/cool-chic-club-9470418"
+    },
+    {
+     "titre": "Cool Chic Club",
+     "date": "2027-06-18",
+     "url": "https://openagenda.com/region-hauts-de-france/events/cool-chic-club-5160099"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "41c6c606ba41ce29",
+   "nom": "Lille - Lille Grand Palais",
+   "ville": "Lille",
+   "adresse": "1 Bd des Cités Unies, 59777 Lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Découvrez l'espace Bien-être sur SolutionsCSE !",
+     "date": "2026-03-24",
+     "url": "https://openagenda.com/solutionscse/events/decouvrez-lespace-bien-etre-sur-solutionscse-8278467"
+    },
+    {
+     "titre": "Nouveaux clients : votre Rosé Bon Vivant offert !",
+     "date": "2026-03-24",
+     "url": "https://openagenda.com/solutionscse/events/nouveaux-clients-votre-rose-bon-vivant-offert-8820908"
+    },
+    {
+     "titre": "Participez à Battle entre élus !",
+     "date": "2026-02-24",
+     "url": "https://openagenda.com/solutionscse/events/participez-a-battle-en-famille-3524910"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "60ecceb95c6168f5",
+   "nom": "Devant la Vieille Bourse Devant la Vieille Bourse, entrée côté Grand'Place",
+   "ville": "Lille",
+   "adresse": "Place du Général de Gaulle lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Lille, terre de tournages",
+     "date": "2026-03-22",
+     "url": "https://openagenda.com/planlibre/events/lille-terre-de-tournages-5617082"
+    },
+    {
+     "titre": "Lille, terre de tournages",
+     "date": "2026-03-15",
+     "url": "https://openagenda.com/planlibre/events/lille-terre-de-tournages-3879901"
+    },
+    {
+     "titre": "Lille, terre de tournages",
+     "date": "2026-03-01",
+     "url": "https://openagenda.com/planlibre/events/lille-terre-de-tournages-6568744"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "9fcaf629e24d3ac6",
+   "nom": "LE FLOW, Centre Eurorégional des Cultures Urbaines",
+   "ville": "Lille",
+   "adresse": "1 Rue de Fontenoy, 59000 Lille, France",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Typhee - Lille",
+     "date": "2027-03-26",
+     "url": "https://openagenda.com/shotgun/events/typhee-lille"
+    },
+    {
+     "titre": "BLASTMAFIA XXL - LE FLOW",
+     "date": "2026-10-23",
+     "url": "https://openagenda.com/shotgun/events/blastmafia-xxl-le-flow"
+    },
+    {
+     "titre": "63OG - LE FLOW",
+     "date": "2026-10-07",
+     "url": "https://openagenda.com/shotgun/events/63og-le-flow"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "b3bf8f2980c02c66",
+   "nom": "Le cirque du bout du monde",
+   "ville": "Lille",
+   "adresse": "2 Bis rue courmont",
+   "distance": 1,
+   "site": "http://lecirqueduboutdumonde.fr/",
+   "telephone": "0320884831",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "[SCENE OUVERTE] - Plateau 100% féminin",
+     "date": "2027-02-27",
+     "url": "https://openagenda.com/region-hauts-de-france/events/scene-ouverte-plateau-100percent-feminin"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3
+  },
+  {
+   "id": "de5be0f098bf4368",
+   "nom": "quai Gery Legrand",
+   "ville": "Lille",
+   "adresse": "108, quai Géry Legrand",
+   "distance": 2,
+   "site": "https://www.lille.fr/Nature-a-Lille/content/view/full/432267",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "La tête en bas (Nuit de la Chauve-souris)",
+     "date": "2026-08-28",
+     "url": "https://openagenda.com/nature-lille/events/la-tete-en-bas-nuit-de-la-chauve-souris-7009617"
+    },
+    {
+     "titre": "La tête en bas (Nuit de la Chauve-souris)",
+     "date": "2026-08-28",
+     "url": "https://openagenda.com/nature-lille/events/la-tete-en-bas-nuit-de-la-chauve-souris"
+    },
+    {
+     "titre": "La tête en bas ! (Nuits de la chauve-souris)",
+     "date": "2026-08-28",
+     "url": "https://openagenda.com/nuit-internationale-de-la-chauve-souris/events/la-tete-en-bas-nuits-de-la-chauve-souris"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "01e6629b141cbd79",
+   "nom": "TOK'ICI",
+   "ville": "Lille",
+   "adresse": "173 rue des Bois Blancs, 59000 Lille",
+   "distance": 2,
+   "site": "",
+   "telephone": "07.81.61.70.72",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "MATT VAN T",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/matt-van-t"
+    },
+    {
+     "titre": "LES MAINS DE MA MÈRE",
+     "date": "2026-11-26",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/les-mains-de-ma-mere-1262699"
+    },
+    {
+     "titre": "SESSION IRLANDAISE",
+     "date": "2026-11-25",
+     "url": "https://openagenda.com/festival-culture-bar-bars/events/session-irlandaise-1529073"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "075cf150519b3887",
+   "nom": "La Rose des Vents",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "Boulevard Van Gogh, 59650 Villeneuve-d'Ascq",
+   "distance": 5,
+   "site": "https://larose.fr/spectacles/le-journal-de-maia",
+   "telephone": "+33 (0)3 20 61 96 96",
+   "emails": [
+    "accueil@larose.fr"
+   ],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le Journal de Maïa | Cédric Orain",
+     "date": "2027-01-07",
+     "url": "https://openagenda.com/panthea/events/le-journal-de-maia-8190724"
+    },
+    {
+     "titre": "Festival « Fêtons l’été ! »",
+     "date": "2026-07-04",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/festival-fetons-lete-4618035"
+    },
+    {
+     "titre": "Road Trip Chorales à l'espace Rose des Vents",
+     "date": "2026-02-06",
+     "url": "https://openagenda.com/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq/events/road-trip-chorales-a-la-rose-des-vents"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "ba0ac2ca43c3394a",
+   "nom": "Complexe sportif",
+   "ville": "Lezennes",
+   "adresse": "Rue du Camp Français, 59260 Lezennes",
+   "distance": 5,
+   "site": "https://eu-submit.jotform.com/243644051453351",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Forum des Associations",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/ville-de-lezennes/events/forum-des-association-3603085"
+    },
+    {
+     "titre": "Lez' Estivales",
+     "date": "2026-07-14",
+     "url": "https://openagenda.com/ville-de-lezennes/events/lez-estivales-9104250"
+    },
+    {
+     "titre": "Lez' Estivales",
+     "date": "2026-07-13",
+     "url": "https://openagenda.com/ville-de-lezennes/events/lez-estivales"
+    },
+    {
+     "titre": "Les Foulées d'Isidore",
+     "date": "2026-04-12",
+     "url": "https://openagenda.com/ville-de-lezennes/events/foulees-disidore"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "0686a236fd21cfd5",
+   "nom": "Forum départemental des Sciences",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "1 Place de l'hôtel de ville, 59650Villeneuve d'Ascq",
+   "distance": 5,
+   "site": "https://forumdepartementaldessciences.fr/evenements/chants-doiseaux/",
+   "telephone": "0359739600",
+   "emails": [
+    "accueil-forumdessciences@lenord.fr"
+   ],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Loup y es-tu ?",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/echosciences/events/loup-y-es-tu-4051770"
+    },
+    {
+     "titre": "Chants d'oiseaux",
+     "date": "2026-10-07",
+     "url": "https://openagenda.com/echosciences/events/chants-doiseaux-7919998"
+    },
+    {
+     "titre": "Découvrez les coulisses du Forum des Sciences",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/decouvrez-les-coulisses-du-forum-des-sciences"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "020af72b7a3fb1e9",
+   "nom": "IMA-Tourcoing",
+   "ville": "Tourcoing",
+   "adresse": "9 Rue Gabriel Péri, 59200 Tourcoing, France",
+   "distance": 13,
+   "site": "https://www.ima-tourcoing.fr",
+   "telephone": "0328350400",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Rencontre avec Serge Najjar",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/rencontre-avec-serge-najjar"
+    },
+    {
+     "titre": "Hamed Abdalla, signes d'Égypte",
+     "date": "2026-05-23",
+     "url": "https://openagenda.com/ndm-2026-hauts-de-france/events/hamed-abdalla-signes-degypte-8194468"
+    },
+    {
+     "titre": "Déambulations musicales | Ensemble Ziyara",
+     "date": "2026-05-23",
+     "url": "https://openagenda.com/ndm-2026-hauts-de-france/events/deambulations-musicales-or-ensemble-ziyara"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "5962f4e2b336c1e8",
+   "nom": "Cimetière de Carvin",
+   "ville": "Carvin",
+   "adresse": "62220",
+   "distance": 17,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "isabelle.charlet@carvin.fr"
+   ],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "81è Anniversaire de la Victoire sur le Nazisme",
+     "date": "2026-05-08",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/80e-anniversaire-de-la-victoire-sur-le-nazisme"
+    },
+    {
+     "titre": "Journée du souvenir de la Déportation",
+     "date": "2026-04-26",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/journee-du-souvenir-de-la-deportation-7447287"
+    },
+    {
+     "titre": "64è Anniversaire de la fin de la guerre d'Algérie",
+     "date": "2026-03-19",
+     "url": "https://openagenda.com/culture-et-evenements-ville-carvin/events/63e-anniversaire-de-la-fin-de-la-guerre-dalgerie"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "ef4a4b07eb2c2064",
+   "nom": "Place Jean Jaurès",
+   "ville": "Carvin",
+   "adresse": "Place Jean Jaurès, Carvin",
+   "distance": 17,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "L'amour à la carte - La clinquante compagnie",
+     "date": "2026-07-13",
+     "url": "https://openagenda.com/estevelles-direct/events/deambulation-jam"
+    },
+    {
+     "titre": "Parade",
+     "date": "2026-07-13",
+     "url": "https://openagenda.com/estevelles-direct/events/parade-193623"
+    },
+    {
+     "titre": "LES INVISIBLES + TRIBUTE DEPECHE MODE",
+     "date": "2026-06-20",
+     "url": "https://openagenda.com/estevelles-direct/events/concert-remode-the-music-of-depeche-mode"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "6d97272485064c26",
+   "nom": "Flandria",
+   "ville": "Bailleul",
+   "adresse": "45, rue des Viviers, Bailleul",
+   "distance": 26,
+   "site": "https://cinema-leflandria.fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Shaun le Mouton : La Bêêête d'Halloween",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/scare/events/shaun-le-mouton-la-beeete-dhalloween-5862111"
+    },
+    {
+     "titre": "Shaun le Mouton : La Bêêête d'Halloween",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/scare/events/shaun-le-mouton-la-beeete-dhalloween-8895735"
+    },
+    {
+     "titre": "Le Monde à l'envers",
+     "date": "2026-10-18",
+     "url": "https://openagenda.com/scare/events/le-monde-a-lenvers-903526"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "99908b145d4fb2d9",
+   "nom": "Tandem",
+   "ville": "Douai",
+   "adresse": "Place du Barlet, 59500 Douai",
+   "distance": 30,
+   "site": "https://www.tandem-arrasdouai.eu/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le monde à l'envers",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/de-la-suite-dans-les-images/events/le-monde-a-lenvers-6437432"
+    },
+    {
+     "titre": "La princesse et le rossignol",
+     "date": "2026-02-21",
+     "url": "https://openagenda.com/scare/events/la-princesse-et-le-rossignol-6196550"
+    },
+    {
+     "titre": "La princesse et le rossignol",
+     "date": "2026-02-19",
+     "url": "https://openagenda.com/scare/events/la-princesse-et-le-rossignol-9125477"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "4a8526d5f5971033",
+   "nom": "Un jardin au milieu des champs",
+   "ville": "Hasnon",
+   "adresse": "Hasnon",
+   "distance": 33,
+   "site": "https://url.hormur.com/2f3f6e9b",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 5,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert avec Melidja dans un jardin à Hasnon – 19 septembre",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/hormur-plateforme-devenements-artistiques-dans-des-lieux-non-conventionnels/events/concert-avec-melidja-dans-un-jardin-a-hasnon-19-septembre"
+    },
+    {
+     "titre": "Concert jazz avec Sabrina Yactine dans un jardin à Hasnon le 28/08",
+     "date": "2026-08-28",
+     "url": "https://openagenda.com/hormur-plateforme-devenements-artistiques-dans-des-lieux-non-conventionnels/events/concert-jazz-avec-sabrina-yactine-dans-un-jardin-a-hasnon-le-2808"
+    },
+    {
+     "titre": "Concert avec Pauline dans un jardin à Hasnon – 7 août",
+     "date": "2026-08-07",
+     "url": "https://openagenda.com/hormur-plateforme-devenements-artistiques-dans-des-lieux-non-conventionnels/events/concert-avec-pauline-dans-un-jardin-a-hasnon-7-aout"
+    },
+    {
+     "titre": "Bahiabana en live dans un jardin bucolique à Hasnon – 11 juillet",
+     "date": "2026-07-11",
+     "url": "https://openagenda.com/hormur-plateforme-devenements-artistiques-dans-des-lieux-non-conventionnels/events/bahiabana-en-live-dans-un-jardin-bucolique-a-hasnon-11-juillet"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "160727d8d5e4b381",
+   "nom": "CENTRE SOCIO EDUCATIF",
+   "ville": "Hazebrouck",
+   "adresse": "Place Degroote 59190",
+   "distance": 38,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "sephaz@free.fr"
+   ],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "TELETHON SHOW",
+     "date": "2026-12-05",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/telethon-show"
+    },
+    {
+     "titre": "Réunion mensuelle de l'association Amicalement SEP",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/reunion-mensuelle-de-lassociation-amicalement-sep"
+    },
+    {
+     "titre": "✨ FESTI'JEUNES au CSE !",
+     "date": "2026-03-28",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/festijeunes-au-cse-9707341"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "2ae4e1541259d319",
+   "nom": "Les Ballastières",
+   "ville": "Gauchin-Verloingt",
+   "adresse": "156, rue du Moulin \t62130 GAUCHIN VERLOINGT",
+   "distance": 59,
+   "site": "https://www.facebook.com/ballastieres/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Les Machines sonores – Métalu à Chahuter  / Antoine Rousseau et Jean-Marc Delannoy",
+     "date": "2026-09-05",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/les-machines-sonores-metalu-a-chahuter-antoine-rousseau-et-jean-marc-delannoy"
+    },
+    {
+     "titre": "Question pour une grenouille – Camille Goujon",
+     "date": "2026-09-05",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/question-pour-une-grenouille-camille-goujon"
+    },
+    {
+     "titre": "Banquales - Cie L’Estafette",
+     "date": "2026-09-05",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/banquales-cie-lestafette"
+    },
+    {
+     "titre": "I Carbonari",
+     "date": "2026-09-05",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/i-carbonari"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "6d6175d56e30364c",
+   "nom": "Abbaye-de-Vaucelle",
+   "ville": "Les Rues-des-Vignes",
+   "adresse": "Abbaye-de-Vaucelles",
+   "distance": 63,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "5ème édition de Festival des Bières d’Abbaye 🍻",
+     "date": "2026-06-14",
+     "url": "https://openagenda.com/cac-les-rues-des-vignes/events/5eme-edition-de-festival-des-bieres-dabbaye-1239846"
+    },
+    {
+     "titre": "5ème édition de Festival des Bières d’Abbaye 🍻",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/cac-les-rues-des-vignes/events/5eme-edition-de-festival-des-bieres-dabbaye-318118"
+    },
+    {
+     "titre": "5ème édition de Festival des Bières d’Abbaye 🍻",
+     "date": "2026-06-12",
+     "url": "https://openagenda.com/cac-les-rues-des-vignes/events/5eme-edition-de-festival-des-bieres-dabbaye"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "979c40aaffc3d153",
+   "nom": "Forum antique de Bavay",
+   "ville": "Bavay",
+   "adresse": "2 Rue de Gommeries, 59570 Bavay, France",
+   "distance": 64,
+   "site": "https://forumantique.fr",
+   "telephone": "0359731550",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Plongez dans l'Antiquité au Forum antique de Bavay",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/plongez-dans-lantiquite-au-forum-antique-de-bavay"
+    },
+    {
+     "titre": "Découvrez Bagacum le temps d'un week-end",
+     "date": "2026-06-12",
+     "url": "https://openagenda.com/jea-2026/events/decouvrez-bagacum-le-temps-dun-week-end"
+    },
+    {
+     "titre": "Voyage dans le temps",
+     "date": "2026-05-23",
+     "url": "https://openagenda.com/ndm-2026-hauts-de-france/events/voyage-dans-le-temps-au-forum-antique-de-bavay"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "8bebc519aea98502",
+   "nom": "Jardin Les 4 Ecluses",
+   "ville": "Dunkerque",
+   "adresse": "Rue de la Cunette, 59140 Dunkerque",
+   "distance": 65,
+   "site": "https://4ecluses.com/fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "Festival Jamaican Docks Days",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/festivals-dete/events/festival-jamaican-docks-days"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3
+  },
+  {
+   "id": "ba2871de28e8d039",
+   "nom": "Maison Communale - Mairie",
+   "ville": "Grande-Synthe",
+   "adresse": "Place François Mittérrand 59760",
+   "distance": 68,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "CARNAVAL ENFANTIN",
+     "date": "2026-02-11",
+     "url": "https://openagenda.com/festivites-ville-de-grande-synthe/events/carnaval-enfantin"
+    },
+    {
+     "titre": "CARNAVAL",
+     "date": "2026-02-07",
+     "url": "https://openagenda.com/festivites-ville-de-grande-synthe/events/carnaval-8966987"
+    },
+    {
+     "titre": "NOEL SYNTH'ILLANT 2025",
+     "date": "2025-12-17",
+     "url": "https://openagenda.com/festivites-ville-de-grande-synthe/events/noel-synthillant-2023"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "eddfef8f118d796b",
+   "nom": "Éco-lieu d’A Petits PAS dans le Jardin de JADE",
+   "ville": "Ruisseauville",
+   "adresse": "D154 Ruisseauville",
+   "distance": 68,
+   "site": "https://apetitspas.net/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Prologue - Cie Soif Totale",
+     "date": "2026-09-13",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/prologue-cie-soif-totale"
+    },
+    {
+     "titre": "Monokini en Pop Up",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/monokini-en-pop-up-7500207"
+    },
+    {
+     "titre": "Epiphytes - Cie des Chaussons Rouges",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/epiphytes-cie-des-chaussons-rouges"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "ff230f0e130ce02e",
+   "nom": "Place du village de Mailly-Maillet",
+   "ville": "Mailly-Maillet",
+   "adresse": "Rue Eugène Dupré 80560 Mailly-Maillet",
+   "distance": 70,
+   "site": "https://www.facebook.com/paysducoquelicot",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Struk.tures – Cie Atoll K",
+     "date": "2026-09-05",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/struktures-cie-atoll-k"
+    },
+    {
+     "titre": "Le Carrousel Shuriken – Boîte à Clous",
+     "date": "2026-09-05",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/le-carrousel-shuriken-boite-a-clous"
+    },
+    {
+     "titre": "Monokini en Pop Up",
+     "date": "2026-09-05",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/monokini-en-pop-up"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
+   "id": "a18b027e40b293d4",
+   "nom": "La Verrière",
+   "ville": "Lille",
+   "adresse": "28 rue Alphonse Mercier, Lille",
+   "distance": 0,
+   "site": "https://www.verriere.org/2026/08/21/battement-dailes/",
+   "telephone": "09 52 23 35 63",
+   "emails": [
+    "contact@verriere.org"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le Petit musée des horreurs (dites) ordinaires",
+     "date": "2026-11-19",
+     "url": "https://openagenda.com/rencontres-du-spectacle-vivant-2026/events/le-petit-musee-des-horreurs-dites-ordinaires-3979135"
+    },
+    {
+     "titre": "Battement d'ailes (Festival Pas Cap ? #12)",
+     "date": "2026-11-04",
+     "url": "https://openagenda.com/rencontres-du-spectacle-vivant-2026/events/battement-dailes-festival-pas-cap-12"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "2151893d52c73d3c",
+   "nom": "Ilot Comtesse",
+   "ville": "Lille",
+   "adresse": "rue de la monnaie lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "La Mif x Party Remise",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/la-mif-x-party-remise"
+    },
+    {
+     "titre": "Concert de Cuivres",
+     "date": "2025-12-17",
+     "url": "https://openagenda.com/planlibre/events/concert-de-cuivres-7603584"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "46c57529f3b164de",
+   "nom": "Centre d'Arts Plastiques et Visuels",
+   "ville": "Lille",
+   "adresse": "4 rue des Sarrazins",
+   "distance": 1,
+   "site": "",
+   "telephone": "03 20 54 71 84",
+   "emails": [
+    "secretariatcapv@mairie-lille.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Vernissage - Mobilis in mobile - Frederic Le Junter, Manival, Philippe Le Gall",
+     "date": "2026-03-12",
+     "url": "https://openagenda.com/planlibre/events/vernissage-mobilis-in-mobile-frederic-le-junter-manival-philippe-le-gall"
+    },
+    {
+     "titre": "Fragments choisis - Bertrand Gadenne",
+     "date": "2026-01-11",
+     "url": "https://openagenda.com/planlibre/events/fragments-choisis-bertrand-gadenne"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "f182e316220eb44c",
+   "nom": "Mairie de quartier de Wazemmes",
+   "ville": "Lille",
+   "adresse": "100 Rue de l'Abbé Aerts, 59000 Lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "0320128462",
+   "emails": [
+    "dominique.guerandel@laposte.net"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Résister à la propagande de guerre",
+     "date": "2026-09-21",
+     "url": "https://openagenda.com/region-hauts-de-france/events/resister-a-la-propagande-de-guerre-3782317"
+    },
+    {
+     "titre": "L'aube des oiseaux : entendre et observer le vivant au lever du jour",
+     "date": "2026-04-24",
+     "url": "https://openagenda.com/nature-lille/events/laube-des-oiseaux-entendre-et-observer-le-vivant-au-lever-du-jour"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "941b23e29f338d75",
+   "nom": "place François Mitterrand Lille",
+   "ville": "Lille",
+   "adresse": "place François Mitterrand Lille",
+   "distance": 1,
+   "site": "https://aeronef.fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Zero Carbon Records en concert",
+     "date": "2026-09-25",
+     "url": "https://openagenda.com/planlibre/events/zero-carbon-records-en-concert"
+    },
+    {
+     "titre": "Convergence Vélo Lilloise",
+     "date": "2026-05-24",
+     "url": "https://openagenda.com/maiavelo/events/convergence-velo-lilloise"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "dac029d7950ae573",
+   "nom": "Jardin de la Pouponnière",
+   "ville": "Lille",
+   "adresse": "86 rue des meuniers 59000 Lille",
+   "distance": 1,
+   "site": "https://www.lille.fr/Nature-a-Lille/content/view/full/432267",
+   "telephone": "",
+   "emails": [
+    "lilou.theret-desire@gon.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "La tête en bas !",
+     "date": "2026-09-18",
+     "url": "https://openagenda.com/nature-lille/events/la-tete-en-bas-8101972"
+    },
+    {
+     "titre": "La tête en bas !",
+     "date": "2026-09-18",
+     "url": "https://openagenda.com/nuit-internationale-de-la-chauve-souris/events/la-tete-en-bas-8105705"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "77482ce957c7ef13",
+   "nom": "Palais Rameau",
+   "ville": "Lille",
+   "adresse": "1 Sq. Rameau, 59800 Lille, France",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "secretariat-college@saintpaul-lille.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "150 ans de la construction du collège Saint Joseph, aujourd'hui Saint Paul",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/150-ans-de-la-construction-du-college-saint-joseph-aujourdhui-saint-paul"
+    },
+    {
+     "titre": "Visites guidées \"Patrimoine & histoire\" par JUNIA",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/visites-guidees-patrimoine-and-histoire-par-junia"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "6917e34c87f9f713",
+   "nom": "La Maison",
+   "ville": "Lille",
+   "adresse": "252 Boulevard Victor Hugo, 59000 Lille, France",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "HORS-CLUB #3 • ZEPTO X VERTIGO",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/shotgun/events/hors-club-3-zepto-x-vertigo"
+    },
+    {
+     "titre": "Martine Au Bruit invite Alex Kassian & Kléo.",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/shotgun/events/martine-au-bruit-invite-alex-kassian-and-kleo"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "5c9605dcdd2bead1",
+   "nom": "Le Tripostal",
+   "ville": "Lille",
+   "adresse": "22 Avenue Willy Brandt, 59777 Lille",
+   "distance": 1,
+   "site": "https://feverup.com/m/789238",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Talk-show #1 avec Jonathan Lambert",
+     "date": "2026-10-22",
+     "url": "https://openagenda.com/planlibre/events/talk-show-1-jonathan-lambert"
+    },
+    {
+     "titre": "Family Footbar • Cie La Ruse",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/planlibre/events/podo-kermesse"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "a766fa33fb98e5ee",
+   "nom": "Maison natale Charles de Gaulle",
+   "ville": "Lille",
+   "adresse": "9 rue Princesse 59000 LILLE",
+   "distance": 2,
+   "site": "",
+   "telephone": "0359730030",
+   "emails": [
+    "maisondegaulle@lenord.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "La Maison natale aux couleurs de Noël !",
+     "date": "2026-12-02",
+     "url": "https://openagenda.com/planlibre/events/la-maison-natale-aux-couleurs-de-noel-3639494"
+    },
+    {
+     "titre": "La Maison natale Charles de Gaulle aux couleurs de Noël !",
+     "date": "2025-12-03",
+     "url": "https://openagenda.com/planlibre/events/la-maison-natale-charles-de-gaulle-aux-couleurs-de-noel"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "faec48584fdc2df9",
+   "nom": "Espace Edouard Pignon",
+   "ville": "Lille",
+   "adresse": "11, rue Guillaume Tell, 59000 Lille",
+   "distance": 2,
+   "site": "http://www.cabb-lille.fr",
+   "telephone": "03 20 86 25 71",
+   "emails": [
+    "contact@cabb-lille.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "JOUR DE SORTIE / Valentin Ravard",
+     "date": "2026-09-18",
+     "url": "https://openagenda.com/region-hauts-de-france/events/jour-de-sortie-valentin-ravard"
+    },
+    {
+     "titre": "Le Journal - Pauline Le Pichon",
+     "date": "2026-03-20",
+     "url": "https://openagenda.com/planlibre/events/le-journal-pauline-le-pichon"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "139a3a55b380e17a",
+   "nom": "L'Orangerie",
+   "ville": "Lille",
+   "adresse": "306 Rue du Jardin des Plantes, 59000 Lille, France",
+   "distance": 2,
+   "site": "http://www.bm-lille.fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Zero Carbon Records en concert",
+     "date": "2026-09-27",
+     "url": "https://openagenda.com/planlibre/events/zero-carbon-records-en-concert-8997783"
+    },
+    {
+     "titre": "C'est le Printemps des poètes !",
+     "date": "2026-03-28",
+     "url": "https://openagenda.com/planlibre/events/cest-le-printemps-des-poetes-6676402"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "5cb90136219ebd65",
+   "nom": "Parc du Grand Sud",
+   "ville": "Lille",
+   "adresse": "rue de l'Europe Lille",
+   "distance": 2,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Infamous Bal : Lille Sud",
+     "date": "2026-07-04",
+     "url": "https://openagenda.com/planlibre/events/infamous-bal-rap-live-catch-et-cultures-urbaines-au-coeur-dune-journee-festive"
+    },
+    {
+     "titre": "Festival des Jardins - La Grande Fiesta Nature",
+     "date": "2026-05-30",
+     "url": "https://openagenda.com/planlibre/events/festival-des-jardins-la-grande-fiesta-nature"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "2b4f251cfb8be711",
+   "nom": "Chaud Bouillon",
+   "ville": "Lille",
+   "adresse": "70 Pass. de l'Internationale, 59000 Lille",
+   "distance": 2,
+   "site": "https://www.chaudbouillon.earth/",
+   "telephone": "0320580068",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Découvrez de nouvelles façons de vous déplacer",
+     "date": "2026-09-15",
+     "url": "https://openagenda.com/region-hauts-de-france/events/et-si-vous-decouvriez-de-nouvelles-facons-de-vous-deplacer"
+    },
+    {
+     "titre": "Patchrock à Chaud Bouillon : Tu FAIS le concert",
+     "date": "2026-06-20",
+     "url": "https://openagenda.com/fetedelamusique2026/events/patchrock-a-chaud-bouillon-tu-fais-le-concert"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "fb483d990599cba5",
+   "nom": "Complexe Micheline Ostermeyer",
+   "ville": "Lille",
+   "adresse": "19 boulevard d'Alsace",
+   "distance": 2,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Tennis de table : journée 2 Pro B",
+     "date": "2026-09-29",
+     "url": "https://openagenda.com/region-hauts-de-france/events/journee-2-pro-b"
+    },
+    {
+     "titre": "Ligue des Champions de tennis de table",
+     "date": "2026-08-28",
+     "url": "https://openagenda.com/region-hauts-de-france/events/ligue-des-champions-de-tennis-de-table"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "12d10dc1dd99b866",
+   "nom": "Jardin écologique de Lille",
+   "ville": "Lille",
+   "adresse": "rue du Guet, Lille",
+   "distance": 2,
+   "site": "http://jardinecologiquedelille.fr",
+   "telephone": "0622783767",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Vivre en araignée",
+     "date": "2026-09-26",
+     "url": "https://openagenda.com/nature-lille/events/vivre-en-araignee-9119298"
+    },
+    {
+     "titre": "Journées du patrimoine: Le \"zoo immobile\"",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/nature-lille/events/journees-du-patrimoine-le-zoo-immobile-4727794"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "e5cd38848e7c1fd0",
+   "nom": "La Fileuse (parvis)",
+   "ville": "Loos",
+   "adresse": "la fileuse, Loos",
+   "distance": 3,
+   "site": "https://www.facebook.com/groups/2047086919015942",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Balade Tranquillou du jeudi soir",
+     "date": "2026-05-07",
+     "url": "https://openagenda.com/maiavelo/events/balade-tranquillou-du-jeudi-soir-3763861"
+    },
+    {
+     "titre": "Balade Tranquillou du jeudi soir",
+     "date": "2025-05-08",
+     "url": "https://openagenda.com/maiavelo/events/balade-tranquillou-du-jeudi-soir"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "d4c192a69b279cc4",
+   "nom": "Le Zeppelin",
+   "ville": "Saint-André-lez-Lille",
+   "adresse": "23 Rue Alsace Lorraine Saint-André-Lez-Lille",
+   "distance": 3,
+   "site": "https://lezeppelin.fr/evenement-rodrigue-301.html",
+   "telephone": "03 62 65 82 01",
+   "emails": [
+    "accueil@lezeppelin.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "RODRIGUE @Le Zeppelin - Saint André Lez Lille",
+     "date": "2026-12-03",
+     "url": "https://openagenda.com/rencontres-du-spectacle-vivant-2026/events/rodrigue-le-zeppelin-saint-andre-lez-lille"
+    },
+    {
+     "titre": "Rodrigue en concert au Barouf",
+     "date": "2026-12-03",
+     "url": "https://openagenda.com/rencontres-du-spectacle-vivant-2026/events/rodrigue-en-concert-au-barouf"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "f3218d4eb6200778",
+   "nom": "Maison de la jeunesse",
+   "ville": "Lille",
+   "adresse": "31 rue Fénelon Hellemmes",
+   "distance": 4,
+   "site": "https://www.facebook.com/events/1035050966180450/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "2e session ! Matrimoine sous hautes fréquences - 26/8",
+     "date": "2026-08-26",
+     "url": "https://openagenda.com/region-hauts-de-france/events/2e-session-matrimoine-sous-hautes-frequences-268"
+    },
+    {
+     "titre": "Matrimoine sous hautes fréquences : à vos micros !",
+     "date": "2026-08-19",
+     "url": "https://openagenda.com/region-hauts-de-france/events/matrimoine-sous-hautes-frequences-a-vos-micros"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "f7b6948e5ee1ac4c",
+   "nom": "Villa Saint Luc",
+   "ville": "Mons-en-Barœul",
+   "adresse": "202 Rue du Général de Gaulle70 Mons-en-Baroeul",
+   "distance": 4,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "La Villa Saint-Luc de l’architecte Gabriel PAGNERRE",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/jnarchi-2026-hauts-de-france/events/la-villa-saint-luc-de-larchitecte-gabriel-pagnerre-5360077"
+    },
+    {
+     "titre": "\"HARP STORY\" : une histoire de harpe(s) en musique !",
+     "date": "2026-10-17",
+     "url": "https://openagenda.com/jnarchi-2026-hauts-de-france/events/harp-story-une-histoire-de-harpes-en-musique"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "647c848fc9a9a4ae",
+   "nom": "Centre Musical Les Arcades",
+   "ville": "Faches-Thumesnil",
+   "adresse": "16 Rue Kléber, 59155 Faches-Thumesnil",
+   "distance": 4,
+   "site": "https://arcades.vostickets.net/billet/FR/representation-ARCADES-33754-0.wb?REFID=F9gUAAAAAAAAAAAAFgA",
+   "telephone": "03 20 62 96 96",
+   "emails": [
+    "arcades@ville-fachesthumesnil.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Tour de Chauffe #20 - Célia Kameni + Jeanne Desf",
+     "date": "2026-11-29",
+     "url": "https://openagenda.com/region-hauts-de-france/events/tour-de-chauffe-20-celia-kameni-jeanne-desf"
+    },
+    {
+     "titre": "Tour de Chauffe #20 - Siân Pottok + Houda",
+     "date": "2026-11-27",
+     "url": "https://openagenda.com/region-hauts-de-france/events/tour-de-chauffe-20-sian-pottok-houda"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "bac44f775a0b21d1",
+   "nom": "Forum des Sciences",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "1 place de l'Hôtel de ville, Villeneuve d'Ascq",
+   "distance": 5,
+   "site": "http://forumdepartementaldessciences.fr",
+   "telephone": "0359739600",
+   "emails": [
+    "accueil-forumdessciences@lenord.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Partir en livre",
+     "date": "2026-06-17",
+     "url": "https://openagenda.com/echosciences/events/partir-en-livre-7637362"
+    },
+    {
+     "titre": "Le numérique en eaux troubles",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/echosciences/events/le-numerique-en-eaux-troubles"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "16a27974d792a024",
+   "nom": "Salle des Rouges Barres",
+   "ville": "Lezennes",
+   "adresse": "4, rue Chanzy 59260 Lezennes",
+   "distance": 5,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Semaine Bleue 2026",
+     "date": "2026-10-19",
+     "url": "https://openagenda.com/ville-de-lezennes/events/semaine-bleue-2026-5377506"
+    },
+    {
+     "titre": "Journées Européennes du Patrimoine",
+     "date": "2026-09-18",
+     "url": "https://openagenda.com/ville-de-lezennes/events/journees-europeennes-du-patrimoine-1858832"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "4712dd474a7a3718",
+   "nom": "Stadium Lille Métropole",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "Avenue de la Châtellerie  59650 Villeneuve d’Ascq",
+   "distance": 5,
+   "site": "https://www.ekidenvdascq.fr/",
+   "telephone": "",
+   "emails": [
+    "accueil.stadium@lillemetropole.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "7e édition de l'Ekiden",
+     "date": "2026-10-11",
+     "url": "https://openagenda.com/region-hauts-de-france/events/7e-edition-de-lekiden"
+    },
+    {
+     "titre": "Visites guidées du Stadium",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/visites-guidees-du-stadium"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "8c79f5299ebe39a4",
+   "nom": "École municipale de Musique et de Danse",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "94 rue corneille villeneuve d'ascq",
+   "distance": 6,
+   "site": "https://www.villeneuvedascq.fr/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq",
+   "telephone": "03 20 59 36 38",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert des éveils",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq/events/concert-des-eveils-7962755"
+    },
+    {
+     "titre": "Concert de fêtes de fin d'année",
+     "date": "2025-12-17",
+     "url": "https://openagenda.com/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq/events/concert-de-fetes-de-fin-dannee"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "5539bba89dd3c544",
+   "nom": "Place Alain Pluss",
+   "ville": "Wattignies",
+   "adresse": "Place de la république wattignies",
+   "distance": 6,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Célébration du retour du coq",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/region-hauts-de-france/events/celebration-du-retour-du-coq"
+    },
+    {
+     "titre": "Fête nationale à Wattignies",
+     "date": "2026-07-13",
+     "url": "https://openagenda.com/musee-des-ecoles/events/fete-nationale-a-wattignies"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "4ea96a72ad71288c",
+   "nom": "Cité des échanges",
+   "ville": "Marcq-en-Barœul",
+   "adresse": "Marcq en Baroeul",
+   "distance": 6,
+   "site": "https://www.responsible-economy.org/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "GREAT",
+     "date": "2026-10-14",
+     "url": "https://openagenda.com/region-hauts-de-france/events/great"
+    },
+    {
+     "titre": "Impact IRD Stories",
+     "date": "2026-09-08",
+     "url": "https://openagenda.com/region-hauts-de-france/events/impact-ird-stories"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "eb198f04c23329bc",
+   "nom": "Espace Concorde",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "51-53 Chemin des Crieurs, 59650 Villeneuve-d'Ascq",
+   "distance": 7,
+   "site": "https://reservations.villeneuvedascq.fr/event/semaine-du-gout",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert- spectacle Johnny Betterave et ses courgettes",
+     "date": "2026-10-14",
+     "url": "https://openagenda.com/region-hauts-de-france/events/concert-spectacle-johnny-betterave-et-ses-courgettes"
+    },
+    {
+     "titre": "Plus on est de fous...",
+     "date": "2026-10-03",
+     "url": "https://openagenda.com/region-hauts-de-france/events/plus-on-est-de-fous-8961808"
+    },
+    {
+     "titre": "Concert Voix",
+     "date": "2026-06-11",
+     "url": "https://openagenda.com/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq/events/concert-voix-8882174"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "437c5f0c65308f04",
+   "nom": "Parc Asnapio",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "Rue Carpeaux 59650 Villeneuve d'Ascq",
+   "distance": 7,
+   "site": "https://asnapio.villeneuvedascq.fr/",
+   "telephone": "03 20 47 21 99",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Rencontre avec le Service régional de l'archéologie des Hauts-de-France",
+     "date": "2026-06-14",
+     "url": "https://openagenda.com/jea-2026/events/rencontre-avec-le-service-regional-de-larcheologie-des-hauts-de-france"
+    },
+    {
+     "titre": "Stands d'archéologie, ateliers, expérimentations, cuisson de céramiques, expositions, visites guidées.",
+     "date": "2026-06-14",
+     "url": "https://openagenda.com/jea-2026/events/stands-darcheologie-ateliers-experimentations-cuisson-de-ceramiques-visites-guidees"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "eb5c5d2611be767a",
+   "nom": "parc archéologique Asnapio",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "rue Carpeaux 59650 Villeneuve d'Ascq",
+   "distance": 7,
+   "site": "",
+   "telephone": "03 20 47 21 99",
+   "emails": [
+    "asnapio@villeneuvedascq.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Halloween au parc Asnapio",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/halloween-au-parc-asnapio-7135521"
+    },
+    {
+     "titre": "Enquête chez les Vikings",
+     "date": "2026-08-09",
+     "url": "https://openagenda.com/agenda-culturel-de-villeneuve-dascq/events/enquete-chez-les-vikings"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "23e927a23c3a7e03",
+   "nom": "Ferme du Héron",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "Chemin de la ferme Lenglet, 59650 Villeneuve-d'Ascq",
+   "distance": 9,
+   "site": "https://reservations.villeneuvedascq.fr/event/ateliersdd_sept26",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Réunion publique : démarche groupée d'installation de panneaux solaires",
+     "date": "2026-09-23",
+     "url": "https://openagenda.com/region-hauts-de-france/events/reunion-publique-demarche-groupee-dinstallation-de-panneaux-solaires"
+    },
+    {
+     "titre": "Opération achat groupé de panneaux solaires à Villeneuve d’Ascq",
+     "date": "2026-09-23",
+     "url": "https://openagenda.com/region-hauts-de-france/events/operation-achat-groupe-de-panneaux-solaires-a-villeneuve-dascq"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "82de895a2f3d0dc5",
+   "nom": "Groupe Hospitalier Seclin Carvin",
+   "ville": "Seclin",
+   "adresse": "Rue d'Apolda, 59113 Seclin, France",
+   "distance": 10,
+   "site": "https://challenge-maiavelo.geovelo.fr/",
+   "telephone": "",
+   "emails": [
+    "communication@ghsc.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Opération Patrimoine au GHSC",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/operation-patrimoine-au-ghsc"
+    },
+    {
+     "titre": "Mai à Vélo 2026",
+     "date": "2026-04-30",
+     "url": "https://openagenda.com/maiavelo/events/mai-a-velo-2026-9962577"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "ccd068b4cf3813c9",
+   "nom": "Quartier du Pile - Roubaix",
+   "ville": "Roubaix",
+   "adresse": "Rue du Pile Roubaix",
+   "distance": 11,
+   "site": "https://laconditionpublique.com/agenda/pile-au-rendez-vous-le-festival-du-pile",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Quartiers d'été Parkour59",
+     "date": "2026-07-22",
+     "url": "https://openagenda.com/musee-des-ecoles/events/quartiers-dete-parkour59"
+    },
+    {
+     "titre": "Festival Pile au Rendez-vous",
+     "date": "2026-07-07",
+     "url": "https://openagenda.com/festivals-dete/events/festival-pile-au-rendez-vous"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "9943fe5b1335f3eb",
+   "nom": "Ciné Pévèle",
+   "ville": "Templeuve-en-Pévèle",
+   "adresse": "Templeuve-en-Pévèle",
+   "distance": 14,
+   "site": "https://www.cinepevele.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le monde à l'envers",
+     "date": "2026-10-22",
+     "url": "https://openagenda.com/de-la-suite-dans-les-images/events/le-monde-a-lenvers-4155730"
+    },
+    {
+     "titre": "La princesse et le rossignol",
+     "date": "2026-02-19",
+     "url": "https://openagenda.com/scare/events/la-princesse-et-le-rossignol-4969856"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "0a1e8ea3de653b14",
+   "nom": "Les Prés du Hem",
+   "ville": "Armentières",
+   "adresse": "150 rue des résistants - Armentières",
+   "distance": 15,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le bateau s'anime en musique",
+     "date": "2026-08-23",
+     "url": "https://openagenda.com/musee-des-ecoles/events/le-bateau-sanime-en-musique-2848485"
+    },
+    {
+     "titre": "Le bateau s'anime en musique",
+     "date": "2026-07-19",
+     "url": "https://openagenda.com/musee-des-ecoles/events/le-bateau-sanime-en-musique"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "3e7002b977f2abff",
+   "nom": "Grand place Comines",
+   "ville": "Comines",
+   "adresse": "Comines",
+   "distance": 15,
+   "site": "https://www.fete-des-louches.com/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Fête des Louches",
+     "date": "2026-10-10",
+     "url": "https://openagenda.com/region-hauts-de-france/events/fete-des-louches-9987942"
+    },
+    {
+     "titre": "Le Summer Break à Comines",
+     "date": "2026-08-28",
+     "url": "https://openagenda.com/region-hauts-de-france/events/le-summer-break-a-comines"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "b2d2475216f06878",
+   "nom": "Service Municipal Petite Enfance",
+   "ville": "Carvin",
+   "adresse": "18 rue du Puits 62220 Carvin",
+   "distance": 17,
+   "site": "http://espacefamille.carvin.fr",
+   "telephone": "03 66 14 00 90",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Eveil à l'anglais",
+     "date": "2026-01-27",
+     "url": "https://openagenda.com/estevelles-direct/events/eveil-a-langlais-8015332"
+    },
+    {
+     "titre": "Groupe de parents",
+     "date": "2026-01-06",
+     "url": "https://openagenda.com/estevelles-direct/events/groupe-de-parents-6331558"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "b04174be19fc20be",
+   "nom": "Le 9-9bis",
+   "ville": "Oignies",
+   "adresse": "rue alain bashung, oignies",
+   "distance": 20,
+   "site": "https://9-9bis.com/",
+   "telephone": "03 21 08 08 00",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concerts et spectacles au 9-9bis, site minier de Oignies",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/concerts-et-spectacles-au-9-9bis-site-minier-de-oignies"
+    },
+    {
+     "titre": "Visites au 9-9bis - Oignies",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/visites-au-9-9bis-oignies"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "375f643ee540bb12",
+   "nom": "Ferme Brasserie Beck",
+   "ville": "Bailleul",
+   "adresse": "1180 Eeckelstraete",
+   "distance": 24,
+   "site": "https://www.fermebeck.net/festival",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "La fête du houblon",
+     "date": "2026-09-06",
+     "url": "https://openagenda.com/ville-de-bailleul/events/la-fete-du-houblon"
+    },
+    {
+     "titre": "La nuit du houblon",
+     "date": "2026-09-04",
+     "url": "https://openagenda.com/ville-de-bailleul/events/la-nuit-du-houblon-5394923"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "3878ae88f2ee5bae",
+   "nom": "Cour du 144 avenue de la libération",
+   "ville": "Bailleul",
+   "adresse": "144 avenue de la libération 59270 Bailleul",
+   "distance": 25,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "souart.isa@gmail.com"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Les Arts en  Tongs 3ème édition",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/les-arts-en-tongs-3eme-edition-2649872"
+    },
+    {
+     "titre": "Les Arts en tongs, 3ème édition !",
+     "date": "2026-06-13",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/les-arts-en-tongs-3eme-edition"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "abbe13b2255dea97",
+   "nom": "Parc de loisirs Jacques Vernier",
+   "ville": "Douai",
+   "adresse": "Rte de Tournai, 59500 Douai",
+   "distance": 25,
+   "site": "https://www.festivalpleinair.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Festival Plein Air 2027 - Douai",
+     "date": "2027-06-25",
+     "url": "https://openagenda.com/shotgun/events/festival-plein-air-2027-douai"
+    },
+    {
+     "titre": "Festival Plein Air",
+     "date": "2026-06-27",
+     "url": "https://openagenda.com/festivals-dete/events/festival-plein-air-7284772"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "e1a9789151912ab4",
+   "nom": "Piscine Aquabelle",
+   "ville": "Bailleul",
+   "adresse": "4 Av. Pierre de Coubertin, 59270 Bailleul",
+   "distance": 26,
+   "site": "",
+   "telephone": "06 21 64 15 82",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert'eau pour tubas",
+     "date": "2026-07-01",
+     "url": "https://openagenda.com/ville-de-bailleul/events/concerteau-pour-tubas"
+    },
+    {
+     "titre": "Soirée Aqua Fitness - Spécial disco & années 80",
+     "date": "2026-06-19",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/soiree-aqua-fitness-special-disco-and-annees-80"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "62426751e2730b17",
+   "nom": "Bailleul",
+   "ville": "Bailleul",
+   "adresse": "Grand'Place Charles de Gaulle",
+   "distance": 26,
+   "site": "",
+   "telephone": "03 65 67 10 17",
+   "emails": [
+    "bailleul@coeurdeflandre.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Festival de Carillon en Flandre",
+     "date": "2026-07-21",
+     "url": "https://openagenda.com/ville-de-bailleul/events/festival-de-carillon-en-flandre"
+    },
+    {
+     "titre": "Fête de la musique à Bailleul",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/ville-de-bailleul/events/fete-de-la-musique-a-bailleul"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "083ce2c4c7b89a28",
+   "nom": "Gayant Expo Concert",
+   "ville": "DOUAI",
+   "adresse": "Rives de Gayant, 59500 Douai",
+   "distance": 28,
+   "site": "https://www.vractech.com/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Vrac Tech",
+     "date": "2026-11-19",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/vrac-tech-3996752"
+    },
+    {
+     "titre": "Vrac Tech",
+     "date": "2026-11-17",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/vrac-tech"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "62cc3ff9b1bc7759",
+   "nom": "Espace Culturel Robert Hossein",
+   "ville": "Merville",
+   "adresse": "19 Rue du Pont de Pierre, 59660 Merville",
+   "distance": 30,
+   "site": "https://culturemerville.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Le monde à l'envers",
+     "date": "2026-10-20",
+     "url": "https://openagenda.com/de-la-suite-dans-les-images/events/le-monde-a-lenvers-5368980"
+    },
+    {
+     "titre": "La princesse et le rossignol",
+     "date": "2026-02-17",
+     "url": "https://openagenda.com/scare/events/la-princesse-et-le-rossignol-7872402"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "0bf51429598527b1",
+   "nom": "Chapeau Rouge Quimper",
+   "ville": "Merris",
+   "adresse": "Rue du Paradis",
+   "distance": 30,
+   "site": "",
+   "telephone": "02 98 02 54 79",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "L'INDUSTRIE FAIT SON SHOW !",
+     "date": "2026-11-17",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/lindustrie-fait-son-show-6247201"
+    },
+    {
+     "titre": "L'INDUSTRIE FAIT SON SHOW !",
+     "date": "2026-11-17",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/lindustrie-fait-son-show-599586"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "456b92c4f35173a5",
+   "nom": "Le Brockland  Boeschèpe",
+   "ville": "Boeschepe",
+   "adresse": "20 Grand Place Boeschèpe 59299",
+   "distance": 32,
+   "site": "http://www.malraux-spectacles.com/histoire-d-eux",
+   "telephone": "0759543890",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Spectacle musical \"Histoire d'Eux invite Loic Lantoine\" -- Printemps des Poètes",
+     "date": "2026-03-27",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/spectacle-histoire-deux-invite-loic-lantoine-printemps-des-poetes"
+    },
+    {
+     "titre": "RAMBLE DITTIES\n+ BOW & BLOW IRISH SESSION",
+     "date": "2026-03-20",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/ramble-ditties-bow-and-blow-irish-session"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "e9f7bf03514bf67d",
+   "nom": "CSE HAZEBROUCK",
+   "ville": "Hazebrouck",
+   "adresse": "Pl. Georges Degroote, 59190 Hazebrouck",
+   "distance": 38,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "sephaz@free.fr"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Groupe de Parole Amicalement SEP",
+     "date": "2026-06-06",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/groupe-de-parole-amicalement-sep"
+    },
+    {
+     "titre": "Réunion Amicalement SEP",
+     "date": "2026-05-02",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/reunion-amicalement-sep"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "dfd34a7f6aaded06",
+   "nom": "Place d'Armes, Valenciennes",
+   "ville": "Valenciennes",
+   "adresse": "place d'Armes 59300 Valenciennes",
+   "distance": 45,
+   "site": "http://www.valenciennes.fr",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Village Patrimoine de la Place d'Armes : visites, ateliers et spectacle",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/village-patrimoine-de-la-place-darmes"
+    },
+    {
+     "titre": "Urban Trail",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/urban-trail-2848069"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "f957716e864aed79",
+   "nom": "Cambrai",
+   "ville": "Cambrai",
+   "adresse": "Cambrai",
+   "distance": 52,
+   "site": "https://musicales-cambrai.fr/",
+   "telephone": "0327278390",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Semaines d'Informations en Santé Mentale",
+     "date": "2026-10-05",
+     "url": "https://openagenda.com/agenda-du-territoire-de-la-communaute-dagglomeration-de-cambrai/events/semaines-dinformations-en-sante-mentale-2726154"
+    },
+    {
+     "titre": "Mois de sensibilisation au dépistage du cancer du sein 🩷🎀",
+     "date": "2026-10-01",
+     "url": "https://openagenda.com/agenda-du-territoire-de-la-communaute-dagglomeration-de-cambrai/events/mois-de-sensibilisation-au-depistage-du-cancer-du-sein-2995385"
+    },
+    {
+     "titre": "Rencontres Musicales de Cambrai",
+     "date": "2026-05-23",
+     "url": "https://openagenda.com/festivals-dete/events/rencontres-musicales-de-cambrai"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "b77a4d1ca45d5ec4",
+   "nom": "Ô Marais by ISNOR",
+   "ville": "Clairmarais",
+   "adresse": "3 rue du marais 62500 Clairmarais",
+   "distance": 56,
+   "site": "https://www.isnor.fr/",
+   "telephone": "0321391515",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "CROISIÈRE : MARAIS & RÉSERVE",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/croisiere-marais-and-reserve"
+    },
+    {
+     "titre": "CROISIÈRE : LA ROUTE DU MARAIS MARAÎCHER",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/croisiere-la-route-du-marais-maraicher"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "db8eac87f72539e2",
+   "nom": "A Travers Champs",
+   "ville": "Saint-Augustin",
+   "adresse": "chaussée brunehaut Clarques",
+   "distance": 57,
+   "site": "https://www.facebook.com/atraverschamps62/?locale=fr_FR",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Juke Box - Cie Footsteps",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/juke-box-cie-footsteps"
+    },
+    {
+     "titre": "Fish and chippendales – Cie HP3",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/fish-and-chippendales-cie-hp3"
+    },
+    {
+     "titre": "Le Lieu de Nulle Part – Cie J'ai tué mon bouc",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/le-lieu-de-nulle-part-cie-jai-tue-mon-bouc-3219966"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "3a2e54b7d6467566",
+   "nom": "Le LAAC",
+   "ville": "Dunkerque",
+   "adresse": "302 Avenue des Bordées, 59140 Dunkerque, France",
+   "distance": 66,
+   "site": "https://www.musees-dunkerque.eu/laac/histoire-du-laac",
+   "telephone": "0328295600",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Alfred Manessier, peindre la lumière",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/alfred-manessier-peindre-la-lumiere"
+    },
+    {
+     "titre": "Concert Alfred Manessier, Peindre la lumière.",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/concert-alfred-manessier-peindre-la-lumiere"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "d853b0bf4f6a3d19",
+   "nom": "Maison de quartier Saint Jacques",
+   "ville": "Grande-Synthe",
+   "adresse": "rue Bach  59760 Grande-Synthe",
+   "distance": 68,
+   "site": "https://linscription.com/pro/catalogue-grande-synthe.php",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "CREATIONS ET DECOS D'HALLOWEEN",
+     "date": "2026-10-20",
+     "url": "https://openagenda.com/region-hauts-de-france/events/creations-et-decos-dhalloween"
+    },
+    {
+     "titre": "KARAOKÉ",
+     "date": "2026-07-16",
+     "url": "https://openagenda.com/region-hauts-de-france/events/karaoke-1138950"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "76da4a1e1cd1664a",
+   "nom": "Comilog",
+   "ville": "Gravelines",
+   "adresse": "Port 8898 ZIP des Huttes, 8898 Route Duvigneau, 59820 Gravelines",
+   "distance": 76,
+   "site": "https://reservation.dunkerque-tourisme.fr/visites-d-entreprises.html",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Fabuleuses Visites - Comilog",
+     "date": "2026-11-20",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/fabuleuses-visites-comilog"
+    },
+    {
+     "titre": "Fabuleuses Visites - Comilog",
+     "date": "2026-11-19",
+     "url": "https://openagenda.com/semaine-industrie-2026/events/fabuleuses-visites-comilog-4822290"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "dd4cce7886f72b3c",
+   "nom": "La Cocotte",
+   "ville": "Bohain-en-Vermandois",
+   "adresse": "6 Rue Berthelot, 02110 Bohain-en-Vermandois, France",
+   "distance": 77,
+   "site": "",
+   "telephone": "03 23 07 26 67",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Bricole Café",
+     "date": "2026-04-24",
+     "url": "https://openagenda.com/printemps-numerique-2026/events/bricole-cafe-681030"
+    },
+    {
+     "titre": "Créagame",
+     "date": "2026-04-16",
+     "url": "https://openagenda.com/printemps-numerique-2026/events/creagame"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "6f113b57dfa2f49f",
+   "nom": "O'Scotland",
+   "ville": "Lille",
+   "adresse": "168 rue solférino lille",
+   "distance": 0,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "O'Scotland Open Air",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/oscotland-open-air-fete-de-la-musique"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "e22a4f6e97e23ebf",
+   "nom": "Aquarium bar",
+   "ville": "Lille",
+   "adresse": "29 rue Ernest Deconynck, Lille",
+   "distance": 0,
+   "site": "http://aquarium-lille.com",
+   "telephone": "09 81 07 89 86",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Sono x Aqua",
+     "date": "2026-06-21",
+     "url": "https://openagenda.com/fetedelamusique2026/events/sonoxaqua"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "8373b663a4e28c0e",
+   "nom": "Salle du Gymnase",
+   "ville": "Lille",
+   "adresse": "7, place Sébastopol 59000",
+   "distance": 0,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Bals seniors",
+     "date": "2026-09-27",
+     "url": "https://openagenda.com/region-hauts-de-france/events/bals-seniors"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "9fc4530d73a36340",
+   "nom": "Lokarria",
+   "ville": "Lille",
+   "adresse": "42 Rue des Postes, 59000 Lille, France",
+   "distance": 0,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Sombrelectro édition Halloween 2026 au Lokarria, Lille",
+     "date": "2026-10-31",
+     "url": "https://openagenda.com/shotgun/events/sombrelectro-edition-halloween-2026-au-lokarria-lille"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "f9ea1e27eb1f56a7",
+   "nom": "Halles de Wazemmes",
+   "ville": "Lille",
+   "adresse": "Halles de Wazemmes",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "TISSER_MÉTISSER par les Mots voyageurs",
+     "date": "2025-05-17",
+     "url": "https://openagenda.com/planlibre/events/tissermetisser-1333976"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "178469ab112473ad",
+   "nom": "Mairie de quartier de Moulins",
+   "ville": "Lille",
+   "adresse": "215 Rue d'Arras, 59000 Lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "L'aube des oiseaux",
+     "date": "2026-04-10",
+     "url": "https://openagenda.com/nature-lille/events/laube-des-oiseaux-8940040"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "66b5cfe0073b9d89",
+   "nom": "Verger",
+   "ville": "Lille",
+   "adresse": "Rue de l'abbé Aerts",
+   "distance": 1,
+   "site": "https://www.facebook.com/events/951555797416131/?acontext=%7B%22event_action_history%22%3A[%7B%22surface%22%3A%22external_search_engine%22%7D%2C%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Tempête d'histoires - Festival Des mots au verger",
+     "date": "2026-04-23",
+     "url": "https://openagenda.com/rncap/events/tempete-dhistoires-festival-des-mots-au-verger"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "7a5f68e959143740",
+   "nom": "Groupement des Hôpitaux de l'Institut Catholique de Lille",
+   "ville": "Lille",
+   "adresse": "Université catholique de Lille, 60 Boulevard Vauban 59000 Lille, France",
+   "distance": 1,
+   "site": "https://challenge-maiavelo.geovelo.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Mai à Vélo 2026",
+     "date": "2026-04-30",
+     "url": "https://openagenda.com/maiavelo/events/mai-a-velo-2026-7113214"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "40ffeb05eb612c0c",
+   "nom": "Hospimedia Groupe",
+   "ville": "Lille",
+   "adresse": "2 Rue de Tenremonde, 59800 Lille, France",
+   "distance": 1,
+   "site": "https://challenge-maiavelo.geovelo.fr/",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Mai à Vélo 2026",
+     "date": "2026-04-30",
+     "url": "https://openagenda.com/maiavelo/events/mai-a-velo-2026-5268426"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "148afca8e75beff9",
+   "nom": "Team Gravel Lille",
+   "ville": "Lille",
+   "adresse": "Lille, 59000 France",
+   "distance": 1,
+   "site": "https://www.facebook.com/groups/1742389076566334",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Mai à Vélo 2026",
+     "date": "2026-04-30",
+     "url": "https://openagenda.com/maiavelo/events/mai-a-velo-2026-4687769"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "8cb7daa860f3c650",
+   "nom": "Quartier Lille-Wazemmes",
+   "ville": "Lille",
+   "adresse": "12 rue de l'hôpital St Roch 59000 Lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "03 20 31 55 31",
+   "emails": [
+    "contact@attacafa.com"
+   ],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "La Louche d'Or 26",
+     "date": "2026-05-01",
+     "url": "https://openagenda.com/planlibre/events/la-louche-dor-26-4424657"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "8a5a0aa97c2bef39",
+   "nom": "Halle au Sucre",
+   "ville": "Lille",
+   "adresse": "halle aux sucres, lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [
+    "eloisebl@live.fr"
+   ],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Rêves Partis",
+     "date": "2026-06-02",
+     "url": "https://openagenda.com/planlibre/events/reves-partis-5021733"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  },
+  {
+   "id": "94d0d557c9800856",
+   "nom": "Quartier Lille-Moulins",
+   "ville": "Lille",
+   "adresse": "11 Rue Montesquieu 59000 Lille",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Ça brasse à Moulins !",
+     "date": "2026-06-07",
+     "url": "https://openagenda.com/rdvj-2026-hauts-de-france/events/ca-brasse-a-moulins"
+    }
+   ],
+   "pertinence": 1,
+   "score": 1
+  }
+ ]
 }

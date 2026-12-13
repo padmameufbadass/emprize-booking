@@ -1,0 +1,29 @@
+{
+  "groupe": "Emprize",
+  "style": "rock / punk rock",
+  "ville": "",
+  "formation": "",
+  "accroche": "",
+  "bio": "",
+  "contact": {
+    "nom": "",
+    "email": "",
+    "telephone": ""
+  },
+  "copie_au_groupe": "",
+  "signature": "Merci pour votre écoute, et à bientôt nous l’espérons !",
+  "liens": [
+    {"nom": "Écouter (Spotify / Deezer)", "url": ""},
+    {"nom": "Bandcamp / SoundCloud", "url": ""},
+    {"nom": "Clip", "url": ""},
+    {"nom": "Vidéo live", "url": ""},
+    {"nom": "Instagram", "url": ""},
+    {"nom": "Facebook", "url": ""},
+    {"nom": "Site", "url": ""}
+  ],
+  "documents": [
+    {"nom": "Dossier de presse (PDF)", "fichier": "docs/dossier-de-presse.pdf"},
+    {"nom": "Fiche technique (PDF)", "fichier": "docs/fiche-technique.pdf"},
+    {"nom": "Photo presse HD", "fichier": "docs/photo-presse.jpg"}
+  ]
+}

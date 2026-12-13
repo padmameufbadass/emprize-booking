@@ -37,6 +37,9 @@ import requests
 import yaml
 from bs4 import BeautifulSoup
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ratissage  # noqa: E402
+
 RACINE = Path(__file__).resolve().parent.parent
 FICHIER_SOURCES = RACINE / "veille" / "sources.yml"
 FICHIER_SORTIE = RACINE / "data" / "veille.json"
@@ -48,7 +51,7 @@ UA = "Mozilla/5.0 (compatible; EmprizeVeille/1.0; veille de concerts pour un gro
 MOIS = {"janvier": 1, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6, "juillet": 7,
         "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11, "decembre": 12,
         "janv": 1, "fevr": 2, "fev": 2, "avr": 4, "juil": 7, "sept": 9, "oct": 10, "nov": 11, "dec": 12}
-TYPES = ["festival", "tremplin", "appel", "concert", "autre"]
+TYPES = ["festival", "tremplin", "appel", "scene", "concert", "autre"]
 
 
 # ----------------------------------------------------------------------------- outils
@@ -443,11 +446,38 @@ def lancer(sec: bool = False) -> dict:
                 if it.get("source") == nom:
                     trouves.setdefault(it["id"], it)
 
+    # Ratissage large intégré (rien à configurer) : presse locale + agendas publics
+    zone = reglages.get("zone_recherche") or {}
+    lieux = lire_json(FICHIER_SORTIE, {}).get("lieux", [])
+    origines_ok = set()
+    if zone.get("lat") is not None and not sec:
+        for nom, fn in (("Actualités (Google)", "actualites"), ("Agendas publics (OpenAgenda)", "openagenda")):
+            print(f"→ {nom}")
+            try:
+                if fn == "actualites":
+                    trouvailles, n = ratissage.google_actualites(zone, AUJOURDHUI)
+                    detail = f"{n} recherches"
+                else:
+                    trouvailles, lieux, n = ratissage.openagenda(zone, AUJOURDHUI, int(zone.get("horizon_mois", 9)))
+                    sites = ratissage.contacts_sites(lieux, etat.setdefault("sites", {}), AUJOURDHUI)
+                    avec_mail = sum(1 for v in lieux if v.get("emails"))
+                    detail = f"{n} événements lus, {len(lieux)} lieux dont {avec_mail} avec e-mail ({sites} sites consultés)"
+                for it in trouvailles:
+                    trouves[it["id"]] = it
+                origines_ok.add(fn)
+                rapport.append({"nom": nom, "url": "", "ok": True, "nb": len(trouvailles), "detail": detail})
+                print(f"  {len(trouvailles)} élément(s) · {detail}")
+            except Exception as err:
+                rapport.append({"nom": nom, "url": "", "ok": False, "erreur": str(err)[:200]})
+                print(f"  ✗ {err}")
+
     # Une page ou un agenda relu avec succès remplace ses anciens résultats.
     # Les annonces RSS déjà vues (et les sources en échec) sont conservées tant qu'elles sont utiles.
     remplaces = {r["nom"] for r, s in zip(rapport, [s for s in sources if s.get("url")])
                  if r["ok"] and (s.get("type") or "page").lower() != "rss"}
     for it in precedent.values():
+        if it.get("origine") in origines_ok:
+            continue
         if it.get("source") not in remplaces:
             trouves.setdefault(it["id"], it)
 
@@ -463,7 +493,7 @@ def lancer(sec: bool = False) -> dict:
     items.sort(key=lambda x: (x.get("date_limite") or x.get("date") or "9999"))
 
     sortie = {"genere_le": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ia": ia.libelle(), "appels_ia": ia.appels,
-              "sources": rapport, "items": items}
+              "sources": rapport, "zone": {k: zone.get(k) for k in ("nom", "lat", "lon", "rayon_km")}, "items": items, "lieux": lieux}
     FICHIER_SORTIE.parent.mkdir(parents=True, exist_ok=True)
     FICHIER_SORTIE.write_text(json.dumps(sortie, ensure_ascii=False, indent=1), encoding="utf-8")
     FICHIER_ETAT.write_text(json.dumps(etat, ensure_ascii=False), encoding="utf-8")

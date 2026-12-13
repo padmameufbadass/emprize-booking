@@ -15,6 +15,20 @@ reglages:
   # Styles du groupe (servent à l'IA pour juger la pertinence)
   styles: "rock, punk rock, rock alternatif"
   zone: "Hauts-de-France, Nord (59), Pas-de-Calais (62), Belgique proche"
+  # Zone du ratissage automatique (presse locale + agendas publics), sans rien d'autre à faire.
+  zone_recherche:
+    nom: Lille
+    lat: 50.6311
+    lon: 3.0586
+    rayon_km: 80          # distance maximale pour les agendas publics
+    horizon_mois: 9       # jusqu'où regarder dans le futur
+    # Villes et territoires qui rendent un article de presse « local »
+    villes: [Lille, Roubaix, Tourcoing, "Villeneuve-d'Ascq", Lens, Liévin, Arras, Douai, Valenciennes, Dunkerque, Béthune,
+             Hazebrouck, Armentières, Saint-Omer, Cambrai, Maubeuge, Calais, Boulogne-sur-Mer, Amiens, Seclin, Wattrelos,
+             "Marcq-en-Barœul", Lomme, "Hénin-Beaumont", Carvin, Tournai, Mons, Courtrai, Mouscron]
+    regions: [Hauts-de-France, Nord, Pas-de-Calais, métropole lilloise, Flandre, Artois, Wallonie picarde]
+    # Recherches Google Actualités supplémentaires (facultatif)
+    recherches_en_plus: []
   # Nombre maximum de pages analysées par l'IA à chaque passage (contrôle des coûts)
   max_analyses_ia: 40
 

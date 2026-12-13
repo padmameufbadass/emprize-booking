@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emprize · dossier de presse</title>
+<meta name="description" content="Emprize : présentation, écoute, vidéos, dossier de presse et fiche technique.">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080a;--surface:#0f1113;--line:#23282c;--ink:#eef4ea;--ink-2:#aab3a7;--ink-3:#6f786c;--acid:#8cff1a;--acid-ink:#0a1400;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+.logo{width:min(320px,80vw);height:auto;aspect-ratio:1610/1110;color:var(--ink-3);display:block;margin:0 auto 8px}
+h1{font:900 clamp(40px,11vw,76px)/1 "Archivo",sans-serif;font-stretch:120%;text-transform:uppercase;text-align:center;margin:0}
+.sub{text-align:center;color:var(--ink-2);margin:10px 0 28px;font-weight:600;letter-spacing:.04em}
+.lead{font-size:18px}
+.bio{color:var(--ink-2);white-space:pre-line}
+h2{font:800 14px/1 "Archivo",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin:36px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+a.b{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--ink);font-weight:650}
+a.b:hover{border-color:var(--acid)}
+a.b span{color:var(--acid)}
+.contact{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.contact a{color:var(--acid);font-weight:650}
+footer{margin-top:40px;color:var(--ink-3);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <linearGradient id="lg" x2=".15" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#80ff00"/><stop offset="1" stop-color="#04d54c"/></linearGradient>
+    <symbol id="logo" viewBox="220 0 1610 1110">
+      <g fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round"><path d="M386 98 278 52v595l745 306 51-20M1167 895l613-250V40l-121 53M706 218l318 137 310-132"/></g>
+      <g fill="url(#lg)"><path d="M424 40l247 104v205l-64-156-116-49v182l97 41 82 84-179-69v216l180 72v87l-247-100zM692 258l49 20 48 119 44-101 42 17-93 350-40-161v243l-50-22z"/><path d="M824 739V496l82 31q56 15 70-29 10-44-46-66l-109-40 13-28 150 69q63 27 40 93-27 79-150 61v174zM1028 441l96-39v141q-2 88-66 137l125 422-171-398q-18 7-43 9v126l-49-22V655q90 19 145-52 19-32 12-131l-31 13zM1148 393l49-22v426l-49 24zM1214 364l144-62v54l-87 335 87-37v65l-145 65v-60l88-341-87 39zM1374 144l248-102v618l-248 100V493l57-136 124-51V145l-116 48-65 150zM1440 410v273l115-47V361z" fill-rule="evenodd"/></g>
+    </symbol>
+</defs></svg>
+<main>
+  <svg class="logo" role="img" aria-label="Logo Emprize"><use href="#logo"/></svg>
+  <h1 id="g">Emprize</h1>
+  <p class="sub" id="s"></p>
+  <p class="lead" id="a"></p>
+  <p class="bio" id="b"></p>
+  <div id="liens"></div>
+  <div id="docs"></div>
+  <h2>Contact booking</h2>
+  <div class="contact" id="c"></div>
+  <footer id="f"></footer>
+</main>
+<script>
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok=u=>/^https?:/i.test(u||'')||/^docs\//.test(u||'');
+fetch('kit.json',{cache:'no-cache'}).then(r=>r.json()).then(async k=>{
+  document.title=`${k.groupe||'Emprize'} · dossier de presse`;
+  g.textContent=k.groupe||'Emprize';
+  s.textContent=[k.style,k.ville,k.formation].filter(Boolean).join(' · ');
+  a.textContent=k.accroche||'';b.textContent=k.bio||'';
+  const L=(k.liens||[]).filter(l=>ok(l.url));
+  if(L.length)liens.innerHTML=`<h2>Écouter et voir</h2><div class="grid">${L.map(l=>`<a class="b" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.nom)}<span>↗</span></a>`).join('')}</div>`;
+  const D=[];for(const d of k.documents||[]){const u=d.fichier||d.url;if(!ok(u))continue;if(d.fichier){try{const r=await fetch(u,{method:'HEAD'});if(!r.ok)continue}catch(e){continue}}D.push({...d,u})}
+  if(D.length)docs.innerHTML=`<h2>Documents</h2><div class="grid">${D.map(d=>`<a class="b" href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.nom)}<span>↓</span></a>`).join('')}</div>`;
+  const C=k.contact||{};
+  c.innerHTML=[C.nom&&`<b>${esc(C.nom)}</b>`,C.email&&`<a href="mailto:${esc(C.email)}">${esc(C.email)}</a>`,C.telephone&&`<a href="tel:${esc(C.telephone.replace(/[^\d+]/g,''))}">${esc(C.telephone)}</a>`].filter(Boolean).join('<br>')||'—';
+  f.textContent=`${k.groupe||'Emprize'} · ${new Date().getFullYear()}`;
+});
+</script>
+</body>
+</html>
