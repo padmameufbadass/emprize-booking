@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-13T21:15:50+00:00",
+ "genere_le": "2026-12-14T21:10:52+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 5,
+   "nb": 4,
    "detail": "20 recherches"
   },
   {
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 5,
-   "detail": "3809 événements lus, 200 lieux dont 49 avec e-mail (0 sites consultés) · Heretik Magazine : 85 salle(s) ajoutée(s)"
+   "detail": "3799 événements lus, 200 lieux dont 49 avec e-mail (0 sites consultés) · Heretik Magazine : 88 salle(s) ajoutée(s)"
   }
  ],
  "zone": {
@@ -252,29 +252,6 @@
    "publie": "2026-11-29",
    "portee": "zone",
    "id": "deaf2e0beabe2cd3",
-   "premiere_vue": "2026-12-13"
-  },
-  {
-   "titre": "Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre",
-   "type": "tremplin",
-   "lieu": "",
-   "ville": "Hazebrouck",
-   "date": "",
-   "date_fin": "",
-   "date_limite": "",
-   "conditions": "",
-   "pieces": [],
-   "email": "",
-   "lien_candidature": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5",
-   "source": "Actualités · Nord Littoral",
-   "resume": "Publié le 16/10/2026.",
-   "pertinence": 2,
-   "methode": "actualites",
-   "origine": "actualites",
-   "publie": "2026-10-16",
-   "portee": "zone",
-   "id": "8de5c7c50d1d0f4d",
    "premiere_vue": "2026-12-13"
   },
   {
@@ -690,7 +667,7 @@
    "site": "https://shorturl.at/8az55",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 115,
+   "nb_concerts": 114,
    "nb_style": 25,
    "scenes_ouvertes": 4,
    "exemples": [
@@ -716,7 +693,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 188
+   "score": 187
   },
   {
    "id": "2ef90535260b533e",
@@ -727,7 +704,7 @@
    "site": "https://aeronef.fr",
    "telephone": "0320135000",
    "emails": [],
-   "nb_concerts": 77,
+   "nb_concerts": 76,
    "nb_style": 36,
    "scenes_ouvertes": 0,
    "exemples": [
@@ -753,7 +730,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 177
+   "score": 176
   },
   {
    "id": "ee20a24fd7f070ef",
@@ -830,6 +807,44 @@
    "score": 111
   },
   {
+   "id": "df8360a11b76b9b3",
+   "nom": "Le High Voltage Bar",
+   "ville": "Lille",
+   "adresse": "151 Rue Solférino, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 31,
+   "nb_style": 31,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "CLARIOBSCURA + POLAR FOX",
+     "date": "2026-12-18",
+     "url": "https://www.heretik-magazine.fr/event-details/clariobscura-polar-fox"
+    },
+    {
+     "titre": "THE LADYBOYS + BROTHERS IN PAIN",
+     "date": "2026-12-20",
+     "url": "https://www.heretik-magazine.fr/event-details/the-ladyboys-brothers-in-pain-1"
+    },
+    {
+     "titre": "BEYOND THE HATRED + GOD AGAINST HUMANITY",
+     "date": "2027-01-08",
+     "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-god-against-humanity"
+    },
+    {
+     "titre": "ANGRY BEARDED + ZIARD BREAKERS",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/angry-bearded-ziard-breakers"
+    }
+   ],
+   "pertinence": 3,
+   "score": 93,
+   "source": "Heretik Magazine"
+  },
+  {
    "id": "3ec3cd2938a240a0",
    "nom": "Gare saint Sauveur",
    "ville": "Lille",
@@ -867,44 +882,6 @@
    ],
    "pertinence": 3,
    "score": 91
-  },
-  {
-   "id": "df8360a11b76b9b3",
-   "nom": "Le High Voltage Bar",
-   "ville": "Lille",
-   "adresse": "151 Rue Solférino, 59000 Lille, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 28,
-   "nb_style": 28,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "CLARIOBSCURA + POLAR FOX",
-     "date": "2026-12-18",
-     "url": "https://www.heretik-magazine.fr/event-details/clariobscura-polar-fox"
-    },
-    {
-     "titre": "THE LADYBOYS + BROTHERS IN PAIN",
-     "date": "2026-12-20",
-     "url": "https://www.heretik-magazine.fr/event-details/the-ladyboys-brothers-in-pain-1"
-    },
-    {
-     "titre": "BEYOND THE HATRED + GOD AGAINST HUMANITY",
-     "date": "2027-01-08",
-     "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-god-against-humanity"
-    },
-    {
-     "titre": "ANGRY BEARDED + ZIARD BREAKERS",
-     "date": "2026-12-12",
-     "url": "https://www.heretik-magazine.fr/event-details/angry-bearded-ziard-breakers"
-    }
-   ],
-   "pertinence": 3,
-   "score": 84,
-   "source": "Heretik Magazine"
   },
   {
    "id": "c1dcd86be5b212d6",
@@ -1095,47 +1072,6 @@
    "score": 51
   },
   {
-   "id": "23c181f522486bcc",
-   "nom": "Le Grand Sud",
-   "ville": "Lille",
-   "adresse": "50 rue de l'Europe, 59800 Lille",
-   "distance": 2,
-   "site": "http://www.grandsud-lille.fr",
-   "telephone": "03 20 88 89 90",
-   "emails": [
-    "contact@attacafa.com",
-    "info@leprato.fr",
-    "pthorin@mairie-lille.fr"
-   ],
-   "nb_concerts": 48,
-   "nb_style": 2,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "XXL - Sofiane Chalal",
-     "date": "2027-01-26",
-     "url": "https://openagenda.com/planlibre/events/xxl-sofiane-chalal-4375964"
-    },
-    {
-     "titre": "47TER - LILLE",
-     "date": "2027-05-13",
-     "url": "https://openagenda.com/shotgun/events/47ter-lille"
-    },
-    {
-     "titre": "Hip Hop Games Finale Internationale : Chorégraphie (jour 1)",
-     "date": "2026-12-12",
-     "url": "https://openagenda.com/planlibre/events/hip-hop-games-finale-internationale-choregraphie-jour-1"
-    },
-    {
-     "titre": "Tout petit pixel - Compagnie Sous les étoiles",
-     "date": "2026-12-02",
-     "url": "https://openagenda.com/planlibre/events/tout-petit-pixel-compagnie-minuscule-mecanique-4011070"
-    }
-   ],
-   "pertinence": 3,
-   "score": 45
-  },
-  {
    "id": "2ef8a6ea2067bff4",
    "nom": "Le Black Lab",
    "ville": "Wasquehal",
@@ -1172,6 +1108,47 @@
    "pertinence": 3,
    "score": 45,
    "source": "Heretik Magazine"
+  },
+  {
+   "id": "23c181f522486bcc",
+   "nom": "Le Grand Sud",
+   "ville": "Lille",
+   "adresse": "50 rue de l'Europe, 59800 Lille",
+   "distance": 2,
+   "site": "http://www.grandsud-lille.fr",
+   "telephone": "03 20 88 89 90",
+   "emails": [
+    "contact@attacafa.com",
+    "info@leprato.fr",
+    "pthorin@mairie-lille.fr"
+   ],
+   "nb_concerts": 47,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "XXL - Sofiane Chalal",
+     "date": "2027-01-26",
+     "url": "https://openagenda.com/planlibre/events/xxl-sofiane-chalal-4375964"
+    },
+    {
+     "titre": "47TER - LILLE",
+     "date": "2027-05-13",
+     "url": "https://openagenda.com/shotgun/events/47ter-lille"
+    },
+    {
+     "titre": "Hip Hop Games Finale Internationale : Chorégraphie (jour 1)",
+     "date": "2026-12-12",
+     "url": "https://openagenda.com/planlibre/events/hip-hop-games-finale-internationale-choregraphie-jour-1"
+    },
+    {
+     "titre": "Tout petit pixel - Compagnie Sous les étoiles",
+     "date": "2026-12-02",
+     "url": "https://openagenda.com/planlibre/events/tout-petit-pixel-compagnie-minuscule-mecanique-4011070"
+    }
+   ],
+   "pertinence": 3,
+   "score": 44
   },
   {
    "id": "afe5e775c1b18970",
@@ -1289,43 +1266,6 @@
    "score": 38
   },
   {
-   "id": "25e0b9146082c7e3",
-   "nom": "Espace Flandre",
-   "ville": "Hazebrouck",
-   "adresse": "50.71889925800909, 2.541489484654449",
-   "distance": 38,
-   "site": "https://linktr.ee/organisationmissflandre",
-   "telephone": "07.59.54.38.90",
-   "emails": [],
-   "nb_concerts": 34,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "JUST VOX",
-     "date": "2027-01-23",
-     "url": "https://openagenda.com/ville-dhazebrouck/events/just-vox-7724223"
-    },
-    {
-     "titre": "RAPHAËL",
-     "date": "2027-03-05",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/raphael-4973460"
-    },
-    {
-     "titre": "ARNAUD TSAMERE",
-     "date": "2027-04-07",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/arnaud-tsamere-2839583"
-    },
-    {
-     "titre": "PEACE & LOBE",
-     "date": "2026-12-08",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/peace-and-lobe-7691331"
-    }
-   ],
-   "pertinence": 2,
-   "score": 35
-  },
-  {
    "id": "7147906ddde46bb6",
    "nom": "Maison Folie Moulins",
    "ville": "Lille",
@@ -1363,6 +1303,43 @@
     }
    ],
    "pertinence": 3,
+   "score": 34
+  },
+  {
+   "id": "25e0b9146082c7e3",
+   "nom": "Espace Flandre",
+   "ville": "Hazebrouck",
+   "adresse": "2 Rue du Milieu, 59190 Hazebrouck",
+   "distance": 38,
+   "site": "https://linktr.ee/organisationmissflandre",
+   "telephone": "07.59.54.38.90",
+   "emails": [],
+   "nb_concerts": 33,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "JUST VOX",
+     "date": "2027-01-23",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/just-vox-7724223"
+    },
+    {
+     "titre": "RAPHAËL",
+     "date": "2027-03-05",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/raphael-4973460"
+    },
+    {
+     "titre": "ARNAUD TSAMERE",
+     "date": "2027-04-07",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/arnaud-tsamere-2839583"
+    },
+    {
+     "titre": "PEACE & LOBE",
+     "date": "2026-12-08",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/peace-and-lobe-7691331"
+    }
+   ],
+   "pertinence": 2,
    "score": 34
   },
   {
@@ -1481,6 +1458,44 @@
    ],
    "pertinence": 3,
    "score": 18
+  },
+  {
+   "id": "4734a3c66fdc4824",
+   "nom": "Le Circus",
+   "ville": "Lille",
+   "adresse": "13 Rue Henri Kolb, 59000 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 6,
+   "nb_style": 6,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DETHSCEND + SWAMP EVIL",
+     "date": "2027-01-08",
+     "url": "https://www.heretik-magazine.fr/event-details/dethscend-swamp-evil"
+    },
+    {
+     "titre": "PELMWORK + MiNDGRiEF + DIMM SUNN",
+     "date": "2026-11-06",
+     "url": "https://www.heretik-magazine.fr/event-details/pelmwork-mindgrief-dimm-sunn"
+    },
+    {
+     "titre": "PELMWORK + MiNDGRiEF + DIMM SUNN",
+     "date": "2026-11-06",
+     "url": "https://www.heretik-magazine.fr/event-details/pelmwork-mindgrief-dimm-sunn-1"
+    },
+    {
+     "titre": "CLINTCH + DEADLY SILENT",
+     "date": "2026-10-03",
+     "url": "https://www.heretik-magazine.fr/event-details/clintch-deadly-silent"
+    }
+   ],
+   "pertinence": 3,
+   "score": 18,
+   "source": "Heretik Magazine"
   },
   {
    "id": "40f2570029fca345",
@@ -1671,44 +1686,6 @@
    ],
    "pertinence": 3,
    "score": 15
-  },
-  {
-   "id": "4734a3c66fdc4824",
-   "nom": "Le Circus",
-   "ville": "Lille",
-   "adresse": "13 Rue Henri Kolb, 59000 Lille, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 5,
-   "nb_style": 5,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "DETHSCEND + SWAMP EVIL",
-     "date": "2027-01-08",
-     "url": "https://www.heretik-magazine.fr/event-details/dethscend-swamp-evil"
-    },
-    {
-     "titre": "PELMWORK + MiNDGRiEF + DIMM SUNN",
-     "date": "2026-11-06",
-     "url": "https://www.heretik-magazine.fr/event-details/pelmwork-mindgrief-dimm-sunn"
-    },
-    {
-     "titre": "PELMWORK + MiNDGRiEF + DIMM SUNN",
-     "date": "2026-11-06",
-     "url": "https://www.heretik-magazine.fr/event-details/pelmwork-mindgrief-dimm-sunn-1"
-    },
-    {
-     "titre": "CLINTCH + DEADLY SILENT",
-     "date": "2026-10-03",
-     "url": "https://www.heretik-magazine.fr/event-details/clintch-deadly-silent"
-    }
-   ],
-   "pertinence": 3,
-   "score": 15,
-   "source": "Heretik Magazine"
   },
   {
    "id": "e6d934b7506da130",
@@ -1967,6 +1944,44 @@
      "titre": "MINDGRIEF + TREVOR 404",
      "date": "2026-10-16",
      "url": "https://www.heretik-magazine.fr/event-details/mindgrief-trevor-404"
+    }
+   ],
+   "pertinence": 3,
+   "score": 12,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "43b59935c97b25fe",
+   "nom": "Les 4Écluses",
+   "ville": "Dunkerque",
+   "adresse": "Rue de la Cunette, 59140 Dunkerque, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 4,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NATURE MORTE + MÜRRMÜRR + LIMBES",
+     "date": "2027-01-15",
+     "url": "https://www.heretik-magazine.fr/event-details/nature-morte-murrmurr-limbes"
+    },
+    {
+     "titre": "THE LAST INTERNATIONAL + ONE NIGHT AWAY",
+     "date": "2027-02-27",
+     "url": "https://www.heretik-magazine.fr/event-details/the-last-international-one-night-away"
+    },
+    {
+     "titre": "GET THE SHOT + INSURGENT",
+     "date": "2026-11-02",
+     "url": "https://www.heretik-magazine.fr/event-details/get-the-shot-insurgent"
+    },
+    {
+     "titre": "IMPARFAIT + NATIVE JAMES + DAWN OF LYSSA",
+     "date": "2026-09-26",
+     "url": "https://www.heretik-magazine.fr/event-details/imparfait-native-james-dawn-of-lyssa"
     }
    ],
    "pertinence": 3,
@@ -2347,39 +2362,6 @@
    "score": 9
   },
   {
-   "id": "43b59935c97b25fe",
-   "nom": "Les 4Écluses",
-   "ville": "Dunkerque",
-   "adresse": "Rue de la Cunette, 59140 Dunkerque, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 3,
-   "nb_style": 3,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "NATURE MORTE + MÜRRMÜRR + LIMBES",
-     "date": "2027-01-15",
-     "url": "https://www.heretik-magazine.fr/event-details/nature-morte-murrmurr-limbes"
-    },
-    {
-     "titre": "THE LAST INTERNATIONAL + ONE NIGHT AWAY",
-     "date": "2027-02-27",
-     "url": "https://www.heretik-magazine.fr/event-details/the-last-international-one-night-away"
-    },
-    {
-     "titre": "GET THE SHOT + INSURGENT",
-     "date": "2026-11-02",
-     "url": "https://www.heretik-magazine.fr/event-details/get-the-shot-insurgent"
-    }
-   ],
-   "pertinence": 3,
-   "score": 9,
-   "source": "Heretik Magazine"
-  },
-  {
    "id": "78ea774c81a7dbe4",
    "nom": "Le Poche",
    "ville": "Béthune",
@@ -2472,6 +2454,39 @@
      "titre": "GIMIC + VELUMIUM + SHART DIVISION",
      "date": "2026-11-05",
      "url": "https://www.heretik-magazine.fr/event-details/gimic-velumium-shart-division"
+    }
+   ],
+   "pertinence": 3,
+   "score": 9,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "a12882c09464d3c8",
+   "nom": "Le D.N.D. BAR",
+   "ville": "Dunkerque",
+   "adresse": "3 Pl. Jeanne d'Arc, 59140 Dunkerque, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 3,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "COULD SEED",
+     "date": "2026-11-05",
+     "url": "https://www.heretik-magazine.fr/event-details/could-seed-1"
+    },
+    {
+     "titre": "POHL + OGIVES BIG BAND",
+     "date": "2026-10-16",
+     "url": "https://www.heretik-magazine.fr/event-details/pohl-ogives-big-band"
+    },
+    {
+     "titre": "HIBUSHIBIRE",
+     "date": "2026-09-01",
+     "url": "https://www.heretik-magazine.fr/event-details/hibushibire"
     }
    ],
    "pertinence": 3,
@@ -3142,7 +3157,7 @@
    "emails": [
     "cesec@carvin.fr"
    ],
-   "nb_concerts": 7,
+   "nb_concerts": 6,
    "nb_style": 0,
    "scenes_ouvertes": 0,
    "exemples": [
@@ -3360,34 +3375,6 @@
      "titre": "THE REPLOIDS + FAT PUNK SAUSAGE",
      "date": "2026-09-26",
      "url": "https://www.heretik-magazine.fr/event-details/the-reploids-fat-punk-sausage"
-    }
-   ],
-   "pertinence": 3,
-   "score": 6,
-   "source": "Heretik Magazine"
-  },
-  {
-   "id": "a12882c09464d3c8",
-   "nom": "Le D.N.D. BAR",
-   "ville": "Dunkerque",
-   "adresse": "3 Pl. Jeanne d'Arc, 59140 Dunkerque, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 2,
-   "nb_style": 2,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "COULD SEED",
-     "date": "2026-11-05",
-     "url": "https://www.heretik-magazine.fr/event-details/could-seed-1"
-    },
-    {
-     "titre": "POHL + OGIVES BIG BAND",
-     "date": "2026-10-16",
-     "url": "https://www.heretik-magazine.fr/event-details/pohl-ogives-big-band"
     }
    ],
    "pertinence": 3,
@@ -3817,6 +3804,43 @@
     }
    ],
    "pertinence": 1,
+   "score": 5
+  },
+  {
+   "id": "db8eac87f72539e2",
+   "nom": "A Travers Champs",
+   "ville": "Saint-Augustin",
+   "adresse": "chaussée brunehaut Clarques",
+   "distance": 57,
+   "site": "https://www.facebook.com/atraverschamps62/?locale=fr_FR",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Juke Box - Cie Footsteps",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/juke-box-cie-footsteps"
+    },
+    {
+     "titre": "Fish and chippendales – Cie HP3",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/fish-and-chippendales-cie-hp3"
+    },
+    {
+     "titre": "Le Lieu de Nulle Part – Cie J'ai tué mon bouc",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/le-lieu-de-nulle-part-cie-jai-tue-mon-bouc-3219966"
+    },
+    {
+     "titre": "L'OUÏE PLEURE NIGHT # 19",
+     "date": "2026-07-26",
+     "url": "https://www.heretik-magazine.fr/event-details/louie-pleure-night-19"
+    }
+   ],
+   "pertinence": 3,
    "score": 5
   },
   {
@@ -7077,6 +7101,75 @@
    "source": "Heretik Magazine"
   },
   {
+   "id": "86bf7c3b7a366a3d",
+   "nom": "Le Bouillon",
+   "ville": "Boulogne-Sur-Mer",
+   "adresse": "3 Pl. Godefroy de Bouillon, 62200 Boulogne-sur-Mer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "FO K'ÇA BOUILLE # 3",
+     "date": "2026-08-29",
+     "url": "https://www.heretik-magazine.fr/event-details/fo-kca-bouille-3"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "43bc6770df23ffd0",
+   "nom": "Chez Nous Autres",
+   "ville": "Flines-Lez-Raches",
+   "adresse": "4 Rue du Moulin, 59148 Flines-lez-Raches, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "JET FUEL + TURD",
+     "date": "2026-09-04",
+     "url": "https://www.heretik-magazine.fr/event-details/jet-fuel-turd"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "1b9cff6a545aff2b",
+   "nom": "L'Amul Solo",
+   "ville": "Lille",
+   "adresse": "9 Rue des Arts, 59800 Lille, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NO SLEEP TILL DAWN",
+     "date": "2026-09-05",
+     "url": "https://www.heretik-magazine.fr/event-details/no-sleep-till-dawn-3"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
    "id": "a18b027e40b293d4",
    "nom": "La Verrière",
    "ville": "Lille",
@@ -8490,38 +8583,6 @@
      "titre": "CROISIÈRE : LA ROUTE DU MARAIS MARAÎCHER",
      "date": "2026-09-19",
      "url": "https://openagenda.com/jep-2026-hauts-de-france/events/croisiere-la-route-du-marais-maraicher"
-    }
-   ],
-   "pertinence": 1,
-   "score": 2
-  },
-  {
-   "id": "db8eac87f72539e2",
-   "nom": "A Travers Champs",
-   "ville": "Saint-Augustin",
-   "adresse": "chaussée brunehaut Clarques",
-   "distance": 57,
-   "site": "https://www.facebook.com/atraverschamps62/?locale=fr_FR",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 3,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Juke Box - Cie Footsteps",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/juke-box-cie-footsteps"
-    },
-    {
-     "titre": "Fish and chippendales – Cie HP3",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/fish-and-chippendales-cie-hp3"
-    },
-    {
-     "titre": "Le Lieu de Nulle Part – Cie J'ai tué mon bouc",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/le-lieu-de-nulle-part-cie-jai-tue-mon-bouc-3219966"
     }
    ],
    "pertinence": 1,
