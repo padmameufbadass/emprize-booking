@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-16T00:32:50+00:00",
+ "genere_le": "2026-12-16T15:29:39+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 5,
+   "nb": 6,
    "detail": "20 recherches"
   },
   {
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 5,
-   "detail": "3810 événements lus, 200 lieux dont 50 avec e-mail (1 sites consultés) · Heretik Magazine : 88 salle(s) ajoutée(s)"
+   "detail": "3810 événements lus, 200 lieux dont 50 avec e-mail (0 sites consultés) · Heretik Magazine : 88 salle(s) ajoutée(s)"
   }
  ],
  "zone": {
@@ -207,6 +207,29 @@
    "portee": "zone",
    "id": "62c90757b73e2593",
    "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Hazebrouck",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5",
+   "source": "Actualités · Nord Littoral",
+   "resume": "Publié le 16/10/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-10-16",
+   "portee": "zone",
+   "id": "8de5c7c50d1d0f4d",
+   "premiere_vue": "2026-12-16"
   },
   {
    "titre": "Les Zicophonies recherchent les futurs talents musicaux des Hauts-de-France",
@@ -5413,12 +5436,12 @@
     {
      "titre": "Hamed Abdalla, signes d'Égypte",
      "date": "2026-05-23",
-     "url": "https://openagenda.com/agenda-monumentaire/events/hamed-abdalla-signes-degypte-8194468"
+     "url": "https://openagenda.com/ndm-2026-hauts-de-france/events/hamed-abdalla-signes-degypte-8194468"
     },
     {
      "titre": "Déambulations musicales | Ensemble Ziyara",
      "date": "2026-05-23",
-     "url": "https://openagenda.com/agenda-monumentaire/events/deambulations-musicales-or-ensemble-ziyara"
+     "url": "https://openagenda.com/ndm-2026-hauts-de-france/events/deambulations-musicales-or-ensemble-ziyara"
     }
    ],
    "pertinence": 1,

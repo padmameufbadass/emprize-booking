@@ -1,5 +1,5 @@
 # Veille Emprize — 16/12/2026
 
 ## ✨ Nouveautés
-- Les Zicophonies recherchent les futurs talents musicaux des Hauts-de-France · Hauts-de-France
-  https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUhITWJ1ODA5cVQtUl9NUmxUTTc4dnJ2TnNadGxVUVV1cDJPRHFlSHg1bjVBakJXeTVBS3JUUkdZY0w0b3YxVnpLckdubk8tZ21HTkxSOHBvNGFiTGJYdEdLeHkyOUpBb2M3QUZXR0g5U2FjZFlWMFpjTHpoU0RSQk5mT2FzQlB4U2c1N0l0QjJLNGxvVnZ3Xy1VY21yMFJqNl9r?oc=5
+- Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre · Hazebrouck
+  https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5
