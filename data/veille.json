@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T21:10:52+00:00",
+ "genere_le": "2026-12-16T00:32:50+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 4,
+   "nb": 5,
    "detail": "20 recherches"
   },
   {
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 5,
-   "detail": "3799 événements lus, 200 lieux dont 49 avec e-mail (0 sites consultés) · Heretik Magazine : 88 salle(s) ajoutée(s)"
+   "detail": "3810 événements lus, 200 lieux dont 50 avec e-mail (1 sites consultés) · Heretik Magazine : 88 salle(s) ajoutée(s)"
   }
  ],
  "zone": {
@@ -207,6 +207,29 @@
    "portee": "zone",
    "id": "62c90757b73e2593",
    "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Les Zicophonies recherchent les futurs talents musicaux des Hauts-de-France",
+   "type": "concert",
+   "lieu": "",
+   "ville": "Hauts-de-France",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUhITWJ1ODA5cVQtUl9NUmxUTTc4dnJ2TnNadGxVUVV1cDJPRHFlSHg1bjVBakJXeTVBS3JUUkdZY0w0b3YxVnpLckdubk8tZ21HTkxSOHBvNGFiTGJYdEdLeHkyOUpBb2M3QUZXR0g5U2FjZFlWMFpjTHpoU0RSQk5mT2FzQlB4U2c1N0l0QjJLNGxvVnZ3Xy1VY21yMFJqNl9r?oc=5",
+   "source": "Actualités · EVASION",
+   "resume": "Publié le 11/12/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-12-11",
+   "portee": "zone",
+   "id": "61857f889af847f0",
+   "premiere_vue": "2026-12-16"
   },
   {
    "titre": "Scène ouverte et visites nocturnes au LaM de Villeneuve-d'Ascq ce mercredi : voici le programme",
@@ -667,7 +690,7 @@
    "site": "https://shorturl.at/8az55",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 114,
+   "nb_concerts": 113,
    "nb_style": 25,
    "scenes_ouvertes": 4,
    "exemples": [
@@ -693,7 +716,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 187
+   "score": 186
   },
   {
    "id": "2ef90535260b533e",
@@ -2100,6 +2123,47 @@
    ],
    "pertinence": 2,
    "score": 11
+  },
+  {
+   "id": "ea6bf532db75a88b",
+   "nom": "Musée de la Vie Rurale à Steenwerck",
+   "ville": "Steenwerck",
+   "adresse": "49 rue du musée 59181 Steenwerck",
+   "distance": 22,
+   "site": "http://www.musee-steenwerck.com",
+   "telephone": "03 28 50 33 80",
+   "emails": [
+    "contact@musee-steenwerck.com",
+    "musee.steenwerck@wanadoo.fr"
+   ],
+   "nb_concerts": 12,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Concert de la galette | Ecume",
+     "date": "2027-01-03",
+     "url": "https://openagenda.com/museedelavieruralesteenwerck/events/concert-de-la-galette-or-ecume"
+    },
+    {
+     "titre": "Concert | Les Marietta : chansons d'archives en hommage à Marguerite Yourcenar",
+     "date": "2027-01-17",
+     "url": "https://openagenda.com/museedelavieruralesteenwerck/events/concert-or-les-marietta-chansons-darchives-en-hommage-a-marguerite-yourcenar"
+    },
+    {
+     "titre": "Concert | Fanette et Manue, \"On t'a pas t'a pas tout dit...\"",
+     "date": "2027-02-14",
+     "url": "https://openagenda.com/museedelavieruralesteenwerck/events/concert-or-fanette-et-manue-on-ta-pas-ta-pas-tout-dit"
+    },
+    {
+     "titre": "Claire & Lio",
+     "date": "2026-11-28",
+     "url": "https://openagenda.com/museedelavieruralesteenwerck/events/claire-and-lio"
+    }
+   ],
+   "pertinence": 2,
+   "score": 11,
+   "emails_du_site": true
   },
   {
    "id": "78b2a89f4985a9de",
@@ -4251,6 +4315,43 @@
    "score": 4
   },
   {
+   "id": "95926792b53b4449",
+   "nom": "Festi'val",
+   "ville": "Quesnoy sur Deule",
+   "adresse": "Rue de Lille 59890 Quesnoy sur Deule",
+   "distance": 9,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Don du sang — Festi'val, Quesnoy sur Deule",
+     "date": "2027-01-09",
+     "url": "https://openagenda.com/collectes-de-don-du-sang/events/don-du-sang-festival-quesnoy-sur-deule-9140762"
+    },
+    {
+     "titre": "Don du sang — Festi'val, Quesnoy sur Deule",
+     "date": "2027-03-06",
+     "url": "https://openagenda.com/collectes-de-don-du-sang/events/don-du-sang-festival-quesnoy-sur-deule-9456404"
+    },
+    {
+     "titre": "Don du sang — Festi'val, Quesnoy sur Deule",
+     "date": "2026-11-14",
+     "url": "https://openagenda.com/collectes-de-don-du-sang/events/don-du-sang-festival-quesnoy-sur-deule-9607045"
+    },
+    {
+     "titre": "Don du sang — Festi'val, Quesnoy sur Deule",
+     "date": "2026-09-12",
+     "url": "https://openagenda.com/collectes-de-don-du-sang/events/don-du-sang-festival-quesnoy-sur-deule"
+    }
+   ],
+   "pertinence": 1,
+   "score": 4
+  },
+  {
    "id": "37c378a79ac91d44",
    "nom": "Le Fresnoy, Studio National des Arts Contemporains",
    "ville": "Tourcoing",
@@ -5312,12 +5413,12 @@
     {
      "titre": "Hamed Abdalla, signes d'Égypte",
      "date": "2026-05-23",
-     "url": "https://openagenda.com/ndm-2026-hauts-de-france/events/hamed-abdalla-signes-degypte-8194468"
+     "url": "https://openagenda.com/agenda-monumentaire/events/hamed-abdalla-signes-degypte-8194468"
     },
     {
      "titre": "Déambulations musicales | Ensemble Ziyara",
      "date": "2026-05-23",
-     "url": "https://openagenda.com/ndm-2026-hauts-de-france/events/deambulations-musicales-or-ensemble-ziyara"
+     "url": "https://openagenda.com/agenda-monumentaire/events/deambulations-musicales-or-ensemble-ziyara"
     }
    ],
    "pertinence": 1,
@@ -8959,50 +9060,6 @@
      "titre": "Rêves Partis",
      "date": "2026-06-02",
      "url": "https://openagenda.com/planlibre/events/reves-partis-5021733"
-    }
-   ],
-   "pertinence": 1,
-   "score": 1
-  },
-  {
-   "id": "94d0d557c9800856",
-   "nom": "Quartier Lille-Moulins",
-   "ville": "Lille",
-   "adresse": "11 Rue Montesquieu 59000 Lille",
-   "distance": 1,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Ça brasse à Moulins !",
-     "date": "2026-06-07",
-     "url": "https://openagenda.com/rdvj-2026-hauts-de-france/events/ca-brasse-a-moulins"
-    }
-   ],
-   "pertinence": 1,
-   "score": 1
-  },
-  {
-   "id": "efa86d810915f734",
-   "nom": "Centre Westfield Euralille",
-   "ville": "Lille",
-   "adresse": "Euralille, lille",
-   "distance": 1,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "L'IA avec NOUS - Anne Horel",
-     "date": "2026-06-11",
-     "url": "https://openagenda.com/planlibre/events/lia-avec-nous-anne-horel"
     }
    ],
    "pertinence": 1,
