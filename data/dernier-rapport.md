@@ -1,5 +1,15 @@
-# Veille Emprize — 16/12/2026
+# Veille Emprize — 17/12/2026
 
 ## ✨ Nouveautés
-- Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre · Hazebrouck
-  https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5
+- Guillux - Jamais Moi · LILLE · date 30/12/2026
+  https://www.awin1.com/pclick.php?p=45072370318&a=3182678&m=12494
+- Jam Session · Lille · date 20/01/2027
+  https://openagenda.com/planlibre/events/jam-session-9457522
+- Festival Lillarious · LILLE · date 29/01/2027
+  https://www.awin1.com/pclick.php?p=45962756421&a=3182678&m=12494
+- Pierre-Antoine Damecour - Jamais Trop Tard · LILLE · date 29/01/2027
+  https://www.awin1.com/pclick.php?p=44983560624&a=3182678&m=12494
+- Festival Lillarious · LILLE · date 30/01/2027
+  https://www.awin1.com/pclick.php?p=45962756423&a=3182678&m=12494
+- Les Femmes ont Toujours Raison, Les Hommes N'ont Jamais Tort !, Tournée · LONGUENESSE · date 05/02/2027
+  https://www.awin1.com/pclick.php?p=43597683312&a=3182678&m=12494
