@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17T11:04:24+00:00",
+ "genere_le": "2026-12-18T10:39:39+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 4,
+   "nb": 6,
    "detail": "20 recherches"
   },
   {
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 7,
-   "detail": "4000 événements lus, 200 lieux dont 65 avec e-mail (1 sites consultés) · Heretik Magazine : 88 salle(s) ajoutée(s)"
+   "detail": "4000 événements lus, 200 lieux dont 65 avec e-mail (0 sites consultés) · Heretik Magazine : 87 salle(s) ajoutée(s)"
   }
  ],
  "zone": {
@@ -258,6 +258,52 @@
    "portee": "zone",
    "id": "62c90757b73e2593",
    "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "Programme du Salon du Tatouage de Lille 2027 : concours, concerts et spectacles à Lille",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Lille",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFqci0yVEdZUmVuNV9yWU1QMDdmcndDdlZnUndUZHNXM25sdzNBMmNLX0puemVRbGlVTHI1T3E1azBCTUs0MzVzWTN4V2tKRjJmU2stTXVSdUpWTmhzX1Q1TVdtNW1hZTlVeUtlYkJ4RnJYcTV2QzZPbF91TU5xQllnLWZTcVI3ZWRFNFc3WGR2RTFjRlpoQ1psQ2U0Rnc4cmRJX2U2UTlrdU1sYTc5ZlJuV1dfSnFwemIzM3k4TmdZUQ?oc=5",
+   "source": "Actualités · jds.fr",
+   "resume": "Publié le 17/12/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-12-17",
+   "portee": "zone",
+   "id": "dc20e9c710a7db36",
+   "premiere_vue": "2026-12-18"
+  },
+  {
+   "titre": "Sainte-Luce-sur-Loire lance l'appel à candidatures pour la Fête de la musique 2027",
+   "type": "appel",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGRBT282bFlVamF5OU9KLUpFWGFMdUtHVmxJSlNyQ0hBOTJQV3d0TVhGaXBqZkhINURxY19XVDhyN0M5c1JidzllbmZDdkZPaDRQZmZNZzBTRmlCa0EyU29LOXFuT1JFVndBVUxZRHlGR2FYRGVRS0c5ZnVkaC1JZkFUMnB3YTh0UUEyLTBibUI1R2Mxbklkck1nS2NaU2M5M3hfRnB0bzY2Nlg1SEZkUFpB?oc=5",
+   "source": "Actualités · Foro3D",
+   "resume": "Publié le 17/12/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-12-17",
+   "portee": "France",
+   "id": "b365db18e355d908",
+   "premiere_vue": "2026-12-18"
   },
   {
    "titre": "Scène ouverte et visites nocturnes au LaM de Villeneuve-d'Ascq ce mercredi : voici le programme",
@@ -718,7 +764,7 @@
    "site": "https://shorturl.at/8az55",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 115,
+   "nb_concerts": 114,
    "nb_style": 26,
    "scenes_ouvertes": 4,
    "exemples": [
@@ -744,7 +790,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 191
+   "score": 190
   },
   {
    "id": "2ef90535260b533e",
@@ -866,15 +912,10 @@
    "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/62940",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 86,
-   "nb_style": 7,
+   "nb_concerts": 87,
+   "nb_style": 8,
    "scenes_ouvertes": 0,
    "exemples": [
-    {
-     "titre": "JEANNE",
-     "date": "2026-12-17",
-     "url": "https://openagenda.com/seeticket/events/jeanne-1744013"
-    },
     {
      "titre": "SECRET(S) MEDICAL",
      "date": "2027-01-16",
@@ -886,13 +927,18 @@
      "url": "https://openagenda.com/fnac-spectacles/events/jojo-bernard-tout-le-monde-il-est-beauf-tournee-7367526"
     },
     {
-     "titre": "Joyce Jonathan",
-     "date": "2026-12-15",
-     "url": "https://openagenda.com/fnac-spectacles/events/joyce-jonathan-4031237"
+     "titre": "ADÈLE CASTILLON - LE SPLENDID - LILLE",
+     "date": "2027-01-21",
+     "url": "https://openagenda.com/shotgun/events/adele-castillon-le-splendid-lille"
+    },
+    {
+     "titre": "JEANNE",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/seeticket/events/jeanne-1744013"
     }
    ],
    "pertinence": 3,
-   "score": 103
+   "score": 107
   },
   {
    "id": "df8360a11b76b9b3",
@@ -980,7 +1026,7 @@
    "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/63435",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 41,
+   "nb_concerts": 42,
    "nb_style": 16,
    "scenes_ouvertes": 0,
    "exemples": [
@@ -1006,7 +1052,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 76
+   "score": 77
   },
   {
    "id": "994fbafa5b9b26d8",
@@ -1471,6 +1517,46 @@
    "emails_du_site": true
   },
   {
+   "id": "5cbf511c1cf81529",
+   "nom": "Le Spotlight",
+   "ville": "LILLE",
+   "adresse": "100, rue Léon Gambetta, 59000, LILLE",
+   "distance": 0,
+   "site": "https://www.awin1.com/pclick.php?p=43465687549&a=3182678&m=12494",
+   "telephone": "",
+   "emails": [
+    "us-agencynb@awin.com"
+   ],
+   "nb_concerts": 17,
+   "nb_style": 0,
+   "scenes_ouvertes": 1,
+   "exemples": [
+    {
+     "titre": "Guillux - Jamais Moi",
+     "date": "2026-12-30",
+     "url": "https://openagenda.com/fnac-spectacles/events/guillux-jamais-moi-8587311"
+    },
+    {
+     "titre": "Stéphanie Machart - Entre-Deux ( Tournée )",
+     "date": "2027-01-02",
+     "url": "https://openagenda.com/fnac-spectacles/events/stephanie-machart-entre-deux-tournee"
+    },
+    {
+     "titre": "Dena - Las Vegas, Tournée",
+     "date": "2027-01-15",
+     "url": "https://openagenda.com/fnac-spectacles/events/dena-las-vegas-tournee"
+    },
+    {
+     "titre": "Sarah-Anna - Salé - Tournée",
+     "date": "2026-12-16",
+     "url": "https://openagenda.com/fnac-spectacles/events/sarah-anna-sale-tournee-520573"
+    }
+   ],
+   "pertinence": 3,
+   "score": 19,
+   "emails_du_site": true
+  },
+  {
    "id": "0cd8983a5ce0a24e",
    "nom": "The Black Lab",
    "ville": "WASQUEHAL",
@@ -1503,46 +1589,6 @@
    ],
    "pertinence": 3,
    "score": 19,
-   "emails_du_site": true
-  },
-  {
-   "id": "5cbf511c1cf81529",
-   "nom": "Le Spotlight",
-   "ville": "LILLE",
-   "adresse": "100, rue Léon Gambetta, 59000, LILLE",
-   "distance": 0,
-   "site": "https://www.awin1.com/pclick.php?p=43465687549&a=3182678&m=12494",
-   "telephone": "",
-   "emails": [
-    "us-agencynb@awin.com"
-   ],
-   "nb_concerts": 16,
-   "nb_style": 0,
-   "scenes_ouvertes": 1,
-   "exemples": [
-    {
-     "titre": "Guillux - Jamais Moi",
-     "date": "2026-12-30",
-     "url": "https://openagenda.com/fnac-spectacles/events/guillux-jamais-moi-8587311"
-    },
-    {
-     "titre": "Stéphanie Machart - Entre-Deux ( Tournée )",
-     "date": "2027-01-02",
-     "url": "https://openagenda.com/fnac-spectacles/events/stephanie-machart-entre-deux-tournee"
-    },
-    {
-     "titre": "Dena - Las Vegas, Tournée",
-     "date": "2027-01-15",
-     "url": "https://openagenda.com/fnac-spectacles/events/dena-las-vegas-tournee"
-    },
-    {
-     "titre": "Sarah-Anna - Salé - Tournée",
-     "date": "2026-12-16",
-     "url": "https://openagenda.com/fnac-spectacles/events/sarah-anna-sale-tournee-520573"
-    }
-   ],
-   "pertinence": 3,
-   "score": 18,
    "emails_du_site": true
   },
   {
@@ -2266,6 +2312,43 @@
    "source": "Heretik Magazine"
   },
   {
+   "id": "bc0ec62e4f372b95",
+   "nom": "Le Zéphyr",
+   "ville": "Hem",
+   "adresse": "Rue du Tilleul 59510 HEM",
+   "distance": 10,
+   "site": "",
+   "telephone": "03 76 01 02 00",
+   "emails": [],
+   "nb_concerts": 9,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "The 3eatles",
+     "date": "2027-01-16",
+     "url": "https://openagenda.com/le-zephyr/events/the-3eatles"
+    },
+    {
+     "titre": "Garou",
+     "date": "2027-01-23",
+     "url": "https://openagenda.com/le-zephyr/events/garou-5562086"
+    },
+    {
+     "titre": "Eloïz",
+     "date": "2027-03-12",
+     "url": "https://openagenda.com/le-zephyr/events/eloiz-4952960"
+    },
+    {
+     "titre": "Orchestre National de Lille",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/le-zephyr/events/orchestre-national-de-lille-8444898"
+    }
+   ],
+   "pertinence": 2,
+   "score": 11
+  },
+  {
    "id": "ea6bf532db75a88b",
    "nom": "Musée de la Vie Rurale à Steenwerck",
    "ville": "Steenwerck",
@@ -2322,11 +2405,6 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Véronic Dicaire - Enchantée ! - Tournée",
-     "date": "2026-12-17",
-     "url": "https://openagenda.com/fnac-spectacles/events/veronic-dicaire-enchantee-tournee-7951876"
-    },
-    {
      "titre": "Goldmen Concert 100% Goldman - De Goldman à Fredericks Goldman Jones - Tournée",
      "date": "2027-01-23",
      "url": "https://openagenda.com/fnac-spectacles/events/goldmen-concert-100percent-goldman-de-goldman-a-fredericks-goldman-jones-tournee-8317766"
@@ -2337,9 +2415,14 @@
      "url": "https://openagenda.com/fnac-spectacles/events/christophe-mae-tournee-9093889"
     },
     {
-     "titre": "Les Années 80 - La Tournée",
-     "date": "2026-12-12",
-     "url": "https://openagenda.com/fnac-spectacles/events/les-annees-80-la-tournee-8489154"
+     "titre": "Ninho - Quattro Tour",
+     "date": "2027-01-30",
+     "url": "https://openagenda.com/fnac-spectacles/events/ninho-quattro-tour-6101144"
+    },
+    {
+     "titre": "Véronic Dicaire - Enchantée ! - Tournée",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/fnac-spectacles/events/veronic-dicaire-enchantee-tournee-7951876"
     }
    ],
    "pertinence": 2,
@@ -2420,43 +2503,6 @@
     }
    ],
    "pertinence": 3,
-   "score": 10
-  },
-  {
-   "id": "bc0ec62e4f372b95",
-   "nom": "Le Zéphyr",
-   "ville": "Hem",
-   "adresse": "Rue du Tilleul 59510 HEM",
-   "distance": 10,
-   "site": "",
-   "telephone": "03 76 01 02 00",
-   "emails": [],
-   "nb_concerts": 8,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Orchestre National de Lille",
-     "date": "2026-12-17",
-     "url": "https://openagenda.com/le-zephyr/events/orchestre-national-de-lille-8444898"
-    },
-    {
-     "titre": "The 3eatles",
-     "date": "2027-01-16",
-     "url": "https://openagenda.com/le-zephyr/events/the-3eatles"
-    },
-    {
-     "titre": "Garou",
-     "date": "2027-01-23",
-     "url": "https://openagenda.com/le-zephyr/events/garou-5562086"
-    },
-    {
-     "titre": "Archimède",
-     "date": "2026-12-05",
-     "url": "https://openagenda.com/le-zephyr/events/archimede-695021"
-    }
-   ],
-   "pertinence": 2,
    "score": 10
   },
   {
@@ -3379,14 +3425,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Hiba Tawaji invite Ibrahim Maalouf",
-     "date": "2026-12-17",
-     "url": "https://openagenda.com/planlibre/events/hiba-tawaji-invite-ibrahim-maalouf"
-    },
-    {
      "titre": "Chilly Gonzales et La Rumeur",
      "date": "2027-01-21",
      "url": "https://openagenda.com/planlibre/events/chilly-gonzales-et-la-rumeur"
+    },
+    {
+     "titre": "Hiba Tawaji invite Ibrahim Maalouf",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/planlibre/events/hiba-tawaji-invite-ibrahim-maalouf"
     },
     {
      "titre": "Laurent Voulzy",
@@ -4219,6 +4265,43 @@
     }
    ],
    "pertinence": 1,
+   "score": 5
+  },
+  {
+   "id": "db8eac87f72539e2",
+   "nom": "A Travers Champs",
+   "ville": "Saint-Augustin",
+   "adresse": "chaussée brunehaut Clarques",
+   "distance": 57,
+   "site": "https://www.facebook.com/atraverschamps62/?locale=fr_FR",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Juke Box - Cie Footsteps",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/juke-box-cie-footsteps"
+    },
+    {
+     "titre": "Fish and chippendales – Cie HP3",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/fish-and-chippendales-cie-hp3"
+    },
+    {
+     "titre": "Le Lieu de Nulle Part – Cie J'ai tué mon bouc",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jardins-en-scenes-2026/events/le-lieu-de-nulle-part-cie-jai-tue-mon-bouc-3219966"
+    },
+    {
+     "titre": "L'OUÏE PLEURE NIGHT # 19",
+     "date": "2026-07-26",
+     "url": "https://www.heretik-magazine.fr/event-details/louie-pleure-night-19"
+    }
+   ],
+   "pertinence": 3,
    "score": 5
   },
   {
@@ -5055,28 +5138,6 @@
    "score": 4
   },
   {
-   "id": "3e8175546e3772a9",
-   "nom": "Agence LE QUESNOY",
-   "ville": "Le Quesnoy",
-   "adresse": "59530 Le Quesnoy",
-   "distance": 58,
-   "site": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/evenement/546082",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "VFC DIRECT METAL",
-     "date": "2025-12-17",
-     "url": "https://openagenda.com/francetravail/events/vfc-direct-metal"
-    }
-   ],
-   "pertinence": 2,
-   "score": 4
-  },
-  {
    "id": "ceb0284806bb636f",
    "nom": "Chapelle des Jésuites",
    "ville": "Saint-Omer",
@@ -5511,11 +5572,6 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Hiba Tawaji Invite Ibrahim Maalouf - Tournée",
-     "date": "2026-12-17",
-     "url": "https://openagenda.com/fnac-spectacles/events/hiba-tawaji-invite-ibrahim-maalouf-tournee-8782729"
-    },
-    {
      "titre": "Le Fridge Barrière Comedy Club - Casino Barrière, Lille",
      "date": "2027-01-31",
      "url": "https://openagenda.com/fnac-spectacles/events/le-fridge-barriere-comedy-club-casino-barriere-lille"
@@ -5524,6 +5580,16 @@
      "titre": "Zaho - La Tournée",
      "date": "2027-02-04",
      "url": "https://openagenda.com/fnac-spectacles/events/zaho-la-tournee-2208880"
+    },
+    {
+     "titre": "Clément Blouin - Magicien C'est Pas un Métier - Tournée",
+     "date": "2027-02-25",
+     "url": "https://openagenda.com/fnac-spectacles/events/clement-blouin-magicien-cest-pas-un-metier-tournee-1709515"
+    },
+    {
+     "titre": "Hiba Tawaji Invite Ibrahim Maalouf - Tournée",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/fnac-spectacles/events/hiba-tawaji-invite-ibrahim-maalouf-tournee-8782729"
     }
    ],
    "pertinence": 1,
@@ -5701,7 +5767,7 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Épopée – Ensemble Némésis et Akram Ben Romdhane",
+     "titre": "Épopée, un voyage musical aux mille sonorités",
      "date": "2027-02-05",
      "url": "https://openagenda.com/espace-rose-des-vents/events/epopee-ensemble-nemesis-et-akram-ben-romdhane"
     },
@@ -7710,29 +7776,6 @@
    "source": "Heretik Magazine"
   },
   {
-   "id": "db8eac87f72539e2",
-   "nom": "A Travers Champs",
-   "ville": "Saint-Augustin",
-   "adresse": "1 VC Ham. de Saint-Jean, 62129 Saint-Augustin, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "L'OUÏE PLEURE NIGHT # 19",
-     "date": "2026-07-26",
-     "url": "https://www.heretik-magazine.fr/event-details/louie-pleure-night-19"
-    }
-   ],
-   "pertinence": 3,
-   "score": 3,
-   "source": "Heretik Magazine"
-  },
-  {
    "id": "1b9cff6a545aff2b",
    "nom": "L'Amul Solo",
    "ville": "Lille",
@@ -7806,33 +7849,6 @@
      "titre": "Cool Chic Club",
      "date": "2027-02-19",
      "url": "https://openagenda.com/region-hauts-de-france/events/cool-chic-club-8587035"
-    }
-   ],
-   "pertinence": 1,
-   "score": 2
-  },
-  {
-   "id": "2151893d52c73d3c",
-   "nom": "Ilot Comtesse",
-   "ville": "Lille",
-   "adresse": "rue de la monnaie lille",
-   "distance": 1,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 2,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "La Mif x Party Remise",
-     "date": "2026-06-21",
-     "url": "https://openagenda.com/fetedelamusique2026/events/la-mif-x-party-remise"
-    },
-    {
-     "titre": "Concert de Cuivres",
-     "date": "2025-12-17",
-     "url": "https://openagenda.com/planlibre/events/concert-de-cuivres-7603584"
     }
    ],
    "pertinence": 1,
@@ -8480,33 +8496,6 @@
    "score": 2
   },
   {
-   "id": "8c79f5299ebe39a4",
-   "nom": "École municipale de Musique et de Danse",
-   "ville": "Villeneuve-d'Ascq",
-   "adresse": "94 rue corneille villeneuve d'ascq",
-   "distance": 6,
-   "site": "https://www.villeneuvedascq.fr/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq",
-   "telephone": "03 20 59 36 38",
-   "emails": [],
-   "nb_concerts": 2,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Concert des éveils",
-     "date": "2026-06-13",
-     "url": "https://openagenda.com/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq/events/concert-des-eveils-7962755"
-    },
-    {
-     "titre": "Concert de fêtes de fin d'année",
-     "date": "2025-12-17",
-     "url": "https://openagenda.com/ecole-municipale-de-musique-et-de-danse-de-villeneuve-dascq/events/concert-de-fetes-de-fin-dannee"
-    }
-   ],
-   "pertinence": 1,
-   "score": 2
-  },
-  {
    "id": "5539bba89dd3c544",
    "nom": "Place Alain Pluss",
    "ville": "Wattignies",
@@ -9049,14 +9038,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "VÉRONIC DICAIRE",
-     "date": "2026-12-17",
-     "url": "https://openagenda.com/seeticket/events/veronic-dicaire-6956678"
-    },
-    {
      "titre": "STAR ACADEMY TOUR 2027",
      "date": "2027-03-06",
      "url": "https://openagenda.com/seeticket/events/star-academy-tour-2027-673283"
+    },
+    {
+     "titre": "VÉRONIC DICAIRE",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/seeticket/events/veronic-dicaire-6956678"
     }
    ],
    "pertinence": 1,
@@ -9226,6 +9215,60 @@
      "titre": "Rencontres Musicales de Cambrai",
      "date": "2026-05-23",
      "url": "https://openagenda.com/festivals-dete/events/rencontres-musicales-de-cambrai"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "b77a4d1ca45d5ec4",
+   "nom": "Ô Marais by ISNOR",
+   "ville": "Clairmarais",
+   "adresse": "3 rue du marais 62500 Clairmarais",
+   "distance": 56,
+   "site": "https://www.isnor.fr/",
+   "telephone": "0321391515",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "CROISIÈRE : MARAIS & RÉSERVE",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/croisiere-marais-and-reserve"
+    },
+    {
+     "titre": "CROISIÈRE : LA ROUTE DU MARAIS MARAÎCHER",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/croisiere-la-route-du-marais-maraicher"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "3a2e54b7d6467566",
+   "nom": "Le LAAC",
+   "ville": "Dunkerque",
+   "adresse": "302 Avenue des Bordées, 59140 Dunkerque, France",
+   "distance": 66,
+   "site": "https://www.musees-dunkerque.eu/laac/histoire-du-laac",
+   "telephone": "0328295600",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Alfred Manessier, peindre la lumière",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/alfred-manessier-peindre-la-lumiere"
+    },
+    {
+     "titre": "Concert Alfred Manessier, Peindre la lumière.",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/concert-alfred-manessier-peindre-la-lumiere"
     }
    ],
    "pertinence": 1,

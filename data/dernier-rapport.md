@@ -1,15 +1,7 @@
-# Veille Emprize — 17/12/2026
+# Veille Emprize — 18/12/2026
 
 ## ✨ Nouveautés
-- Guillux - Jamais Moi · LILLE · date 30/12/2026
-  https://www.awin1.com/pclick.php?p=45072370318&a=3182678&m=12494
-- Jam Session · Lille · date 20/01/2027
-  https://openagenda.com/planlibre/events/jam-session-9457522
-- Festival Lillarious · LILLE · date 29/01/2027
-  https://www.awin1.com/pclick.php?p=45962756421&a=3182678&m=12494
-- Pierre-Antoine Damecour - Jamais Trop Tard · LILLE · date 29/01/2027
-  https://www.awin1.com/pclick.php?p=44983560624&a=3182678&m=12494
-- Festival Lillarious · LILLE · date 30/01/2027
-  https://www.awin1.com/pclick.php?p=45962756423&a=3182678&m=12494
-- Les Femmes ont Toujours Raison, Les Hommes N'ont Jamais Tort !, Tournée · LONGUENESSE · date 05/02/2027
-  https://www.awin1.com/pclick.php?p=43597683312&a=3182678&m=12494
+- Programme du Salon du Tatouage de Lille 2027 : concours, concerts et spectacles à Lille · Lille
+  https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFqci0yVEdZUmVuNV9yWU1QMDdmcndDdlZnUndUZHNXM25sdzNBMmNLX0puemVRbGlVTHI1T3E1azBCTUs0MzVzWTN4V2tKRjJmU2stTXVSdUpWTmhzX1Q1TVdtNW1hZTlVeUtlYkJ4RnJYcTV2QzZPbF91TU5xQllnLWZTcVI3ZWRFNFc3WGR2RTFjRlpoQ1psQ2U0Rnc4cmRJX2U2UTlrdU1sYTc5ZlJuV1dfSnFwemIzM3k4TmdZUQ?oc=5
+- Sainte-Luce-sur-Loire lance l'appel à candidatures pour la Fête de la musique 2027
+  https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGRBT282bFlVamF5OU9KLUpFWGFMdUtHVmxJSlNyQ0hBOTJQV3d0TVhGaXBqZkhINURxY19XVDhyN0M5c1JidzllbmZDdkZPaDRQZmZNZzBTRmlCa0EyU29LOXFuT1JFVndBVUxZRHlGR2FYRGVRS0c5ZnVkaC1JZkFUMnB3YTh0UUEyLTBibUI1R2Mxbklkck1nS2NaU2M5M3hfRnB0bzY2Nlg1SEZkUFpB?oc=5
