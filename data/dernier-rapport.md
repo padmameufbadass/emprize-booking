@@ -1,7 +1,5 @@
-# Veille Emprize — 18/12/2026
+# Veille Emprize — 19/12/2026
 
 ## ✨ Nouveautés
-- Programme du Salon du Tatouage de Lille 2027 : concours, concerts et spectacles à Lille · Lille
-  https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFqci0yVEdZUmVuNV9yWU1QMDdmcndDdlZnUndUZHNXM25sdzNBMmNLX0puemVRbGlVTHI1T3E1azBCTUs0MzVzWTN4V2tKRjJmU2stTXVSdUpWTmhzX1Q1TVdtNW1hZTlVeUtlYkJ4RnJYcTV2QzZPbF91TU5xQllnLWZTcVI3ZWRFNFc3WGR2RTFjRlpoQ1psQ2U0Rnc4cmRJX2U2UTlrdU1sYTc5ZlJuV1dfSnFwemIzM3k4TmdZUQ?oc=5
-- Sainte-Luce-sur-Loire lance l'appel à candidatures pour la Fête de la musique 2027
-  https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGRBT282bFlVamF5OU9KLUpFWGFMdUtHVmxJSlNyQ0hBOTJQV3d0TVhGaXBqZkhINURxY19XVDhyN0M5c1JidzllbmZDdkZPaDRQZmZNZzBTRmlCa0EyU29LOXFuT1JFVndBVUxZRHlGR2FYRGVRS0c5ZnVkaC1JZkFUMnB3YTh0UUEyLTBibUI1R2Mxbklkck1nS2NaU2M5M3hfRnB0bzY2Nlg1SEZkUFpB?oc=5
+- Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre · Hazebrouck
+  https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T10:39:39+00:00",
+ "genere_le": "2026-12-19T10:10:20+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 7,
-   "detail": "4000 événements lus, 200 lieux dont 65 avec e-mail (0 sites consultés) · Heretik Magazine : 87 salle(s) ajoutée(s)"
+   "detail": "4000 événements lus, 200 lieux dont 66 avec e-mail (0 sites consultés) · Heretik Magazine : 87 salle(s) ajoutée(s)"
   }
  ],
  "zone": {
@@ -260,10 +260,10 @@
    "premiere_vue": "2026-12-13"
   },
   {
-   "titre": "Programme du Salon du Tatouage de Lille 2027 : concours, concerts et spectacles à Lille",
+   "titre": "Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre",
    "type": "tremplin",
    "lieu": "",
-   "ville": "Lille",
+   "ville": "Hazebrouck",
    "date": "",
    "date_fin": "",
    "date_limite": "",
@@ -271,16 +271,16 @@
    "pieces": [],
    "email": "",
    "lien_candidature": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFqci0yVEdZUmVuNV9yWU1QMDdmcndDdlZnUndUZHNXM25sdzNBMmNLX0puemVRbGlVTHI1T3E1azBCTUs0MzVzWTN4V2tKRjJmU2stTXVSdUpWTmhzX1Q1TVdtNW1hZTlVeUtlYkJ4RnJYcTV2QzZPbF91TU5xQllnLWZTcVI3ZWRFNFc3WGR2RTFjRlpoQ1psQ2U0Rnc4cmRJX2U2UTlrdU1sYTc5ZlJuV1dfSnFwemIzM3k4TmdZUQ?oc=5",
-   "source": "Actualités · jds.fr",
-   "resume": "Publié le 17/12/2026.",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5",
+   "source": "Actualités · Nord Littoral",
+   "resume": "Publié le 16/10/2026.",
    "pertinence": 2,
    "methode": "actualites",
    "origine": "actualites",
-   "publie": "2026-12-17",
+   "publie": "2026-10-16",
    "portee": "zone",
-   "id": "dc20e9c710a7db36",
-   "premiere_vue": "2026-12-18"
+   "id": "8de5c7c50d1d0f4d",
+   "premiere_vue": "2026-12-19"
   },
   {
    "titre": "Sainte-Luce-sur-Loire lance l'appel à candidatures pour la Fête de la musique 2027",
@@ -806,14 +806,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Skip The Use - Love & Anxiety Tour",
-     "date": "2027-01-22",
-     "url": "https://openagenda.com/fnac-spectacles/events/skip-the-use-love-and-anxiety-tour-2597294"
-    },
-    {
      "titre": "SKIP THE USE",
      "date": "2027-01-22",
      "url": "https://openagenda.com/seeticket/events/skip-the-use-6937678"
+    },
+    {
+     "titre": "Skip The Use - Love & Anxiety Tour",
+     "date": "2027-01-22",
+     "url": "https://openagenda.com/fnac-spectacles/events/skip-the-use-love-and-anxiety-tour-2597294"
     },
     {
      "titre": "JEANJASS",
@@ -912,7 +912,7 @@
    "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/62940",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 87,
+   "nb_concerts": 88,
    "nb_style": 8,
    "scenes_ouvertes": 0,
    "exemples": [
@@ -938,7 +938,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 107
+   "score": 108
   },
   {
    "id": "df8360a11b76b9b3",
@@ -949,19 +949,19 @@
    "site": "",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 31,
-   "nb_style": 31,
+   "nb_concerts": 32,
+   "nb_style": 32,
    "scenes_ouvertes": 0,
    "exemples": [
-    {
-     "titre": "CLARIOBSCURA + POLAR FOX",
-     "date": "2026-12-18",
-     "url": "https://www.heretik-magazine.fr/event-details/clariobscura-polar-fox"
-    },
     {
      "titre": "THE LADYBOYS + BROTHERS IN PAIN",
      "date": "2026-12-20",
      "url": "https://www.heretik-magazine.fr/event-details/the-ladyboys-brothers-in-pain-1"
+    },
+    {
+     "titre": "NO SELF + SIGNIFICANT DAMAGE + INSTINCT",
+     "date": "2026-12-28",
+     "url": "https://www.heretik-magazine.fr/event-details/no-self-significant-damage-instinct"
     },
     {
      "titre": "BEYOND THE HATRED + GOD AGAINST HUMANITY",
@@ -969,13 +969,13 @@
      "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-god-against-humanity"
     },
     {
-     "titre": "ANGRY BEARDED + ZIARD BREAKERS",
-     "date": "2026-12-12",
-     "url": "https://www.heretik-magazine.fr/event-details/angry-bearded-ziard-breakers"
+     "titre": "CLARIOBSCURA + POLAR FOX",
+     "date": "2026-12-18",
+     "url": "https://www.heretik-magazine.fr/event-details/clariobscura-polar-fox"
     }
    ],
    "pertinence": 3,
-   "score": 93,
+   "score": 96,
    "source": "Heretik Magazine"
   },
   {
@@ -1244,6 +1244,43 @@
    "source": "Heretik Magazine"
   },
   {
+   "id": "36ff44006852a7bc",
+   "nom": "La Condition Publique",
+   "ville": "Roubaix",
+   "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
+   "distance": 11,
+   "site": "http://www.laconditionpublique.com",
+   "telephone": "03 28 33 48 33",
+   "emails": [],
+   "nb_concerts": 22,
+   "nb_style": 8,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ULTRA VOMIT",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/seeticket/events/ultra-vomit-5735925"
+    },
+    {
+     "titre": "Ultra Vomit - Tournée",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/fnac-spectacles/events/ultra-vomit-tournee-3024449"
+    },
+    {
+     "titre": "ULTRA VOMIT - ROUBAIX",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/shotgun/events/ultra-vomit-roubaix"
+    },
+    {
+     "titre": "Rounhaa - Roubaix - La Condition Publique",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/shotgun/events/rounhaa-roubaix-la-condition-publique"
+    }
+   ],
+   "pertinence": 3,
+   "score": 44
+  },
+  {
    "id": "23c181f522486bcc",
    "nom": "Le Grand Sud",
    "ville": "Lille",
@@ -1279,43 +1316,6 @@
      "titre": "[Les 2010] -  Sylvain Groud / Ballet du Nord - CCN & Vous !",
      "date": "2026-11-28",
      "url": "https://openagenda.com/planlibre/events/les-2010-sylvain-groud-ballet-du-nord-ccn-and-vous"
-    }
-   ],
-   "pertinence": 3,
-   "score": 43
-  },
-  {
-   "id": "36ff44006852a7bc",
-   "nom": "La Condition Publique",
-   "ville": "Roubaix",
-   "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
-   "distance": 11,
-   "site": "http://www.laconditionpublique.com",
-   "telephone": "03 28 33 48 33",
-   "emails": [],
-   "nb_concerts": 21,
-   "nb_style": 8,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "ULTRA VOMIT",
-     "date": "2027-02-19",
-     "url": "https://openagenda.com/seeticket/events/ultra-vomit-5735925"
-    },
-    {
-     "titre": "Ultra Vomit - Tournée",
-     "date": "2027-02-19",
-     "url": "https://openagenda.com/fnac-spectacles/events/ultra-vomit-tournee-3024449"
-    },
-    {
-     "titre": "ULTRA VOMIT - ROUBAIX",
-     "date": "2027-02-19",
-     "url": "https://openagenda.com/shotgun/events/ultra-vomit-roubaix"
-    },
-    {
-     "titre": "Rounhaa - Roubaix - La Condition Publique",
-     "date": "2026-10-30",
-     "url": "https://openagenda.com/shotgun/events/rounhaa-roubaix-la-condition-publique"
     }
    ],
    "pertinence": 3,
@@ -1800,11 +1800,6 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Saltation · Ludivine Large-Bessette et Mathieu Calmelet, LAC Project",
-     "date": "2026-12-18",
-     "url": "https://openagenda.com/le-vivat/events/saltation-ludivine-large-bessette-et-mathieu-calmelet-lac-project"
-    },
-    {
      "titre": "Open my chest and place our tomorrows inside · Emmanuel Eggermont, L'Anthracite",
      "date": "2027-01-16",
      "url": "https://openagenda.com/le-vivat/events/open-my-chest-and-place-our-tomorrows-inside-emmanuel-eggermont-lanthracite"
@@ -1815,9 +1810,14 @@
      "url": "https://openagenda.com/le-vivat/events/jai-plusieurs-terres-mavikana-badinga-cie-yaena"
     },
     {
-     "titre": "The Award · Back Pocket",
-     "date": "2026-12-09",
-     "url": "https://openagenda.com/le-vivat/events/the-award-back-pocket"
+     "titre": "La Collection · Aude Denis, Cie Par dessus bord",
+     "date": "2027-01-23",
+     "url": "https://openagenda.com/le-vivat/events/la-collection-aude-denis-cie-par-dessus-bord"
+    },
+    {
+     "titre": "Saltation · Ludivine Large-Bessette et Mathieu Calmelet, LAC Project",
+     "date": "2026-12-18",
+     "url": "https://openagenda.com/le-vivat/events/saltation-ludivine-large-bessette-et-mathieu-calmelet-lac-project"
     }
    ],
    "pertinence": 1,
@@ -3342,45 +3342,6 @@
    "score": 7
   },
   {
-   "id": "a48c7be960283b72",
-   "nom": "Restaurant La Crémaillère",
-   "ville": "Carvin",
-   "adresse": "25 Place de la Gare, Carvin",
-   "distance": 17,
-   "site": "http://www.lacremaillere-carvin.fr",
-   "telephone": "03 21 74 63 33",
-   "emails": [
-    "maisondesaidants@ghsc.fr"
-   ],
-   "nb_concerts": 7,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Café des Aidants",
-     "date": "2026-07-16",
-     "url": "https://openagenda.com/estevelles-direct/events/cafe-des-aidants-1971205"
-    },
-    {
-     "titre": "Café des Aidants",
-     "date": "2026-06-18",
-     "url": "https://openagenda.com/estevelles-direct/events/cafe-des-aidants-9497625"
-    },
-    {
-     "titre": "Café des Aidants",
-     "date": "2026-05-21",
-     "url": "https://openagenda.com/ccas-carvin/events/cafe-des-aidants-4603014"
-    },
-    {
-     "titre": "Café des Aidants",
-     "date": "2026-04-09",
-     "url": "https://openagenda.com/ccas-carvin/events/cafe-des-aidants-3679304"
-    }
-   ],
-   "pertinence": 1,
-   "score": 7
-  },
-  {
    "id": "7e21b3807c65fe2f",
    "nom": "La Maison de la Bataille",
    "ville": "Noordpeene",
@@ -3541,14 +3502,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Concert | Futur 2000 – The Wackids",
-     "date": "2026-12-18",
-     "url": "https://openagenda.com/ville-de-seclin/events/concert-or-futur-2000-the-wackids"
-    },
-    {
      "titre": "Concert | Atomic Ladies – Girls just wanna have… FunK !",
      "date": "2027-01-29",
      "url": "https://openagenda.com/ville-de-seclin/events/concert-or-atomic-ladies-girls-just-wanna-have-funk"
+    },
+    {
+     "titre": "Concert | Futur 2000 – The Wackids",
+     "date": "2026-12-18",
+     "url": "https://openagenda.com/ville-de-seclin/events/concert-or-futur-2000-the-wackids"
     },
     {
      "titre": "Concert | THE DEPECHE MODE EXPERIENCE",
@@ -3598,6 +3559,45 @@
      "titre": "Concert LOS INES",
      "date": "2026-04-25",
      "url": "https://openagenda.com/ville-de-wattrelos/events/concert-los-ines-9407084"
+    }
+   ],
+   "pertinence": 1,
+   "score": 6
+  },
+  {
+   "id": "a48c7be960283b72",
+   "nom": "Restaurant La Crémaillère",
+   "ville": "Carvin",
+   "adresse": "25 Place de la Gare, Carvin",
+   "distance": 17,
+   "site": "http://www.lacremaillere-carvin.fr",
+   "telephone": "03 21 74 63 33",
+   "emails": [
+    "maisondesaidants@ghsc.fr"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-07-16",
+     "url": "https://openagenda.com/estevelles-direct/events/cafe-des-aidants-1971205"
+    },
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-06-18",
+     "url": "https://openagenda.com/estevelles-direct/events/cafe-des-aidants-9497625"
+    },
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-05-21",
+     "url": "https://openagenda.com/ccas-carvin/events/cafe-des-aidants-4603014"
+    },
+    {
+     "titre": "Café des Aidants",
+     "date": "2026-04-09",
+     "url": "https://openagenda.com/ccas-carvin/events/cafe-des-aidants-3679304"
     }
    ],
    "pertinence": 1,
@@ -3785,6 +3785,34 @@
    ],
    "pertinence": 1,
    "score": 6
+  },
+  {
+   "id": "1d77409ae8fd8208",
+   "nom": "Le Steegan",
+   "ville": "Saint-Omer",
+   "adresse": "8 Rue de Thérouanne, 62500 Saint-Omer, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "VECTOR",
+     "date": "2027-01-22",
+     "url": "https://www.heretik-magazine.fr/event-details/vector"
+    },
+    {
+     "titre": "VECTOR +  DERELICTS + LOUDER SON",
+     "date": "2027-01-22",
+     "url": "https://www.heretik-magazine.fr/event-details/vector-derelicts-louder-son"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
   },
   {
    "id": "ca8c33cf9313f0b7",
@@ -3976,6 +4004,34 @@
      "titre": "STONE LEEK + RUSTY BLOOM",
      "date": "2026-08-31",
      "url": "https://www.heretik-magazine.fr/event-details/stone-leek-rusty-bloom"
+    }
+   ],
+   "pertinence": 3,
+   "score": 6,
+   "source": "Heretik Magazine"
+  },
+  {
+   "id": "546fc9bd6d09fbcd",
+   "nom": "Chez Oscaar",
+   "ville": "Marly",
+   "adresse": "7 Rue Oscar Carpentier, 59770 Marly, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "CLINTCH + B. WILEY + CISAILLE",
+     "date": "2027-02-20",
+     "url": "https://www.heretik-magazine.fr/event-details/clintch-b-wiley-cisaille"
+    },
+    {
+     "titre": "INSURGENT + MENTALLY VEXED + NO ONE WINS",
+     "date": "2026-10-30",
+     "url": "https://www.heretik-magazine.fr/event-details/insurgent-mentally-vexed-no-one-wins"
     }
    ],
    "pertinence": 3,
@@ -4268,6 +4324,36 @@
    "score": 5
   },
   {
+   "id": "7b557d2af1397edf",
+   "nom": "Espace Athena",
+   "ville": "SAINT-SAULVE",
+   "adresse": "Place du 8 mai 1945, 59880, SAINT-SAULVE",
+   "distance": 45,
+   "site": "https://www.awin1.com/pclick.php?p=45958522591&a=3182678&m=12494",
+   "telephone": "",
+   "emails": [
+    "us-agencynb@awin.com"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Johnny Gallagher",
+     "date": "2027-02-05",
+     "url": "https://openagenda.com/fnac-spectacles/events/johnny-gallagher"
+    },
+    {
+     "titre": "Axel Bauer (Place Debout)",
+     "date": "2027-03-12",
+     "url": "https://openagenda.com/fnac-spectacles/events/axel-bauer-place-debout"
+    }
+   ],
+   "pertinence": 2,
+   "score": 5,
+   "emails_du_site": true
+  },
+  {
    "id": "db8eac87f72539e2",
    "nom": "A Travers Champs",
    "ville": "Saint-Augustin",
@@ -4550,43 +4636,6 @@
     }
    ],
    "pertinence": 2,
-   "score": 4
-  },
-  {
-   "id": "12c18b27855aea9d",
-   "nom": "Ferme Dupire Villeneuve d'Ascq",
-   "ville": "Villeneuve-d'Ascq",
-   "adresse": "80 rue Yves Decugis 59650 Villeneuve d'Ascq",
-   "distance": 6,
-   "site": "https://reservations.villeneuvedascq.fr/event/jep-2026",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 4,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Murder Party géante à la ferme Dupire",
-     "date": "2026-09-20",
-     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/murder-party-geante-a-la-ferme-dupire"
-    },
-    {
-     "titre": "Spectacle \"Les temps changent mais les goûts restent \" à la ferme Dupire",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/spectacle-les-temps-changent-mais-les-gouts-restent-a-la-ferme-dupire"
-    },
-    {
-     "titre": "mini-concert/lectures/vidéos du Collectif artistique OSIRYS",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/mini-concertlecturesvideos-du-collectif-artistique-osirys"
-    },
-    {
-     "titre": "Spectacle \"Le Grand déménagement\" à la ferme Dupire",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/le-grand-demenagement-8738923"
-    }
-   ],
-   "pertinence": 1,
    "score": 4
   },
   {
@@ -5825,6 +5874,38 @@
    "score": 3
   },
   {
+   "id": "12c18b27855aea9d",
+   "nom": "Ferme Dupire Villeneuve d'Ascq",
+   "ville": "Villeneuve-d'Ascq",
+   "adresse": "80 rue Yves Decugis 59650 Villeneuve d'Ascq",
+   "distance": 6,
+   "site": "https://reservations.villeneuvedascq.fr/event/jep-2026",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Murder Party géante à la ferme Dupire",
+     "date": "2026-09-20",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/murder-party-geante-a-la-ferme-dupire"
+    },
+    {
+     "titre": "Spectacle \"Les temps changent mais les goûts restent \" à la ferme Dupire",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/spectacle-les-temps-changent-mais-les-gouts-restent-a-la-ferme-dupire"
+    },
+    {
+     "titre": "mini-concert/lectures/vidéos du Collectif artistique OSIRYS",
+     "date": "2026-09-19",
+     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/mini-concertlecturesvideos-du-collectif-artistique-osirys"
+    }
+   ],
+   "pertinence": 1,
+   "score": 3
+  },
+  {
    "id": "125d0ebb880e4cdc",
    "nom": "La Condition Publique de Roubaix",
    "ville": "Roubaix",
@@ -6412,29 +6493,6 @@
      "titre": "COMA + LAZARUS",
      "date": "2027-02-19",
      "url": "https://www.heretik-magazine.fr/event-details/coma-lazarus"
-    }
-   ],
-   "pertinence": 3,
-   "score": 3,
-   "source": "Heretik Magazine"
-  },
-  {
-   "id": "1d77409ae8fd8208",
-   "nom": "Le Steegan",
-   "ville": "Saint-Omer",
-   "adresse": "8 Rue de Thérouanne, 62500 Saint-Omer, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "VECTOR",
-     "date": "2027-01-22",
-     "url": "https://www.heretik-magazine.fr/event-details/vector"
     }
    ],
    "pertinence": 3,
@@ -7148,29 +7206,6 @@
      "titre": "THE ZAC SCHULZE GANG + CHUPA ROSA + PASTEUR JOHN CELESTIN",
      "date": "2026-10-25",
      "url": "https://www.heretik-magazine.fr/event-details/the-zac-schulze-gang-chupa-rosa-pasteur-john-celestin"
-    }
-   ],
-   "pertinence": 3,
-   "score": 3,
-   "source": "Heretik Magazine"
-  },
-  {
-   "id": "546fc9bd6d09fbcd",
-   "nom": "Chez Oscaar",
-   "ville": "Marly",
-   "adresse": "7 Rue Oscar Carpentier, 59770 Marly, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 1,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "INSURGENT + MENTALLY VEXED + NO ONE WINS",
-     "date": "2026-10-30",
-     "url": "https://www.heretik-magazine.fr/event-details/insurgent-mentally-vexed-no-one-wins"
     }
    ],
    "pertinence": 3,
@@ -9242,33 +9277,6 @@
      "titre": "CROISIÈRE : LA ROUTE DU MARAIS MARAÎCHER",
      "date": "2026-09-19",
      "url": "https://openagenda.com/jep-2026-hauts-de-france/events/croisiere-la-route-du-marais-maraicher"
-    }
-   ],
-   "pertinence": 1,
-   "score": 2
-  },
-  {
-   "id": "3a2e54b7d6467566",
-   "nom": "Le LAAC",
-   "ville": "Dunkerque",
-   "adresse": "302 Avenue des Bordées, 59140 Dunkerque, France",
-   "distance": 66,
-   "site": "https://www.musees-dunkerque.eu/laac/histoire-du-laac",
-   "telephone": "0328295600",
-   "emails": [],
-   "nb_concerts": 2,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Alfred Manessier, peindre la lumière",
-     "date": "2026-09-20",
-     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/alfred-manessier-peindre-la-lumiere"
-    },
-    {
-     "titre": "Concert Alfred Manessier, Peindre la lumière.",
-     "date": "2026-09-20",
-     "url": "https://openagenda.com/jep-2026-hauts-de-france/events/concert-alfred-manessier-peindre-la-lumiere"
     }
    ],
    "pertinence": 1,
