@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-19T10:10:20+00:00",
+ "genere_le": "2026-12-20T10:15:17+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 6,
+   "nb": 9,
    "detail": "20 recherches"
   },
   {
@@ -260,6 +260,29 @@
    "premiere_vue": "2026-12-13"
   },
   {
+   "titre": "Programme du Salon du Tatouage de Lille 2027 : concours, concerts et spectacles à Lille",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Lille",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFqci0yVEdZUmVuNV9yWU1QMDdmcndDdlZnUndUZHNXM25sdzNBMmNLX0puemVRbGlVTHI1T3E1azBCTUs0MzVzWTN4V2tKRjJmU2stTXVSdUpWTmhzX1Q1TVdtNW1hZTlVeUtlYkJ4RnJYcTV2QzZPbF91TU5xQllnLWZTcVI3ZWRFNFc3WGR2RTFjRlpoQ1psQ2U0Rnc4cmRJX2U2UTlrdU1sYTc5ZlJuV1dfSnFwemIzM3k4TmdZUQ?oc=5",
+   "source": "Actualités · jds.fr",
+   "resume": "Publié le 20/12/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-12-20",
+   "portee": "zone",
+   "id": "dc20e9c710a7db36",
+   "premiere_vue": "2026-12-20"
+  },
+  {
    "titre": "Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre",
    "type": "tremplin",
    "lieu": "",
@@ -329,6 +352,29 @@
    "premiere_vue": "2026-12-13"
   },
   {
+   "titre": "Millésime > Le groupe de pop rock électro chanté en français cherche des dates pour 2027 - Info-lux.com",
+   "type": "concert",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0ZyYzZWT0JUaTZQbEhWclptVDAxV3Q2OEpTRTJHdDBYQTV2a2ZGUWxXbGZvVEx6UnIwRk9udkp3MUZlY08wZWxKUUp4ODdMeW1rS1NpNERKWkJ1SlhSdEhvZ0tmTFJTWmtVU0NGRVJNektRVGE5bmRjcEFnX3gyTWp6QUZJWXIwX0FnZHdPU1RmVVFrcFFxV3h3?oc=5",
+   "source": "Actualités · Info-lux.com",
+   "resume": "Publié le 20/12/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-12-20",
+   "portee": "France",
+   "id": "86e53897c7008a7e",
+   "premiere_vue": "2026-12-20"
+  },
+  {
    "titre": "La Jam du W, scène ouverte Le W bar terrasse events Lille – 29 novembre 2026",
    "type": "scene",
    "lieu": "",
@@ -350,6 +396,29 @@
    "portee": "zone",
    "id": "deaf2e0beabe2cd3",
    "premiere_vue": "2026-12-13"
+  },
+  {
+   "titre": "À Boulogne-sur-Mer, huit rappeurs locaux ont découvert la scène avec la cinquième édition de l’Open Mic",
+   "type": "scene",
+   "lieu": "",
+   "ville": "Boulogne-sur-Mer",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0hzTjNjU3hDcWJ4eFZSQ3JFNG1uVFQ0cFZBY1pJUjk3X3dPNFo1NXltZ3lPX0RSQ290VkQyZDZUOFlrSVd6Q3NDVVF1ODZGdjRMaWY1SWJObDE0bW1mYzRiU1ZVSEpfSTdfM0ZJT29nazVZTXZHZjB3aDNfdTJaekNmbFZmNXZTVXp2UXVwclJpdzUtaEY1LVUxY2dxcXNpc0JsT0hEYjdrMzU3OFV5Yk5VcEZPcVJYd2RZMFBOSG15THB0QjMzVGNtZkQ?oc=5",
+   "source": "Actualités · Nord Littoral",
+   "resume": "Publié le 19/12/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-12-19",
+   "portee": "zone",
+   "id": "d4af2026c2cdf4c9",
+   "premiere_vue": "2026-12-20"
   },
   {
    "titre": "FROM STOCKHÖLM... WITH DEATH !",
@@ -764,7 +833,7 @@
    "site": "https://shorturl.at/8az55",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 114,
+   "nb_concerts": 113,
    "nb_style": 26,
    "scenes_ouvertes": 4,
    "exemples": [
@@ -790,7 +859,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 190
+   "score": 189
   },
   {
    "id": "2ef90535260b533e",
@@ -806,14 +875,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "SKIP THE USE",
-     "date": "2027-01-22",
-     "url": "https://openagenda.com/seeticket/events/skip-the-use-6937678"
-    },
-    {
      "titre": "Skip The Use - Love & Anxiety Tour",
      "date": "2027-01-22",
      "url": "https://openagenda.com/fnac-spectacles/events/skip-the-use-love-and-anxiety-tour-2597294"
+    },
+    {
+     "titre": "SKIP THE USE",
+     "date": "2027-01-22",
+     "url": "https://openagenda.com/seeticket/events/skip-the-use-6937678"
     },
     {
      "titre": "JEANJASS",
@@ -867,6 +936,43 @@
    "score": 111
   },
   {
+   "id": "c1dcd86be5b212d6",
+   "nom": "Le Splendid",
+   "ville": "Lille",
+   "adresse": "14 pl Mont de Terre, 59800 Lille",
+   "distance": 2,
+   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/62940",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 91,
+   "nb_style": 8,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "SECRET(S) MEDICAL",
+     "date": "2027-01-16",
+     "url": "https://openagenda.com/seeticket/events/secrets-medical-3056186"
+    },
+    {
+     "titre": "Jojo Bernard - Tout le Monde il est Beauf - Tournée",
+     "date": "2027-01-16",
+     "url": "https://openagenda.com/fnac-spectacles/events/jojo-bernard-tout-le-monde-il-est-beauf-tournee-7367526"
+    },
+    {
+     "titre": "ADÈLE CASTILLON - LE SPLENDID - LILLE",
+     "date": "2027-01-21",
+     "url": "https://openagenda.com/shotgun/events/adele-castillon-le-splendid-lille"
+    },
+    {
+     "titre": "JEANNE",
+     "date": "2026-12-17",
+     "url": "https://openagenda.com/seeticket/events/jeanne-1744013"
+    }
+   ],
+   "pertinence": 3,
+   "score": 111
+  },
+  {
    "id": "ee20a24fd7f070ef",
    "nom": "La malterie",
    "ville": "Lille",
@@ -898,43 +1004,6 @@
      "titre": "Jam Session",
      "date": "2026-11-18",
      "url": "https://openagenda.com/planlibre/events/jam-session-5461068"
-    }
-   ],
-   "pertinence": 3,
-   "score": 108
-  },
-  {
-   "id": "c1dcd86be5b212d6",
-   "nom": "Le Splendid",
-   "ville": "Lille",
-   "adresse": "14 pl Mont de Terre, 59800 Lille",
-   "distance": 2,
-   "site": "https://tumetonnesprod.trium.fr/fr/t/-/event/62940",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 88,
-   "nb_style": 8,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "SECRET(S) MEDICAL",
-     "date": "2027-01-16",
-     "url": "https://openagenda.com/seeticket/events/secrets-medical-3056186"
-    },
-    {
-     "titre": "Jojo Bernard - Tout le Monde il est Beauf - Tournée",
-     "date": "2027-01-16",
-     "url": "https://openagenda.com/fnac-spectacles/events/jojo-bernard-tout-le-monde-il-est-beauf-tournee-7367526"
-    },
-    {
-     "titre": "ADÈLE CASTILLON - LE SPLENDID - LILLE",
-     "date": "2027-01-21",
-     "url": "https://openagenda.com/shotgun/events/adele-castillon-le-splendid-lille"
-    },
-    {
-     "titre": "JEANNE",
-     "date": "2026-12-17",
-     "url": "https://openagenda.com/seeticket/events/jeanne-1744013"
     }
    ],
    "pertinence": 3,
@@ -1206,6 +1275,43 @@
    "score": 46
   },
   {
+   "id": "36ff44006852a7bc",
+   "nom": "La Condition Publique",
+   "ville": "Roubaix",
+   "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
+   "distance": 11,
+   "site": "http://www.laconditionpublique.com",
+   "telephone": "03 28 33 48 33",
+   "emails": [],
+   "nb_concerts": 23,
+   "nb_style": 8,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "ULTRA VOMIT",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/seeticket/events/ultra-vomit-5735925"
+    },
+    {
+     "titre": "Ultra Vomit - Tournée",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/fnac-spectacles/events/ultra-vomit-tournee-3024449"
+    },
+    {
+     "titre": "ULTRA VOMIT - ROUBAIX",
+     "date": "2027-02-19",
+     "url": "https://openagenda.com/shotgun/events/ultra-vomit-roubaix"
+    },
+    {
+     "titre": "Rounhaa - Roubaix - La Condition Publique",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/shotgun/events/rounhaa-roubaix-la-condition-publique"
+    }
+   ],
+   "pertinence": 3,
+   "score": 45
+  },
+  {
    "id": "2ef8a6ea2067bff4",
    "nom": "Le Black Lab",
    "ville": "Wasquehal",
@@ -1242,43 +1348,6 @@
    "pertinence": 3,
    "score": 45,
    "source": "Heretik Magazine"
-  },
-  {
-   "id": "36ff44006852a7bc",
-   "nom": "La Condition Publique",
-   "ville": "Roubaix",
-   "adresse": "14 place du Général Faidherbe, 59100, Roubaix",
-   "distance": 11,
-   "site": "http://www.laconditionpublique.com",
-   "telephone": "03 28 33 48 33",
-   "emails": [],
-   "nb_concerts": 22,
-   "nb_style": 8,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "ULTRA VOMIT",
-     "date": "2027-02-19",
-     "url": "https://openagenda.com/seeticket/events/ultra-vomit-5735925"
-    },
-    {
-     "titre": "Ultra Vomit - Tournée",
-     "date": "2027-02-19",
-     "url": "https://openagenda.com/fnac-spectacles/events/ultra-vomit-tournee-3024449"
-    },
-    {
-     "titre": "ULTRA VOMIT - ROUBAIX",
-     "date": "2027-02-19",
-     "url": "https://openagenda.com/shotgun/events/ultra-vomit-roubaix"
-    },
-    {
-     "titre": "Rounhaa - Roubaix - La Condition Publique",
-     "date": "2026-10-30",
-     "url": "https://openagenda.com/shotgun/events/rounhaa-roubaix-la-condition-publique"
-    }
-   ],
-   "pertinence": 3,
-   "score": 44
   },
   {
    "id": "23c181f522486bcc",
@@ -3216,11 +3285,6 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Lynda Lemay & Jean-Félix Lalanne - Autour de leur guitare",
-     "date": "2026-12-19",
-     "url": "https://openagenda.com/fnac-spectacles/events/lynda-lemay-and-jean-felix-lalanne-autour-de-leur-guitare-8051853"
-    },
-    {
      "titre": "The Music of The Lion King – A Symphonic Experience",
      "date": "2027-01-12",
      "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-the-lion-king-a-symphonic-experience-7901983"
@@ -3229,6 +3293,16 @@
      "titre": "The Music of Hans Zimmer & Others",
      "date": "2027-01-12",
      "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-hans-zimmer-and-others-2617814"
+    },
+    {
+     "titre": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
+     "date": "2027-01-13",
+     "url": "https://openagenda.com/fnac-spectacles/events/the-lord-of-the-rings-and-the-hobbit-a-symphonic-experience-1931486"
+    },
+    {
+     "titre": "Lynda Lemay & Jean-Félix Lalanne - Autour de leur guitare",
+     "date": "2026-12-19",
+     "url": "https://openagenda.com/fnac-spectacles/events/lynda-lemay-and-jean-felix-lalanne-autour-de-leur-guitare-8051853"
     }
    ],
    "pertinence": 1,
