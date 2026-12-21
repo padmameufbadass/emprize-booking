@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-20T10:15:17+00:00",
+ "genere_le": "2026-12-21T11:59:58+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 9,
+   "nb": 8,
    "detail": "20 recherches"
   },
   {
@@ -15,7 +15,7 @@
    "url": "",
    "ok": true,
    "nb": 7,
-   "detail": "4000 événements lus, 200 lieux dont 66 avec e-mail (0 sites consultés) · Heretik Magazine : 87 salle(s) ajoutée(s)"
+   "detail": "4000 événements lus, 200 lieux dont 67 avec e-mail (0 sites consultés) · Heretik Magazine : 88 salle(s) ajoutée(s)"
   }
  ],
  "zone": {
@@ -304,29 +304,6 @@
    "portee": "zone",
    "id": "8de5c7c50d1d0f4d",
    "premiere_vue": "2026-12-19"
-  },
-  {
-   "titre": "Sainte-Luce-sur-Loire lance l'appel à candidatures pour la Fête de la musique 2027",
-   "type": "appel",
-   "lieu": "",
-   "ville": "",
-   "date": "",
-   "date_fin": "",
-   "date_limite": "",
-   "conditions": "",
-   "pieces": [],
-   "email": "",
-   "lien_candidature": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGRBT282bFlVamF5OU9KLUpFWGFMdUtHVmxJSlNyQ0hBOTJQV3d0TVhGaXBqZkhINURxY19XVDhyN0M5c1JidzllbmZDdkZPaDRQZmZNZzBTRmlCa0EyU29LOXFuT1JFVndBVUxZRHlGR2FYRGVRS0c5ZnVkaC1JZkFUMnB3YTh0UUEyLTBibUI1R2Mxbklkck1nS2NaU2M5M3hfRnB0bzY2Nlg1SEZkUFpB?oc=5",
-   "source": "Actualités · Foro3D",
-   "resume": "Publié le 17/12/2026.",
-   "pertinence": 2,
-   "methode": "actualites",
-   "origine": "actualites",
-   "publie": "2026-12-17",
-   "portee": "France",
-   "id": "b365db18e355d908",
-   "premiere_vue": "2026-12-18"
   },
   {
    "titre": "Scène ouverte et visites nocturnes au LaM de Villeneuve-d'Ascq ce mercredi : voici le programme",
@@ -1023,11 +1000,6 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "THE LADYBOYS + BROTHERS IN PAIN",
-     "date": "2026-12-20",
-     "url": "https://www.heretik-magazine.fr/event-details/the-ladyboys-brothers-in-pain-1"
-    },
-    {
      "titre": "NO SELF + SIGNIFICANT DAMAGE + INSTINCT",
      "date": "2026-12-28",
      "url": "https://www.heretik-magazine.fr/event-details/no-self-significant-damage-instinct"
@@ -1038,9 +1010,14 @@
      "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-god-against-humanity"
     },
     {
-     "titre": "CLARIOBSCURA + POLAR FOX",
-     "date": "2026-12-18",
-     "url": "https://www.heretik-magazine.fr/event-details/clariobscura-polar-fox"
+     "titre": "CORBILLARD + KISS CAM + FLOW MACIO + DEPASSES",
+     "date": "2027-01-22",
+     "url": "https://www.heretik-magazine.fr/event-details/corbillard-kiss-cam-flow-macio-depasses"
+    },
+    {
+     "titre": "THE LADYBOYS + BROTHERS IN PAIN",
+     "date": "2026-12-20",
+     "url": "https://www.heretik-magazine.fr/event-details/the-ladyboys-brothers-in-pain-1"
     }
    ],
    "pertinence": 3,
@@ -1246,7 +1223,7 @@
    "site": "http://www.theatre-sebastopol.fr",
    "telephone": "03 20 54 44 50",
    "emails": [],
-   "nb_concerts": 33,
+   "nb_concerts": 34,
    "nb_style": 5,
    "scenes_ouvertes": 0,
    "exemples": [
@@ -1272,7 +1249,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 46
+   "score": 47
   },
   {
    "id": "36ff44006852a7bc",
@@ -2575,6 +2552,46 @@
    "score": 10
   },
   {
+   "id": "b5f3615193880162",
+   "nom": "Le Métaphone",
+   "ville": "OIGNIES",
+   "adresse": "9-9bis, chemin du Tordoir, 62590, OIGNIES",
+   "distance": 20,
+   "site": "https://www.awin1.com/pclick.php?p=43942139465&a=3182678&m=12494",
+   "telephone": "",
+   "emails": [
+    "us-agencynb@awin.com"
+   ],
+   "nb_concerts": 6,
+   "nb_style": 2,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Florent Marchet, Tournée",
+     "date": "2027-01-16",
+     "url": "https://openagenda.com/fnac-spectacles/events/florent-marchet-tournee-5046530"
+    },
+    {
+     "titre": "Astéréotypie",
+     "date": "2027-02-11",
+     "url": "https://openagenda.com/fnac-spectacles/events/astereotypie-1167564"
+    },
+    {
+     "titre": "Assassin - Tournée",
+     "date": "2027-03-11",
+     "url": "https://openagenda.com/fnac-spectacles/events/assassin-tournee-4361309"
+    },
+    {
+     "titre": "Svinkels Family & Friends - Tournée",
+     "date": "2026-12-11",
+     "url": "https://openagenda.com/fnac-spectacles/events/svinkels-family-and-friends-tournee-8601021"
+    }
+   ],
+   "pertinence": 3,
+   "score": 10,
+   "emails_du_site": true
+  },
+  {
    "id": "1827ccbb74e17306",
    "nom": "Le Colisée",
    "ville": "Lens",
@@ -2799,46 +2816,6 @@
    "score": 9
   },
   {
-   "id": "b5f3615193880162",
-   "nom": "Le Métaphone",
-   "ville": "OIGNIES",
-   "adresse": "9-9bis, chemin du Tordoir, 62590, OIGNIES",
-   "distance": 20,
-   "site": "https://www.awin1.com/pclick.php?p=43942139465&a=3182678&m=12494",
-   "telephone": "",
-   "emails": [
-    "us-agencynb@awin.com"
-   ],
-   "nb_concerts": 5,
-   "nb_style": 2,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Florent Marchet, Tournée",
-     "date": "2027-01-16",
-     "url": "https://openagenda.com/fnac-spectacles/events/florent-marchet-tournee-5046530"
-    },
-    {
-     "titre": "Astéréotypie",
-     "date": "2027-02-11",
-     "url": "https://openagenda.com/fnac-spectacles/events/astereotypie-1167564"
-    },
-    {
-     "titre": "Assassin - Tournée",
-     "date": "2027-03-11",
-     "url": "https://openagenda.com/fnac-spectacles/events/assassin-tournee-4361309"
-    },
-    {
-     "titre": "Svinkels Family & Friends - Tournée",
-     "date": "2026-12-11",
-     "url": "https://openagenda.com/fnac-spectacles/events/svinkels-family-and-friends-tournee-8601021"
-    }
-   ],
-   "pertinence": 3,
-   "score": 9,
-   "emails_du_site": true
-  },
-  {
    "id": "32782704dde0cf27",
    "nom": "Cité de l'Agriculture",
    "ville": "Saint-Laurent-Blangy",
@@ -2876,6 +2853,46 @@
    ],
    "pertinence": 1,
    "score": 9
+  },
+  {
+   "id": "f20bc79ee34ab169",
+   "nom": "Casino - Grand'Scène",
+   "ville": "ARRAS",
+   "adresse": "3, rue Emile Legrelle, 62000, ARRAS",
+   "distance": 43,
+   "site": "https://www.awin1.com/pclick.php?p=43620131349&a=3182678&m=12494",
+   "telephone": "",
+   "emails": [
+    "us-agencynb@awin.com"
+   ],
+   "nb_concerts": 9,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "The Music of The Lion King – A Symphonic Experience",
+     "date": "2027-01-12",
+     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-the-lion-king-a-symphonic-experience-7901983"
+    },
+    {
+     "titre": "The Music of Hans Zimmer & Others",
+     "date": "2027-01-12",
+     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-hans-zimmer-and-others-2617814"
+    },
+    {
+     "titre": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
+     "date": "2027-01-13",
+     "url": "https://openagenda.com/fnac-spectacles/events/the-lord-of-the-rings-and-the-hobbit-a-symphonic-experience-1931486"
+    },
+    {
+     "titre": "Lynda Lemay & Jean-Félix Lalanne - Autour de leur guitare",
+     "date": "2026-12-19",
+     "url": "https://openagenda.com/fnac-spectacles/events/lynda-lemay-and-jean-felix-lalanne-autour-de-leur-guitare-8051853"
+    }
+   ],
+   "pertinence": 1,
+   "score": 9,
+   "emails_du_site": true
   },
   {
    "id": "78ea774c81a7dbe4",
@@ -3270,46 +3287,6 @@
    "emails_du_site": true
   },
   {
-   "id": "f20bc79ee34ab169",
-   "nom": "Casino - Grand'Scène",
-   "ville": "ARRAS",
-   "adresse": "3, rue Emile Legrelle, 62000, ARRAS",
-   "distance": 43,
-   "site": "https://www.awin1.com/pclick.php?p=43620131349&a=3182678&m=12494",
-   "telephone": "",
-   "emails": [
-    "us-agencynb@awin.com"
-   ],
-   "nb_concerts": 8,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "The Music of The Lion King – A Symphonic Experience",
-     "date": "2027-01-12",
-     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-the-lion-king-a-symphonic-experience-7901983"
-    },
-    {
-     "titre": "The Music of Hans Zimmer & Others",
-     "date": "2027-01-12",
-     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-hans-zimmer-and-others-2617814"
-    },
-    {
-     "titre": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
-     "date": "2027-01-13",
-     "url": "https://openagenda.com/fnac-spectacles/events/the-lord-of-the-rings-and-the-hobbit-a-symphonic-experience-1931486"
-    },
-    {
-     "titre": "Lynda Lemay & Jean-Félix Lalanne - Autour de leur guitare",
-     "date": "2026-12-19",
-     "url": "https://openagenda.com/fnac-spectacles/events/lynda-lemay-and-jean-felix-lalanne-autour-de-leur-guitare-8051853"
-    }
-   ],
-   "pertinence": 1,
-   "score": 8,
-   "emails_du_site": true
-  },
-  {
    "id": "2c9fdc9165a2e059",
    "nom": "La Luna",
    "ville": "MAUBEUGE",
@@ -3410,6 +3387,38 @@
      "titre": "\"CH'EST D'MIN COIN\"",
      "date": "2026-09-19",
      "url": "https://openagenda.com/jep-2026-hauts-de-france/events/chest-dmin-coin"
+    }
+   ],
+   "pertinence": 2,
+   "score": 7
+  },
+  {
+   "id": "41329ba7076ac968",
+   "nom": "Théâtre Le Colisée",
+   "ville": "Lens",
+   "adresse": "12 rue de Paris 62300 Lens",
+   "distance": 28,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "LE COMTE DE BOUDERBALA",
+     "date": "2027-01-30",
+     "url": "https://openagenda.com/seeticket/events/le-comte-de-bouderbala-7742507"
+    },
+    {
+     "titre": "SAULE",
+     "date": "2027-02-17",
+     "url": "https://openagenda.com/seeticket/events/saule"
+    },
+    {
+     "titre": "ANALOG SOCIETY",
+     "date": "2027-03-10",
+     "url": "https://openagenda.com/seeticket/events/analog-society-2634523"
     }
    ],
    "pertinence": 2,
@@ -3756,38 +3765,6 @@
    "score": 6
   },
   {
-   "id": "41329ba7076ac968",
-   "nom": "Théâtre Le Colisée",
-   "ville": "Lens",
-   "adresse": "12 rue de Paris 62300 Lens",
-   "distance": 28,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 3,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "LE COMTE DE BOUDERBALA",
-     "date": "2027-01-30",
-     "url": "https://openagenda.com/seeticket/events/le-comte-de-bouderbala-7742507"
-    },
-    {
-     "titre": "SAULE",
-     "date": "2027-02-17",
-     "url": "https://openagenda.com/seeticket/events/saule"
-    },
-    {
-     "titre": "ANALOG SOCIETY",
-     "date": "2027-03-10",
-     "url": "https://openagenda.com/seeticket/events/analog-society-2634523"
-    }
-   ],
-   "pertinence": 2,
-   "score": 6
-  },
-  {
    "id": "2c44db69ed756a0f",
    "nom": "BASE EEDF DU PARC",
    "ville": "Morbecque",
@@ -3817,47 +3794,6 @@
     }
    ],
    "pertinence": 2,
-   "score": 6
-  },
-  {
-   "id": "f71a96e44f2275f9",
-   "nom": "Maison de la Musique Hazebrouck",
-   "ville": "Hazebrouck",
-   "adresse": "5 Rue d'Aire, 59190 Hazebrouck",
-   "distance": 38,
-   "site": "",
-   "telephone": "03 28 50 99 79",
-   "emails": [
-    "aroyc@ville-hazebrouck.fr",
-    "aroye@ville-hazebrouck.fr",
-    "emm@ville-hazebrouck.fr"
-   ],
-   "nb_concerts": 6,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Noël à la Maison de la Musique",
-     "date": "2026-12-15",
-     "url": "https://openagenda.com/ville-dhazebrouck/events/noel-a-la-maison-de-la-musique"
-    },
-    {
-     "titre": "La Maison de la musique en fête",
-     "date": "2026-06-17",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/la-maison-de-la-musique-en-fete"
-    },
-    {
-     "titre": "Portes ouvertes de l'Ecole municipale de musique",
-     "date": "2026-06-01",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/portes-ouvertes-de-lecole-municipale-de-musique-52160"
-    },
-    {
-     "titre": "La maison de la musique fête la Mi-Carême",
-     "date": "2026-03-25",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/la-maison-de-la-musique-fete-la-mi-careme"
-    }
-   ],
-   "pertinence": 1,
    "score": 6
   },
   {
@@ -4398,6 +4334,47 @@
    "score": 5
   },
   {
+   "id": "f71a96e44f2275f9",
+   "nom": "Maison de la Musique Hazebrouck",
+   "ville": "Hazebrouck",
+   "adresse": "5 Rue d'Aire, 59190 Hazebrouck",
+   "distance": 38,
+   "site": "",
+   "telephone": "03 28 50 99 79",
+   "emails": [
+    "aroyc@ville-hazebrouck.fr",
+    "aroye@ville-hazebrouck.fr",
+    "emm@ville-hazebrouck.fr"
+   ],
+   "nb_concerts": 5,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Noël à la Maison de la Musique",
+     "date": "2026-12-15",
+     "url": "https://openagenda.com/ville-dhazebrouck/events/noel-a-la-maison-de-la-musique"
+    },
+    {
+     "titre": "La Maison de la musique en fête",
+     "date": "2026-06-17",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/la-maison-de-la-musique-en-fete"
+    },
+    {
+     "titre": "Portes ouvertes de l'Ecole municipale de musique",
+     "date": "2026-06-01",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/portes-ouvertes-de-lecole-municipale-de-musique-52160"
+    },
+    {
+     "titre": "La maison de la musique fête la Mi-Carême",
+     "date": "2026-03-25",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/la-maison-de-la-musique-fete-la-mi-careme"
+    }
+   ],
+   "pertinence": 1,
+   "score": 5
+  },
+  {
    "id": "7b557d2af1397edf",
    "nom": "Espace Athena",
    "ville": "SAINT-SAULVE",
@@ -4426,43 +4403,6 @@
    "pertinence": 2,
    "score": 5,
    "emails_du_site": true
-  },
-  {
-   "id": "db8eac87f72539e2",
-   "nom": "A Travers Champs",
-   "ville": "Saint-Augustin",
-   "adresse": "chaussée brunehaut Clarques",
-   "distance": 57,
-   "site": "https://www.facebook.com/atraverschamps62/?locale=fr_FR",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 4,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Juke Box - Cie Footsteps",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/juke-box-cie-footsteps"
-    },
-    {
-     "titre": "Fish and chippendales – Cie HP3",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/fish-and-chippendales-cie-hp3"
-    },
-    {
-     "titre": "Le Lieu de Nulle Part – Cie J'ai tué mon bouc",
-     "date": "2026-09-19",
-     "url": "https://openagenda.com/jardins-en-scenes-2026/events/le-lieu-de-nulle-part-cie-jai-tue-mon-bouc-3219966"
-    },
-    {
-     "titre": "L'OUÏE PLEURE NIGHT # 19",
-     "date": "2026-07-26",
-     "url": "https://www.heretik-magazine.fr/event-details/louie-pleure-night-19"
-    }
-   ],
-   "pertinence": 3,
-   "score": 5
   },
   {
    "id": "08107519f71204ec",
@@ -6211,38 +6151,6 @@
    "score": 3
   },
   {
-   "id": "1a3d9b1648138f97",
-   "nom": "Salle des Augustins",
-   "ville": "Hazebrouck",
-   "adresse": "Place degroote 59190 HAZEBROUCK",
-   "distance": 38,
-   "site": "http://www.smitlap.fr",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 3,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "Soirée année 80",
-     "date": "2026-10-30",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/soiree-annee-80-8324821"
-    },
-    {
-     "titre": "Concertation quartier du Nouveau rivage : diagnostic en marchant",
-     "date": "2026-09-16",
-     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/concertation-quartier-du-nouveau-rivage-diagnostic-en-marchant"
-    },
-    {
-     "titre": "FETE A SMITLAP",
-     "date": "2025-12-20",
-     "url": "https://openagenda.com/ville-dhazebrouck/events/fete-a-smitlap-5212128"
-    }
-   ],
-   "pertinence": 1,
-   "score": 3
-  },
-  {
    "id": "160727d8d5e4b381",
    "nom": "CENTRE SOCIO EDUCATIF",
    "ville": "Hazebrouck",
@@ -7885,6 +7793,29 @@
    "source": "Heretik Magazine"
   },
   {
+   "id": "db8eac87f72539e2",
+   "nom": "A Travers Champs",
+   "ville": "Saint-Augustin",
+   "adresse": "1 VC Ham. de Saint-Jean, 62129 Saint-Augustin, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 1,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "L'OUÏE PLEURE NIGHT # 19",
+     "date": "2026-07-26",
+     "url": "https://www.heretik-magazine.fr/event-details/louie-pleure-night-19"
+    }
+   ],
+   "pertinence": 3,
+   "score": 3,
+   "source": "Heretik Magazine"
+  },
+  {
    "id": "1b9cff6a545aff2b",
    "nom": "L'Amul Solo",
    "ville": "Lille",
@@ -8968,6 +8899,36 @@
    "score": 2
   },
   {
+   "id": "4e35f7682070ae1a",
+   "nom": "Centre Marius Staquet",
+   "ville": "MOUSCRON",
+   "adresse": "Place Charles de Gaulle 10, 7700, MOUSCRON",
+   "distance": 17,
+   "site": "https://www.awin1.com/pclick.php?p=45859809682&a=3182678&m=12494",
+   "telephone": "",
+   "emails": [
+    "us-agencynb@awin.com"
+   ],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Cléopâtre, La Reine Louve",
+     "date": "2027-01-21",
+     "url": "https://openagenda.com/fnac-spectacles/events/cleopatre-la-reine-louve-4194303"
+    },
+    {
+     "titre": "Amy London - J'étais Pas Prête ! - Tournée",
+     "date": "2027-03-13",
+     "url": "https://openagenda.com/fnac-spectacles/events/amy-london-jetais-pas-prete-tournee-5920288"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2,
+   "emails_du_site": true
+  },
+  {
    "id": "b04174be19fc20be",
    "nom": "Le 9-9bis",
    "ville": "Oignies",
@@ -9265,6 +9226,33 @@
      "titre": "Réunion Amicalement SEP",
      "date": "2026-05-02",
      "url": "https://openagenda.com/ville-dhazebrouck/events/reunion-amicalement-sep"
+    }
+   ],
+   "pertinence": 1,
+   "score": 2
+  },
+  {
+   "id": "1a3d9b1648138f97",
+   "nom": "Salle des Augustins",
+   "ville": "Hazebrouck",
+   "adresse": "5 Rue des Augustins, 59190 Hazebrouck",
+   "distance": 38,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 2,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "Soirée année 80",
+     "date": "2026-10-30",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/soiree-annee-80-8324821"
+    },
+    {
+     "titre": "Concertation quartier du Nouveau rivage : diagnostic en marchant",
+     "date": "2026-09-16",
+     "url": "https://openagenda.com/coeur-de-flandre-agglo/events/concertation-quartier-du-nouveau-rivage-diagnostic-en-marchant"
     }
    ],
    "pertinence": 1,
