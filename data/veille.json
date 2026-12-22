@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T11:59:58+00:00",
+ "genere_le": "2026-12-22T11:47:29+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -260,6 +260,29 @@
    "premiere_vue": "2026-12-13"
   },
   {
+   "titre": "Appel à candidatures - Tremplin musical Décroche le Son !",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00di1EOW00bEVKc3dtNnlSWFdaUTVRZXF5Y09aWU1jNndkdjFPck1uRmxWWnNNVFBpV3NwRVVCc3lNSjNvYWV1TUdGSGp5MTZpdTkzYXpQU3ktY19ZRDRLNUthTnBJTEVVcjE1WWdTdU5pNlF0d0xfckpmT0JaQQ?oc=5",
+   "source": "Actualités · Toulouse Mairie Métropole, site officiel.",
+   "resume": "Publié le 24/09/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-09-24",
+   "portee": "France",
+   "id": "5f3608cb751d5e67",
+   "premiere_vue": "2026-12-22"
+  },
+  {
    "titre": "Programme du Salon du Tatouage de Lille 2027 : concours, concerts et spectacles à Lille",
    "type": "tremplin",
    "lieu": "",
@@ -273,37 +296,14 @@
    "lien_candidature": "",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFqci0yVEdZUmVuNV9yWU1QMDdmcndDdlZnUndUZHNXM25sdzNBMmNLX0puemVRbGlVTHI1T3E1azBCTUs0MzVzWTN4V2tKRjJmU2stTXVSdUpWTmhzX1Q1TVdtNW1hZTlVeUtlYkJ4RnJYcTV2QzZPbF91TU5xQllnLWZTcVI3ZWRFNFc3WGR2RTFjRlpoQ1psQ2U0Rnc4cmRJX2U2UTlrdU1sYTc5ZlJuV1dfSnFwemIzM3k4TmdZUQ?oc=5",
    "source": "Actualités · jds.fr",
-   "resume": "Publié le 20/12/2026.",
+   "resume": "Publié le 21/12/2026.",
    "pertinence": 2,
    "methode": "actualites",
    "origine": "actualites",
-   "publie": "2026-12-20",
+   "publie": "2026-12-21",
    "portee": "zone",
    "id": "dc20e9c710a7db36",
    "premiere_vue": "2026-12-20"
-  },
-  {
-   "titre": "Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre",
-   "type": "tremplin",
-   "lieu": "",
-   "ville": "Hazebrouck",
-   "date": "",
-   "date_fin": "",
-   "date_limite": "",
-   "conditions": "",
-   "pieces": [],
-   "email": "",
-   "lien_candidature": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5",
-   "source": "Actualités · Nord Littoral",
-   "resume": "Publié le 16/10/2026.",
-   "pertinence": 2,
-   "methode": "actualites",
-   "origine": "actualites",
-   "publie": "2026-10-16",
-   "portee": "zone",
-   "id": "8de5c7c50d1d0f4d",
-   "premiere_vue": "2026-12-19"
   },
   {
    "titre": "Scène ouverte et visites nocturnes au LaM de Villeneuve-d'Ascq ce mercredi : voici le programme",
@@ -852,14 +852,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Skip The Use - Love & Anxiety Tour",
-     "date": "2027-01-22",
-     "url": "https://openagenda.com/fnac-spectacles/events/skip-the-use-love-and-anxiety-tour-2597294"
-    },
-    {
      "titre": "SKIP THE USE",
      "date": "2027-01-22",
      "url": "https://openagenda.com/seeticket/events/skip-the-use-6937678"
+    },
+    {
+     "titre": "Skip The Use - Love & Anxiety Tour",
+     "date": "2027-01-22",
+     "url": "https://openagenda.com/fnac-spectacles/events/skip-the-use-love-and-anxiety-tour-2597294"
     },
     {
      "titre": "JEANJASS",
@@ -3393,38 +3393,6 @@
    "score": 7
   },
   {
-   "id": "41329ba7076ac968",
-   "nom": "Théâtre Le Colisée",
-   "ville": "Lens",
-   "adresse": "12 rue de Paris 62300 Lens",
-   "distance": 28,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 4,
-   "nb_style": 1,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "LE COMTE DE BOUDERBALA",
-     "date": "2027-01-30",
-     "url": "https://openagenda.com/seeticket/events/le-comte-de-bouderbala-7742507"
-    },
-    {
-     "titre": "SAULE",
-     "date": "2027-02-17",
-     "url": "https://openagenda.com/seeticket/events/saule"
-    },
-    {
-     "titre": "ANALOG SOCIETY",
-     "date": "2027-03-10",
-     "url": "https://openagenda.com/seeticket/events/analog-society-2634523"
-    }
-   ],
-   "pertinence": 2,
-   "score": 7
-  },
-  {
    "id": "7e21b3807c65fe2f",
    "nom": "La Maison de la Bataille",
    "ville": "Noordpeene",
@@ -3759,6 +3727,38 @@
      "titre": "Les orchestres d'harmonie sont en fête",
      "date": "2026-06-16",
      "url": "https://openagenda.com/ville-de-bailleul/events/les-orchestres-dharmonie-sont-en-fete"
+    }
+   ],
+   "pertinence": 2,
+   "score": 6
+  },
+  {
+   "id": "41329ba7076ac968",
+   "nom": "Théâtre Le Colisée",
+   "ville": "Lens",
+   "adresse": "12 rue de Paris 62300 Lens",
+   "distance": 28,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 3,
+   "nb_style": 1,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "LE COMTE DE BOUDERBALA",
+     "date": "2027-01-30",
+     "url": "https://openagenda.com/seeticket/events/le-comte-de-bouderbala-7742507"
+    },
+    {
+     "titre": "SAULE",
+     "date": "2027-02-17",
+     "url": "https://openagenda.com/seeticket/events/saule"
+    },
+    {
+     "titre": "ANALOG SOCIETY",
+     "date": "2027-03-10",
+     "url": "https://openagenda.com/seeticket/events/analog-society-2634523"
     }
    ],
    "pertinence": 2,
