@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T11:47:29+00:00",
+ "genere_le": "2026-12-23T11:39:20+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 8,
+   "nb": 7,
    "detail": "20 recherches"
   },
   {
@@ -237,29 +237,6 @@
    "premiere_vue": "2026-12-13"
   },
   {
-   "titre": "Roubaix : l’ARA relance Double Dièse, un tremplin musical pour les artistes émergents",
-   "type": "tremplin",
-   "lieu": "",
-   "ville": "Roubaix",
-   "date": "",
-   "date_fin": "",
-   "date_limite": "",
-   "conditions": "",
-   "pieces": [],
-   "email": "",
-   "lien_candidature": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekRLcVZiOXgxOVcxWjN0THVadVlNUDZ6RFBGNmxKMWR4THVMMUpsOXdIeFNzMGo0N0w1VFp1aEU3dlhZYkNFUzc4a2VsUnlNbGdKZU9RRjdBeTNBdHU2c193cmFrN3dQa2NmRnQxMF9UeGhGUVQwaWFmVW9Mdl85SlRGUnl6eVNjOHBzZFNJY3NMVGpfOWFvZERCX3QyWjNkYjE5NGxMa0NCc2Zmc0E0UkZwM192azlnWTJzWjk2M3FxeFNIdmc?oc=5",
-   "source": "Actualités · La Voix du Nord",
-   "resume": "Publié le 29/10/2026.",
-   "pertinence": 2,
-   "methode": "actualites",
-   "origine": "actualites",
-   "publie": "2026-10-29",
-   "portee": "zone",
-   "id": "62c90757b73e2593",
-   "premiere_vue": "2026-12-13"
-  },
-  {
    "titre": "Appel à candidatures - Tremplin musical Décroche le Son !",
    "type": "tremplin",
    "lieu": "",
@@ -306,6 +283,29 @@
    "premiere_vue": "2026-12-20"
   },
   {
+   "titre": "Les Zicophonies recherchent les futurs talents musicaux des Hauts-de-France",
+   "type": "concert",
+   "lieu": "",
+   "ville": "Hauts-de-France",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUhITWJ1ODA5cVQtUl9NUmxUTTc4dnJ2TnNadGxVUVV1cDJPRHFlSHg1bjVBakJXeTVBS3JUUkdZY0w0b3YxVnpLckdubk8tZ21HTkxSOHBvNGFiTGJYdEdLeHkyOUpBb2M3QUZXR0g5U2FjZFlWMFpjTHpoU0RSQk5mT2FzQlB4U2c1N0l0QjJLNGxvVnZ3Xy1VY21yMFJqNl9r?oc=5",
+   "source": "Actualités · EVASION",
+   "resume": "Publié le 11/12/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-12-11",
+   "portee": "zone",
+   "id": "61857f889af847f0",
+   "premiere_vue": "2026-12-23"
+  },
+  {
    "titre": "Scène ouverte et visites nocturnes au LaM de Villeneuve-d'Ascq ce mercredi : voici le programme",
    "type": "scene",
    "lieu": "",
@@ -327,29 +327,6 @@
    "portee": "zone",
    "id": "cb923c0d47d25f12",
    "premiere_vue": "2026-12-13"
-  },
-  {
-   "titre": "Millésime > Le groupe de pop rock électro chanté en français cherche des dates pour 2027 - Info-lux.com",
-   "type": "concert",
-   "lieu": "",
-   "ville": "",
-   "date": "",
-   "date_fin": "",
-   "date_limite": "",
-   "conditions": "",
-   "pieces": [],
-   "email": "",
-   "lien_candidature": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0ZyYzZWT0JUaTZQbEhWclptVDAxV3Q2OEpTRTJHdDBYQTV2a2ZGUWxXbGZvVEx6UnIwRk9udkp3MUZlY08wZWxKUUp4ODdMeW1rS1NpNERKWkJ1SlhSdEhvZ0tmTFJTWmtVU0NGRVJNektRVGE5bmRjcEFnX3gyTWp6QUZJWXIwX0FnZHdPU1RmVVFrcFFxV3h3?oc=5",
-   "source": "Actualités · Info-lux.com",
-   "resume": "Publié le 20/12/2026.",
-   "pertinence": 2,
-   "methode": "actualites",
-   "origine": "actualites",
-   "publie": "2026-12-20",
-   "portee": "France",
-   "id": "86e53897c7008a7e",
-   "premiere_vue": "2026-12-20"
   },
   {
    "titre": "La Jam du W, scène ouverte Le W bar terrasse events Lille – 29 novembre 2026",
@@ -995,8 +972,8 @@
    "site": "",
    "telephone": "",
    "emails": [],
-   "nb_concerts": 32,
-   "nb_style": 32,
+   "nb_concerts": 34,
+   "nb_style": 34,
    "scenes_ouvertes": 0,
    "exemples": [
     {
@@ -1010,9 +987,9 @@
      "url": "https://www.heretik-magazine.fr/event-details/beyond-the-hatred-god-against-humanity"
     },
     {
-     "titre": "CORBILLARD + KISS CAM + FLOW MACIO + DEPASSES",
-     "date": "2027-01-22",
-     "url": "https://www.heretik-magazine.fr/event-details/corbillard-kiss-cam-flow-macio-depasses"
+     "titre": "SLEAZY TOWN + ABBYGAIL",
+     "date": "2027-01-15",
+     "url": "https://www.heretik-magazine.fr/event-details/sleazy-town-abbygail"
     },
     {
      "titre": "THE LADYBOYS + BROTHERS IN PAIN",
@@ -1021,7 +998,7 @@
     }
    ],
    "pertinence": 3,
-   "score": 96,
+   "score": 102,
    "source": "Heretik Magazine"
   },
   {
@@ -1327,6 +1304,43 @@
    "source": "Heretik Magazine"
   },
   {
+   "id": "060e6bbdbd5c472f",
+   "nom": "La Brat Cave",
+   "ville": "Lille",
+   "adresse": "113 Rue Barthélémy Delespaul, 59000 Lille, France",
+   "distance": 1,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 14,
+   "nb_style": 14,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "NOVEMBER + CONCESSIONS + DEAR LIARS",
+     "date": "2027-01-29",
+     "url": "https://www.heretik-magazine.fr/event-details/november-concessions-dear-liars"
+    },
+    {
+     "titre": "REMEMBER THE LIGHT + DERELICTS + DEEP SHOUT",
+     "date": "2027-02-04",
+     "url": "https://www.heretik-magazine.fr/event-details/remember-the-light-derelicts-deep-shout"
+    },
+    {
+     "titre": "Downterra + guest - Brat Cave, Lille",
+     "date": "2026-12-12",
+     "url": "https://openagenda.com/shotgun/events/downterra-guest-brat-cave-lille"
+    },
+    {
+     "titre": "DOWNTERRA + THE DISLOCKERS + THROUGH THE VOID",
+     "date": "2026-12-12",
+     "url": "https://www.heretik-magazine.fr/event-details/downterra-the-dislockers-through-the-void"
+    }
+   ],
+   "pertinence": 3,
+   "score": 43
+  },
+  {
    "id": "23c181f522486bcc",
    "nom": "Le Grand Sud",
    "ville": "Lille",
@@ -1406,43 +1420,6 @@
     }
    ],
    "pertinence": 1,
-   "score": 40
-  },
-  {
-   "id": "060e6bbdbd5c472f",
-   "nom": "La Brat Cave",
-   "ville": "Lille",
-   "adresse": "113 Rue Barthélémy Delespaul, 59000 Lille, France",
-   "distance": 1,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 13,
-   "nb_style": 13,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "REMEMBER THE LIGHT + DERELICTS + DEEP SHOUT",
-     "date": "2027-02-04",
-     "url": "https://www.heretik-magazine.fr/event-details/remember-the-light-derelicts-deep-shout"
-    },
-    {
-     "titre": "Downterra + guest - Brat Cave, Lille",
-     "date": "2026-12-12",
-     "url": "https://openagenda.com/shotgun/events/downterra-guest-brat-cave-lille"
-    },
-    {
-     "titre": "DOWNTERRA + THE DISLOCKERS + THROUGH THE VOID",
-     "date": "2026-12-12",
-     "url": "https://www.heretik-magazine.fr/event-details/downterra-the-dislockers-through-the-void"
-    },
-    {
-     "titre": "CARDINALS FOLLY + SLOTH TEMPLE  + BLÊME",
-     "date": "2026-12-10",
-     "url": "https://www.heretik-magazine.fr/event-details/cardinals-folly-sloth-temple-bleme"
-    }
-   ],
-   "pertinence": 3,
    "score": 40
   },
   {
@@ -2358,6 +2335,44 @@
    "source": "Heretik Magazine"
   },
   {
+   "id": "541e50e5e247c2e7",
+   "nom": "La Taverne Elektrik",
+   "ville": "Amiens",
+   "adresse": "54 Rue St Leu, 80000 Amiens, France",
+   "distance": null,
+   "site": "",
+   "telephone": "",
+   "emails": [],
+   "nb_concerts": 4,
+   "nb_style": 4,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "DJINNFALL + BEYOND THE HATRED",
+     "date": "2027-01-16",
+     "url": "https://www.heretik-magazine.fr/event-details/djinnfall-beyond-the-hatred"
+    },
+    {
+     "titre": "IMMATURES + STYGMATE",
+     "date": "2026-11-20",
+     "url": "https://www.heretik-magazine.fr/event-details/immatures-stygmate"
+    },
+    {
+     "titre": "POLYGHON + DJINNFALL",
+     "date": "2026-10-10",
+     "url": "https://www.heretik-magazine.fr/event-details/polyghon-djinnfall"
+    },
+    {
+     "titre": "PROGRESS + CHASING + HANOMALIA",
+     "date": "2026-09-12",
+     "url": "https://www.heretik-magazine.fr/event-details/progress-chasing-hanomalia"
+    }
+   ],
+   "pertinence": 3,
+   "score": 12,
+   "source": "Heretik Magazine"
+  },
+  {
    "id": "bc0ec62e4f372b95",
    "nom": "Le Zéphyr",
    "ville": "Hem",
@@ -2855,46 +2870,6 @@
    "score": 9
   },
   {
-   "id": "f20bc79ee34ab169",
-   "nom": "Casino - Grand'Scène",
-   "ville": "ARRAS",
-   "adresse": "3, rue Emile Legrelle, 62000, ARRAS",
-   "distance": 43,
-   "site": "https://www.awin1.com/pclick.php?p=43620131349&a=3182678&m=12494",
-   "telephone": "",
-   "emails": [
-    "us-agencynb@awin.com"
-   ],
-   "nb_concerts": 9,
-   "nb_style": 0,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "The Music of The Lion King – A Symphonic Experience",
-     "date": "2027-01-12",
-     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-the-lion-king-a-symphonic-experience-7901983"
-    },
-    {
-     "titre": "The Music of Hans Zimmer & Others",
-     "date": "2027-01-12",
-     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-hans-zimmer-and-others-2617814"
-    },
-    {
-     "titre": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
-     "date": "2027-01-13",
-     "url": "https://openagenda.com/fnac-spectacles/events/the-lord-of-the-rings-and-the-hobbit-a-symphonic-experience-1931486"
-    },
-    {
-     "titre": "Lynda Lemay & Jean-Félix Lalanne - Autour de leur guitare",
-     "date": "2026-12-19",
-     "url": "https://openagenda.com/fnac-spectacles/events/lynda-lemay-and-jean-felix-lalanne-autour-de-leur-guitare-8051853"
-    }
-   ],
-   "pertinence": 1,
-   "score": 9,
-   "emails_du_site": true
-  },
-  {
    "id": "78ea774c81a7dbe4",
    "nom": "Le Poche",
    "ville": "Béthune",
@@ -3027,10 +3002,10 @@
    "source": "Heretik Magazine"
   },
   {
-   "id": "541e50e5e247c2e7",
-   "nom": "La Taverne Elektrik",
-   "ville": "Amiens",
-   "adresse": "54 Rue St Leu, 80000 Amiens, France",
+   "id": "546fc9bd6d09fbcd",
+   "nom": "Chez Oscaar",
+   "ville": "Marly",
+   "adresse": "7 Rue Oscar Carpentier, 59770 Marly, France",
    "distance": null,
    "site": "",
    "telephone": "",
@@ -3040,19 +3015,19 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "IMMATURES + STYGMATE",
-     "date": "2026-11-20",
-     "url": "https://www.heretik-magazine.fr/event-details/immatures-stygmate"
+     "titre": "TREPAN’DEAD + DEATH STRUCTURE + WEIRD WOUND",
+     "date": "2027-01-30",
+     "url": "https://www.heretik-magazine.fr/event-details/trepandead-death-structure-weird-wound"
     },
     {
-     "titre": "POLYGHON + DJINNFALL",
-     "date": "2026-10-10",
-     "url": "https://www.heretik-magazine.fr/event-details/polyghon-djinnfall"
+     "titre": "CLINTCH + B. WILEY + CISAILLE",
+     "date": "2027-02-20",
+     "url": "https://www.heretik-magazine.fr/event-details/clintch-b-wiley-cisaille"
     },
     {
-     "titre": "PROGRESS + CHASING + HANOMALIA",
-     "date": "2026-09-12",
-     "url": "https://www.heretik-magazine.fr/event-details/progress-chasing-hanomalia"
+     "titre": "INSURGENT + MENTALLY VEXED + NO ONE WINS",
+     "date": "2026-10-30",
+     "url": "https://www.heretik-magazine.fr/event-details/insurgent-mentally-vexed-no-one-wins"
     }
    ],
    "pertinence": 3,
@@ -3283,6 +3258,46 @@
     }
    ],
    "pertinence": 3,
+   "score": 8,
+   "emails_du_site": true
+  },
+  {
+   "id": "f20bc79ee34ab169",
+   "nom": "Casino - Grand'Scène",
+   "ville": "ARRAS",
+   "adresse": "3, rue Emile Legrelle, 62000, ARRAS",
+   "distance": 43,
+   "site": "https://www.awin1.com/pclick.php?p=43620131349&a=3182678&m=12494",
+   "telephone": "",
+   "emails": [
+    "us-agencynb@awin.com"
+   ],
+   "nb_concerts": 8,
+   "nb_style": 0,
+   "scenes_ouvertes": 0,
+   "exemples": [
+    {
+     "titre": "The Music of The Lion King – A Symphonic Experience",
+     "date": "2027-01-12",
+     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-the-lion-king-a-symphonic-experience-7901983"
+    },
+    {
+     "titre": "The Music of Hans Zimmer & Others",
+     "date": "2027-01-12",
+     "url": "https://openagenda.com/fnac-spectacles/events/the-music-of-hans-zimmer-and-others-2617814"
+    },
+    {
+     "titre": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
+     "date": "2027-01-13",
+     "url": "https://openagenda.com/fnac-spectacles/events/the-lord-of-the-rings-and-the-hobbit-a-symphonic-experience-1931486"
+    },
+    {
+     "titre": "Lynda Lemay & Jean-Félix Lalanne - Autour de leur guitare",
+     "date": "2026-12-19",
+     "url": "https://openagenda.com/fnac-spectacles/events/lynda-lemay-and-jean-felix-lalanne-autour-de-leur-guitare-8051853"
+    }
+   ],
+   "pertinence": 1,
    "score": 8,
    "emails_du_site": true
   },
@@ -4014,34 +4029,6 @@
      "titre": "STONE LEEK + RUSTY BLOOM",
      "date": "2026-08-31",
      "url": "https://www.heretik-magazine.fr/event-details/stone-leek-rusty-bloom"
-    }
-   ],
-   "pertinence": 3,
-   "score": 6,
-   "source": "Heretik Magazine"
-  },
-  {
-   "id": "546fc9bd6d09fbcd",
-   "nom": "Chez Oscaar",
-   "ville": "Marly",
-   "adresse": "7 Rue Oscar Carpentier, 59770 Marly, France",
-   "distance": null,
-   "site": "",
-   "telephone": "",
-   "emails": [],
-   "nb_concerts": 2,
-   "nb_style": 2,
-   "scenes_ouvertes": 0,
-   "exemples": [
-    {
-     "titre": "CLINTCH + B. WILEY + CISAILLE",
-     "date": "2027-02-20",
-     "url": "https://www.heretik-magazine.fr/event-details/clintch-b-wiley-cisaille"
-    },
-    {
-     "titre": "INSURGENT + MENTALLY VEXED + NO ONE WINS",
-     "date": "2026-10-30",
-     "url": "https://www.heretik-magazine.fr/event-details/insurgent-mentally-vexed-no-one-wins"
     }
    ],
    "pertinence": 3,
@@ -7881,14 +7868,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "Le Noël de Petit Patapon",
-     "date": "2026-12-22",
-     "url": "https://openagenda.com/fnac-spectacles/events/le-noel-de-petit-patapon-6036331"
-    },
-    {
      "titre": "Cool Chic Club",
      "date": "2027-02-19",
      "url": "https://openagenda.com/region-hauts-de-france/events/cool-chic-club-8587035"
+    },
+    {
+     "titre": "Le Noël de Petit Patapon",
+     "date": "2026-12-22",
+     "url": "https://openagenda.com/fnac-spectacles/events/le-noel-de-petit-patapon-6036331"
     }
    ],
    "pertinence": 1,
