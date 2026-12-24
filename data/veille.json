@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T11:39:20+00:00",
+ "genere_le": "2026-12-24T11:41:58+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 7,
+   "nb": 6,
    "detail": "20 recherches"
   },
   {
@@ -258,29 +258,6 @@
    "portee": "France",
    "id": "5f3608cb751d5e67",
    "premiere_vue": "2026-12-22"
-  },
-  {
-   "titre": "Programme du Salon du Tatouage de Lille 2027 : concours, concerts et spectacles à Lille",
-   "type": "tremplin",
-   "lieu": "",
-   "ville": "Lille",
-   "date": "",
-   "date_fin": "",
-   "date_limite": "",
-   "conditions": "",
-   "pieces": [],
-   "email": "",
-   "lien_candidature": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFqci0yVEdZUmVuNV9yWU1QMDdmcndDdlZnUndUZHNXM25sdzNBMmNLX0puemVRbGlVTHI1T3E1azBCTUs0MzVzWTN4V2tKRjJmU2stTXVSdUpWTmhzX1Q1TVdtNW1hZTlVeUtlYkJ4RnJYcTV2QzZPbF91TU5xQllnLWZTcVI3ZWRFNFc3WGR2RTFjRlpoQ1psQ2U0Rnc4cmRJX2U2UTlrdU1sYTc5ZlJuV1dfSnFwemIzM3k4TmdZUQ?oc=5",
-   "source": "Actualités · jds.fr",
-   "resume": "Publié le 21/12/2026.",
-   "pertinence": 2,
-   "methode": "actualites",
-   "origine": "actualites",
-   "publie": "2026-12-21",
-   "portee": "zone",
-   "id": "dc20e9c710a7db36",
-   "premiere_vue": "2026-12-20"
   },
   {
    "titre": "Les Zicophonies recherchent les futurs talents musicaux des Hauts-de-France",
