@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T11:41:58+00:00",
+ "genere_le": "2026-12-25T11:39:38+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -7,7 +7,7 @@
    "nom": "Actualités (Google)",
    "url": "",
    "ok": true,
-   "nb": 6,
+   "nb": 8,
    "detail": "20 recherches"
   },
   {
@@ -237,6 +237,29 @@
    "premiere_vue": "2026-12-13"
   },
   {
+   "titre": "Roubaix : l’ARA relance Double Dièse, un tremplin musical pour les artistes émergents",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Roubaix",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekRLcVZiOXgxOVcxWjN0THVadVlNUDZ6RFBGNmxKMWR4THVMMUpsOXdIeFNzMGo0N0w1VFp1aEU3dlhZYkNFUzc4a2VsUnlNbGdKZU9RRjdBeTNBdHU2c193cmFrN3dQa2NmRnQxMF9UeGhGUVQwaWFmVW9Mdl85SlRGUnl6eVNjOHBzZFNJY3NMVGpfOWFvZERCX3QyWjNkYjE5NGxMa0NCc2Zmc0E0UkZwM192azlnWTJzWjk2M3FxeFNIdmc?oc=5",
+   "source": "Actualités · La Voix du Nord",
+   "resume": "Publié le 29/10/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-10-29",
+   "portee": "zone",
+   "id": "62c90757b73e2593",
+   "premiere_vue": "2026-12-25"
+  },
+  {
    "titre": "Appel à candidatures - Tremplin musical Décroche le Son !",
    "type": "tremplin",
    "lieu": "",
@@ -258,6 +281,29 @@
    "portee": "France",
    "id": "5f3608cb751d5e67",
    "premiere_vue": "2026-12-22"
+  },
+  {
+   "titre": "Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre",
+   "type": "tremplin",
+   "lieu": "",
+   "ville": "Hazebrouck",
+   "date": "",
+   "date_fin": "",
+   "date_limite": "",
+   "conditions": "",
+   "pieces": [],
+   "email": "",
+   "lien_candidature": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5",
+   "source": "Actualités · Nord Littoral",
+   "resume": "Publié le 16/10/2026.",
+   "pertinence": 2,
+   "methode": "actualites",
+   "origine": "actualites",
+   "publie": "2026-10-16",
+   "portee": "zone",
+   "id": "8de5c7c50d1d0f4d",
+   "premiere_vue": "2026-12-25"
   },
   {
    "titre": "Les Zicophonies recherchent les futurs talents musicaux des Hauts-de-France",

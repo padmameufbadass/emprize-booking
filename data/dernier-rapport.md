@@ -1,3 +1,7 @@
-# Veille Emprize — 24/12/2026
+# Veille Emprize — 25/12/2026
 
-Rien de nouveau aujourd'hui.
+## ✨ Nouveautés
+- Roubaix : l’ARA relance Double Dièse, un tremplin musical pour les artistes émergents · Roubaix
+  https://news.google.com/rss/articles/CBMixgFBVV95cUxQekRLcVZiOXgxOVcxWjN0THVadVlNUDZ6RFBGNmxKMWR4THVMMUpsOXdIeFNzMGo0N0w1VFp1aEU3dlhZYkNFUzc4a2VsUnlNbGdKZU9RRjdBeTNBdHU2c193cmFrN3dQa2NmRnQxMF9UeGhGUVQwaWFmVW9Mdl85SlRGUnl6eVNjOHBzZFNJY3NMVGpfOWFvZERCX3QyWjNkYjE5NGxMa0NCc2Zmc0E0UkZwM192azlnWTJzWjk2M3FxeFNIdmc?oc=5
+- Hazebrouck : le tremplin Galactique revient ce samedi pour mettre en lumière quatre groupes amateurs de Flandre · Hazebrouck
+  https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnd3NExCRHBSUnRiR3BIS1hIZ1kxaTZaR2hHME1YUEg4eXBTLTVfVmJ0YUh2Nk9UUFQ4ZXRCY0duMHgxc2JjNmRRaDZBOEEtaVVRVWcxR3FnSEpHaHQxcHRJT1QwZHc3akZRMVRicUZpSVBFZDFCM1JlLUw2NFpPYnZ0cGprM2V2dEg1WldjNkE5SU1mdnlsVlVJaEZNaVdwem9peHozTzNqX2JMdlFuVmRzRGlGemlBSkZmT0xhRkx4QllMd05J?oc=5
