@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-25T11:39:38+00:00",
+ "genere_le": "2026-12-26T11:06:30+00:00",
  "ia": "aucune (règles)",
  "appels_ia": 0,
  "sources": [
@@ -852,14 +852,14 @@
    "scenes_ouvertes": 0,
    "exemples": [
     {
-     "titre": "SKIP THE USE",
-     "date": "2027-01-22",
-     "url": "https://openagenda.com/seeticket/events/skip-the-use-6937678"
-    },
-    {
      "titre": "Skip The Use - Love & Anxiety Tour",
      "date": "2027-01-22",
      "url": "https://openagenda.com/fnac-spectacles/events/skip-the-use-love-and-anxiety-tour-2597294"
+    },
+    {
+     "titre": "SKIP THE USE",
+     "date": "2027-01-22",
+     "url": "https://openagenda.com/seeticket/events/skip-the-use-6937678"
     },
     {
      "titre": "JEANJASS",
